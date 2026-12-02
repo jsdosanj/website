@@ -1,4 +1,4 @@
-export type ProductStatus = 'live' | 'beta' | 'wip' | 'planned';
+export type ProductStatus = 'live' | 'beta' | 'wip' | 'planned' | 'finished';
 
 export type Product = {
   slug: string;
@@ -69,7 +69,7 @@ export const products: Product[] = [
     published: 'Jun 7, 2026',
     name: 'Sightline',
     category: 'Compliance / GRC',
-    status: 'live',
+    status: 'wip',
     tagline: 'Know your compliance before an auditor or an attacker does.',
     description:
       'Sightline is a compliance platform that continuously checks your security posture against 22+ frameworks, including NIST CSF 2.0, HIPAA, SOC 2, PCI DSS, ISO 27001, CMMC, FERPA, GDPR, and more. It connects to the identity, device, cloud, and ticketing tools you already run and tells you, in plain English, exactly where you stand, before a gap turns into a failed audit or a breach.',
@@ -181,7 +181,7 @@ export const products: Product[] = [
     highlights: [
       'Realistic phishing simulations with per-user risk scoring over time.',
       'SCORM courses and compliance training tracks with completion reporting.',
-      'Per-user pricing with a volume MSP tier and cross-client benchmarking.',
+      'Multi-client view for MSPs with cross-client benchmarking.',
     ],
     tech: ['Phishing Simulation', 'Security Awareness', 'Training', 'Reporting'],
     links: [
@@ -202,7 +202,7 @@ export const products: Product[] = [
     highlights: [
       'Automated provisioning and deprovisioning across your app stack via connectors.',
       'Approval workflows, role templates, and SSO/SCIM sync for clean access control.',
-      'Per-user pricing with a multi-tenant MSP console and per-client runbooks.',
+      'A multi-tenant console for MSPs with per-client runbooks.',
     ],
     tech: ['IT Lifecycle', 'Onboarding / Offboarding', 'Provisioning', 'IT Ops'],
     links: [
@@ -258,18 +258,19 @@ export const products: Product[] = [
     published: 'Jun 13, 2026',
     name: 'Ledger',
     category: 'IT Documentation',
-    status: 'live',
+    status: 'finished',
     tagline: 'Turn an Obsidian vault into a governed company documentation hub.',
     description:
-      'Ledger turns an Obsidian vault into a governed, company-grade documentation hub: a shared org vault with roles and permissions, review/approval governance, org-wide search, read-only published portals, and a full audit trail. Everything stays Obsidian-compatible Markdown, so there is no lock-in. Run it hosted, or self-host the open-source core.',
+      'Ledger is an open-source Obsidian plugin that adds document governance to a vault: every note gets an owner, a status and a review date, stale and ungoverned documents are flagged on a dashboard, and every change is written to a plain-markdown audit log. It runs entirely on your machine, with no account and no network. MIT licensed and no longer under active development.',
     highlights: [
-      'Shared org vault with roles, permissions, and review/approval governance over every doc.',
-      'Org-wide search, read-only published portals for readers, and a complete audit trail.',
-      'Obsidian-compatible Markdown with no lock-in. Use it hosted, or self-host the open-source core.',
+      'Status lifecycle from draft to in review, approved and published, with an owner on every note.',
+      'Governance dashboard showing stale reviews and documents missing an owner or status.',
+      'An audit log kept as plain Markdown inside the vault, with nothing sent anywhere.',
     ],
-    tech: ['Documentation', 'Obsidian', 'Markdown', 'Knowledge Base'],
+    tech: ['Obsidian Plugin', 'Markdown', 'Governance', 'Open Source (MIT)'],
     links: [
-      { label: 'Visit site', href: 'https://dosanjhlabs.com/ledger/', icon: 'external' },
+      { label: 'Source (GitHub)', href: 'https://github.com/jsdosanj/ledger', icon: 'external' },
+      { label: 'Docs', href: 'https://ledger.dosanjhlabs.com/', icon: 'external' },
     ],
     accent: 'azure',
     featured: false,
@@ -281,10 +282,10 @@ export const products: Product[] = [
     name: 'GurmukhiFix',
     gurmukhi: 'ਗ',
     category: 'Python / OCR / NLP',
-    status: 'live',
+    status: 'finished',
     tagline: 'Safe, evidence-gated OCR correction for Gurmukhi & Indic scripts.',
     description:
-      'An OCR post-processing engine that repairs the systematic Unicode-order and diacritic errors OCR makes on Gurmukhi (Punjabi), Hindi and Devanagari. It is built so it can never silently corrupt correct text, including Gurbani. Every automatic change must clear an evidence gate: verbatim scripture is locked, and any substitution needs a validity gain or a dictionary hit. It is engine-agnostic, reading Tesseract, Surya, Gemini and Google Vision output alike.',
+      'An OCR post-processing engine that repairs the systematic Unicode-order and diacritic errors OCR makes on Gurmukhi (Punjabi), Hindi and Devanagari. It is built so it can never silently corrupt correct text, including Gurbani. Every automatic change must clear an evidence gate: verbatim scripture is locked, and any substitution needs a validity gain or a dictionary hit. It is engine-agnostic, reading Tesseract, Surya, Gemini and Google Vision output alike. Open source (MIT) and no longer under active development.',
     highlights: [
       'An evidence gate plus a 67,000-word Gurbani lexicon lock scripture and refuse any blind, unsupported edit, proven by property-based tests across every supported script.',
       'OCR-engine-agnostic input (Tesseract JSON/TSV/hOCR, ALTO, Surya, Google Vision), so it survives the shift beyond Tesseract.',
@@ -307,7 +308,6 @@ featured: false,
     name: 'CertPrep',
     category: 'Education / Certification',
     status: 'wip',
-    freeLimited: true,
     tagline: 'An in-depth, no-fluff study platform for Security+, CISM & PMP.',
     description:
       'A self-study platform for three IT certifications (CompTIA Security+, ISACA CISM and PMI PMP) on one shared, no-build engine. It pairs 1,200+ original practice questions with a timed exam simulator, Leitner spaced-repetition flashcards, rapid drills, quick-reference sheets, an interactive study planner with calendar export, and topic-organised video lessons. All progress kept locally in the browser.',
@@ -328,7 +328,6 @@ featured: false,
     name: 'Aim528',
     category: 'Education / MCAT',
     status: 'wip',
-    freeLimited: true,
     tagline: 'MCAT practice tests, questions and flashcards. Aim for 528.',
     description:
       'A MCAT study toolkit: 900+ original AAMC-style practice questions, five full-length timed exam simulators, spaced-repetition flashcards, a progress dashboard, cheat sheets, curated videos, and a three-month study plan. It is built on the same no-build engine as CertPrep, with all progress kept in the browser. Not affiliated with the AAMC.',
@@ -348,7 +347,7 @@ featured: false,
     published: 'Jun 11, 2026',
     name: 'Lookout',
     category: 'Infrastructure / Monitoring',
-    status: 'live',
+    status: 'wip',
     tagline: 'Know your servers are healthy, before they’re not.',
     description:
       'Lookout is infrastructure monitoring built for humans. Lightweight agents report each server’s health to one dashboard in plain English, like “disk /data is 94% full”, instead of a wall of raw metrics, so anyone can tell what needs attention at a glance.',
@@ -363,17 +362,16 @@ featured: false,
     ],
     accent: 'azure',
     featured: false,
-    openSource: true,
-  },
+      },
   {
     slug: 'cairn',
     published: 'Jun 10, 2026',
     name: 'Cairn',
     category: 'IT Asset Reconciliation',
-    status: 'live',
+    status: 'finished',
     tagline: 'Every device. One source of truth.',
     description:
-      'Cairn reconciles your device fleet across every tool you already run (Jamf, Intune, Kandji, JumpCloud, CrowdStrike, Defender, and more) and syncs one authoritative inventory into Snipe-IT. It resolves conflicting records by serial number, previews every change with a dry run, and finally makes your asset system of record actually accurate. Open-source under AGPL-3.0, and live on PyPI (pip install cairn-sync).',
+      'Cairn reconciles your device fleet across every tool you already run (Jamf, Intune, Kandji, JumpCloud, CrowdStrike, Defender, and more) and syncs one authoritative inventory into Snipe-IT. It resolves conflicting records by serial number, previews every change with a dry run, and finally makes your asset system of record actually accurate. Open source under AGPL-3.0 and on PyPI (pip install cairn-sync). No longer under active development.',
     highlights: [
       'Pulls from 12+ MDM and EDR sources and writes one reconciled source of truth to Snipe-IT.',
       'Serial-based reconciliation with a trust-priority system and a dry-run preview before any change.',
@@ -468,4 +466,5 @@ export const statusMeta: Record<ProductStatus, { label: string; symbol: string }
   beta: { label: 'Beta', symbol: '◆' },
   wip: { label: 'In Development', symbol: '◆' },
   planned: { label: 'In the Lab', symbol: '◆' },
+  finished: { label: 'Finished · not actively developed', symbol: '◆' },
 };
