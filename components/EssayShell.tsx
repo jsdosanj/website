@@ -17,7 +17,9 @@ export default function EssayShell({
   children,
 }: {
   slug: string;
-  sources: { label: string; href: string }[];
+  /** Link list for the Sources card. Papers that carry a formal reference
+   *  list in their body leave it out, and the card is not drawn. */
+  sources?: { label: string; href: string }[];
   children: React.ReactNode;
 }) {
   const essay = essayBySlug(slug);
@@ -63,6 +65,7 @@ export default function EssayShell({
       <div className="prose-jsd relative max-w-[72ch] mx-auto mt-10">{children}</div>
 
       <div className="relative max-w-[72ch] mx-auto mt-16">
+        {sources && sources.length > 0 && (
         <div className="card border-glow p-6 sm:p-8">
           <h2 className="eyebrow">Sources</h2>
           <ul className="mt-4" role="list">
@@ -81,8 +84,9 @@ export default function EssayShell({
             ))}
           </ul>
         </div>
+        )}
         <p className="mt-6 type-footnote text-ink-500">
-          Written by me, with AI tools used for research, drafting help and proofreading. I checked every
+          Written by me. I may use AI tools for research, drafting help and proofreading; I check every
           claim and I am accountable for all of it.{' '}
           <Link href="/ai-policy#how-i-use-ai" className="text-navy-700 underline underline-offset-4">
             How I use AI in my writing

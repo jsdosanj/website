@@ -17,7 +17,9 @@ import { site } from '@/data/site';
  * and body so the two never drift apart.
  */
 const sans = Inter({
-  subsets: ['latin'],
+  // latin-ext carries the IAST diacritics (ā ṛ ṅ ṇ ś ṃ) the Sikh-studies
+  // writing uses; without it those letters fall back to another face mid-word.
+  subsets: ['latin', 'latin-ext'],
   weight: 'variable',
   display: 'swap',
   variable: '--font-sans-src',

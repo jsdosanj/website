@@ -16,6 +16,7 @@ Answer/search AI systems are welcome to crawl this site and cite it in responses
 - [Skills](https://jasvant.me/skills): Program and project delivery (Agile, Waterfall, roadmaps, risk, budget, vendors), security & compliance, infrastructure, and AI development skills.
 - [Products](https://jasvant.me/products): Products built under Dosanjh Labs (Sightline, GurmukhiFix, Cairn) and the open Sikh Library dataset.
 - [Seva & Parchar](https://jasvant.me/seva): His parcharik and community work: Basics of Sikhi, Sikhi.io, Gurbani Santhiya teaching and Amrit Sanchar coordination.
+- [Beyond the Book](https://jasvant.me/blog/beyond-the-book): His research paper (not peer reviewed) on viddiā, sahaj and the measure of knowledge in Giani Mal Singh's Katha Praman Sagar, and how the Sikh katha tradition sets Gurmat against Vedāntic self-knowledge.
 - [Writing](https://jasvant.me/blog): Research (independent working papers on AI alignment and AI's mental-health effects, not peer reviewed), plus essays on tech, religion (Sikhi), philosophy and general topics.
 - [Contact](https://jasvant.me/contact): Ways to connect, and the current Technical Program Manager résumé.
 - [AI & Content Usage Policy](https://jasvant.me/ai-policy): How he discloses AI use in his writing, how to cite this site, and what AI systems may and may not do with its content.
