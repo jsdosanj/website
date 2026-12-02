@@ -25,7 +25,7 @@ export const metadata = pageMetadata(page);
 
 export default function Products() {
   const live = products.filter((p) => p.status === 'live' && !p.openSource);
-  const building = products.filter((p) => p.status !== 'live');
+  const building = products.filter((p) => p.status !== 'live' && p.status !== 'finished' && !p.openSource);
   const openSource = products.filter((p) => p.openSource);
 
   // Each product as a SoftwareApplication inside one ItemList.
@@ -76,12 +76,12 @@ export default function Products() {
             </span>
             <div className="min-w-0">
               <p className="font-display type-body font-semibold text-navy-900">
-                Built &amp; sold under <span className="text-kesari-700">Dosanjh Labs</span>
+                Built under <span className="text-kesari-700">Dosanjh Labs</span>. Nothing is for sale
               </p>
               <p className="mt-1 max-w-xl type-subhead leading-relaxed text-ink-600">
-                Sightline, Bastion, Lookout, and Cairn are my commercial security &amp; compliance
-                suite, built and sold through Dosanjh Labs. Visit the storefront for pricing, docs, and
-                product pages.
+                The security &amp; compliance suite (Sightline, Bastion, Ward and the rest) is in
+                development and not available for purchase or use. Ledger, Cairn and GurmukhiFix are
+                free and open source.
               </p>
             </div>
           </div>
@@ -100,8 +100,8 @@ export default function Products() {
       <section className="container-x mt-16">
         <SectionHeading eyebrow="Free & open" title="Open source">
           <p className="reveal mt-4 max-w-xl text-ink-600">
-            Tools I’ve open-sourced for IT and security teams to run, audit, and self-host, with no
-            lock-in.
+            Free and open source. Ledger, Cairn and GurmukhiFix are finished and no longer under
+            active development: the code, releases and docs stay up for anyone to use or fork.
           </p>
         </SectionHeading>
         <ProductGroup ids={openSource.map((p) => p.slug)} label="Open source">
@@ -129,7 +129,7 @@ export default function Products() {
       <section className="container-x mt-20">
         <SectionHeading eyebrow="On the workbench" title="In progress & in the lab">
           <p className="reveal mt-4 max-w-xl text-ink-600">
-            Early-stage builds and concepts I’m actively shaping. Want to collaborate or pilot one?{' '}
+            Builds I’m still shaping. None of them are available for purchase or use yet. Want to collaborate?{' '}
             <Link href="/contact" className="text-navy-700 hover:underline underline-offset-4">
               Reach out
             </Link>
@@ -148,8 +148,8 @@ export default function Products() {
         <div className="turn card border-glow p-8 sm:p-10 text-center">
           <h2 className="type-title-2 text-navy-900">More on the way.</h2>
           <p className="mt-3 max-w-lg mx-auto text-ink-600">
-            Dosanjh Labs is a living workshop. Browse the storefront, follow along on GitHub and
-            HuggingFace, or tell me what you wish existed.
+            Dosanjh Labs is a living workshop. See the open-source projects, follow along on GitHub
+            and HuggingFace, or tell me what you wish existed.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <a
