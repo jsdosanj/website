@@ -90,7 +90,7 @@ export const products: Product[] = [
     published: 'Jun 12, 2026',
     name: 'Bastion',
     category: 'Cybersecurity / GRC',
-    status: 'live',
+    status: 'wip',
     tagline: 'CMMC Level 2, without the consultant.',
     description:
       'Bastion walks defense suppliers through all 110 NIST 800-171 controls, calculates a live DoD SPRS score, and generates an audit-ready System Security Plan and POA&M. It all runs in the browser, so sensitive CUI never leaves the machine. Built for the small and mid-size suppliers that primes like Boeing now require to reach CMMC Level 2.',
@@ -111,7 +111,7 @@ export const products: Product[] = [
     published: 'Jun 13, 2026',
     name: 'Ward',
     category: 'Compliance / GRC',
-    status: 'live',
+    status: 'wip',
     tagline: 'Prove HIPAA compliance before an auditor or 2026 does.',
     description:
       'Ward is a guided, plain-English HIPAA Security Risk Assessment plus a full compliance program: SRA, risk register, policy and BAA management, training records, and a one-click 2026 Security Rule readiness gap report. Local-first so PHI never leaves the machine, with optional cloud sync for multi-device and MSP multi-client management.',
@@ -132,7 +132,7 @@ export const products: Product[] = [
     published: 'Jun 13, 2026',
     name: 'Charter',
     category: 'Compliance / GRC',
-    status: 'live',
+    status: 'wip',
     tagline: 'Write, version, and prove your security policies.',
     description:
       'Charter is a guided security-policy generator plus a version-controlled, audit-ready policy library and full attestation workflow: draft, review, approve, publish, assign, attest. Real version diffs, framework-mapped clauses (HIPAA, FERPA, CMMC/800-171, SOC 2, ISO 27001, CIS, NIST), and machine-readable evidence that flows into Sightline, Bastion, and Ward.',
@@ -153,7 +153,7 @@ export const products: Product[] = [
     published: 'Jun 13, 2026',
     name: 'Covenant',
     category: 'Vendor / TPRM',
-    status: 'live',
+    status: 'wip',
     tagline: 'Vendor & third-party risk + BAA tracking.',
     description:
       'Covenant tracks third-party risk, security reviews, and Business Associate Agreements across every vendor, so you always know who touches your data, what they signed, and when each agreement expires. Risk scoring, questionnaire workflows, and BAA lifecycle management in one console.',
@@ -174,7 +174,7 @@ export const products: Product[] = [
     published: 'Jun 13, 2026',
     name: 'Watchword',
     category: 'Awareness / Phishing',
-    status: 'live',
+    status: 'wip',
     tagline: 'Phishing simulation + security-awareness training.',
     description:
       'Watchword runs phishing simulations and delivers security-awareness training that actually changes behavior, with per-user risk scores that prove your workforce is getting harder to fool. Scheduled campaigns, branded landing pages, and compliance training tracks.',
@@ -195,7 +195,7 @@ export const products: Product[] = [
     published: 'Jun 13, 2026',
     name: 'Passage',
     category: 'IT Lifecycle',
-    status: 'live',
+    status: 'wip',
     tagline: 'IT onboarding & offboarding, automated.',
     description:
       'Passage automates the IT side of onboarding and offboarding so nothing, and no access, slips through the cracks. Provision, transfer, and revoke across every app on day one and last day, with approval workflows, app connectors, and a full audit trail.',
@@ -216,7 +216,7 @@ export const products: Product[] = [
     published: 'Jun 13, 2026',
     name: 'Perimeter',
     category: 'Attack Surface',
-    status: 'live',
+    status: 'wip',
     tagline: 'Continuous vuln & external attack-surface scanner.',
     description:
       'Perimeter continuously scans your external attack surface and known vulnerabilities, and tells you what to fix first. It discovers the assets, domains, and exposures attackers can already see. Continuous scanning, vuln prioritization, and ticketing integrations.',
@@ -237,7 +237,7 @@ export const products: Product[] = [
     published: 'Jun 13, 2026',
     name: 'Klaxon',
     category: 'Incident Response',
-    status: 'live',
+    status: 'wip',
     tagline: 'Incident response + breach notification playbook.',
     description:
       'Klaxon gives you guided incident-response and breach-notification playbooks so you know exactly who to tell, and when, with jurisdiction-aware HIPAA and all-50-state notification timelines built in. Runbook builder, evidence log, tabletop exercises, and SLA timers.',
@@ -306,7 +306,7 @@ featured: false,
     published: 'Jun 12, 2026',
     name: 'CertPrep',
     category: 'Education / Certification',
-    status: 'beta',
+    status: 'wip',
     freeLimited: true,
     tagline: 'An in-depth, no-fluff study platform for Security+, CISM & PMP.',
     description:
@@ -327,7 +327,7 @@ featured: false,
     published: 'Jun 12, 2026',
     name: 'Aim528',
     category: 'Education / MCAT',
-    status: 'beta',
+    status: 'wip',
     freeLimited: true,
     tagline: 'MCAT practice tests, questions and flashcards. Aim for 528.',
     description:
@@ -466,6 +466,6 @@ featured: false,
 export const statusMeta: Record<ProductStatus, { label: string; symbol: string }> = {
   live: { label: 'Live', symbol: '◆' },
   beta: { label: 'Beta', symbol: '◆' },
-  wip: { label: 'In Progress', symbol: '◆' },
+  wip: { label: 'In Development', symbol: '◆' },
   planned: { label: 'In the Lab', symbol: '◆' },
 };
