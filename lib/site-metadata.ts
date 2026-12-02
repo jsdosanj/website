@@ -10,6 +10,8 @@ const BASE_KEYWORDS = [
   'Agile', 'Waterfall', 'Scrum', 'SDLC', 'Jira', 'Azure DevOps', 'PMP',
   'Sightline', 'Bastion', 'Cairn', 'Jamf Pro', 'Intune', 'JumpCloud',
   'NIST', 'HIPAA', 'FERPA', 'GRC', 'open to work', 'Seattle', 'San Francisco', 'remote USA',
+  'AI-augmented program management', 'AI program manager', 'Claude', 'Claude Code', 'GitHub Copilot',
+  'AI agents', 'Claude Code skills', 'OCR pipeline', 'AI translation', 'AI alignment',
 ];
 
 /**
@@ -35,6 +37,15 @@ const PAGE_TYPE: Record<string, string> = {
   '/work': 'CollectionPage',
   '/products': 'CollectionPage',
   '/blog': 'CollectionPage',
+  '/ai': 'AboutPage',
+};
+
+/** Breadcrumb names for path segments that don't title-case cleanly. */
+const CRUMB_NAMES: Record<string, string> = {
+  ai: 'AI',
+  'ai-policy': 'AI policy',
+  blog: 'Writing',
+  'technical-program-manager': 'Technical program manager',
 };
 
 const FEED_URL = `${site.url}/feed.xml`;
@@ -135,6 +146,10 @@ export function personGraph() {
           'Endpoint Management', 'AI', 'NLP', 'OCR', 'Gurmukhi OCR',
           'Sikh Heritage Preservation', 'Gurmat Education', 'Program Management', 'Higher Education IT',
           'Zero-Downtime Migration', 'HIPAA Compliance', 'Power Automate', 'Departmental IT Onboarding',
+          'AI-Augmented Program Management', 'Large Language Models', 'Claude', 'Claude Code',
+          'GitHub Copilot', 'AI Agents', 'Agentic Workflows', 'Retrieval-Augmented Generation',
+          'Machine Translation', 'Punjabi to English Translation', 'AI Alignment',
+          'AI and Mental Health', 'Responsible AI', 'Sikhi', 'Philosophy', 'Ethics',
         ],
         hasOccupation: site.roles.map((r) => ({ '@type': 'Occupation', name: r })),
         seeks: site.roles.map((r) => ({ '@type': 'Demand', name: `${r} role` })),
@@ -176,7 +191,8 @@ export function pageGraph(opts: PageDescriptor, extra: object[] = []) {
   let acc = '';
   for (const s of segments) {
     acc += `/${s}`;
-    crumbs.push({ name: s.charAt(0).toUpperCase() + s.slice(1), href: `${site.url}${acc}` });
+    const name = CRUMB_NAMES[s] ?? s.charAt(0).toUpperCase() + s.slice(1).replace(/-/g, ' ');
+    crumbs.push({ name, href: `${site.url}${acc}` });
   }
 
   return [
@@ -212,4 +228,40 @@ export function pageGraph(opts: PageDescriptor, extra: object[] = []) {
     },
     ...extra,
   ];
+}
+
+/**
+ * BlogPosting node for an on-site post. The author is the site-wide Person by
+ * @id rather than a loose name, so every post adds to one entity: a search for
+ * a topic the post covers and a search for the name resolve to the same person.
+ */
+export function postingGraph(opts: {
+  path: string;
+  ogSlug: string;
+  title: string;
+  description: string;
+  published: string;
+  section: string;
+  keywords?: string[];
+}) {
+  const url = new URL(opts.path, site.url).href;
+  return {
+    '@context': 'https://schema.org',
+    '@type': opts.section === 'Research' ? 'ScholarlyArticle' : 'BlogPosting',
+    '@id': `${url}#article`,
+    headline: opts.title,
+    description: opts.description,
+    url,
+    datePublished: opts.published,
+    dateModified: opts.published,
+    image: [new URL(`/og/${opts.ogSlug}.png`, site.url).href],
+    articleSection: opts.section,
+    keywords: opts.keywords?.join(', '),
+    inLanguage: 'en',
+    isAccessibleForFree: true,
+    author: { '@id': `${site.url}/#person` },
+    publisher: { '@id': `${site.url}/#person` },
+    isPartOf: { '@id': `${site.url}/blog#blog` },
+    mainEntityOfPage: { '@id': `${url}#webpage` },
+  };
 }

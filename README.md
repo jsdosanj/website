@@ -58,9 +58,10 @@ greenfield build, a rollout), not its subject.
 | `/products` | Every product, plus live release data from GitHub / PyPI / HuggingFace |
 | `/seva` | Parchar & seva — speaking, Basics of Sikhi, Sikhi.io |
 | `/resume` | The live web résumé, generated from the same data as everything else |
-| `/blog` | Essays, plus recent LinkedIn posts |
+| `/ai` | How I use AI: practices, value, principles, FAQ |
+| `/blog` | Writing by topic (Research, Tech, Religion, Philosophy, General), plus recent LinkedIn posts |
 | `/contact` | Ways to connect, the PDF résumé, and the message form |
-| `/ai-policy` | Crawl-and-cite welcome; AI/ML training reserved |
+| `/ai-policy` | How I disclose AI use; crawl-and-cite welcome; training, cloning and likeness use reserved |
 
 ## Develop
 

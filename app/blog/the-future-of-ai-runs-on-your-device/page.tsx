@@ -1,7 +1,7 @@
 import EssayShell from '@/components/EssayShell';
 import JsonLd from '@/components/JsonLd';
-import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
-import { essayBySlug } from '../essays';
+import { pageGraph, pageMetadata, postingGraph, type PageDescriptor } from '@/lib/site-metadata';
+import { categoryById, essayBySlug } from '../essays';
 
 const SLUG = 'the-future-of-ai-runs-on-your-device';
 const essay = essayBySlug(SLUG)!;
@@ -35,22 +35,15 @@ const sources = [
 
 export default function Post() {
   const url = new URL(page.path, 'https://jasvant.me').href;
-  const posting = {
-    '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
-    headline: essay.title,
-    description: page.description,
-    url,
-    datePublished: essay.published,
-    dateModified: essay.published,
-    image: [new URL(`/og/blog-${SLUG}.png`, 'https://jasvant.me').href],
-    articleSection: 'Technology',
-    keywords: page.keywords?.join(', '),
-    isAccessibleForFree: true,
-    author: { '@type': 'Person', name: 'Jasvant Singh Dosanjh', url: 'https://jasvant.me' },
-    publisher: { '@type': 'Person', name: 'Jasvant Singh Dosanjh', url: 'https://jasvant.me' },
-    mainEntityOfPage: url,
-  };
+  const posting = postingGraph({
+    path: page.path,
+    ogSlug: `blog-${SLUG}`,
+    title: essay.title,
+    description: page.description!,
+    published: essay.published,
+    section: categoryById(essay.category).label,
+    keywords: page.keywords,
+  });
 
   return (
     <>

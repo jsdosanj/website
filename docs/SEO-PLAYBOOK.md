@@ -23,11 +23,20 @@ Plain-English notes on what the site does for search, what it cannot do, and wha
 | zero downtime network security migration | /about, /work |
 | Sikh Library dataset, Sikh text corpus | /products, HuggingFace dataset |
 | Sightline compliance dashboard | /products |
+| AI program manager, AI-augmented program management | /ai |
+| program manager Claude Code, Claude Code skills / agents | /ai |
+| Punjabi OCR translation pipeline, Gurmukhi OCR | /ai, /products |
+| AI alignment research, AI and mental health | /ai, /blog (Research) |
+| Sikhi essays, Sikh philosophy | /blog (Religion, Philosophy) |
+
+## Owning "anything on the site"
+
+The goal is for a search on any topic the site covers to surface the name. The lever for that is **one entity, many pages**: every page and post points at the same Person (`https://jasvant.me/#person`) in its structured data, posts are `BlogPosting` / `ScholarlyArticle` nodes whose author is that Person by `@id`, and the Person's `knowsAbout` lists the topics. Each new post on a topic adds to that entity's authority on it. Two things the code cannot do: publish often, and earn links. Both matter more than any tag.
 
 ## What the site already does
 
 - One title and one description per page, a canonical URL, Open Graph and Twitter cards with the author's face.
-- Structured data: Person, ProfilePage, WebSite, page types, breadcrumbs, article data for essays, and FAQPage on /technical-program-manager.
+- Structured data: Person, ProfilePage, WebSite, page types, breadcrumbs, article data for essays, FAQPage on /technical-program-manager and /ai, and a Blog node on /blog listing every post.
 - A sitemap with honest dates at /sitemap.xml, a robots.txt that welcomes search and answer engines, an RSS feed, llms.txt and llms-full.txt for AI tools.
 - Fast pages (Lighthouse: performance 94, accessibility 100, best practices 100, SEO 100 on the home page).
 - rel="me" links to LinkedIn, GitHub and HuggingFace.

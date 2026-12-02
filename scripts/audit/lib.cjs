@@ -17,7 +17,7 @@ const BASE = process.env.AUDIT_BASE || 'http://localhost:4321';
 
 const PATHS = [
   '/', '/technical-program-manager', '/work', '/about', '/skills', '/products', '/blog', '/seva',
-  '/contact', '/resume', '/ai-policy', '/404',
+  '/contact', '/resume', '/ai', '/ai-policy', '/blog/the-ai-race-just-fractured', '/404',
 ];
 
 /** Phone and desktop. The two widths where the layout decisions differ most. */

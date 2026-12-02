@@ -1,7 +1,7 @@
 import EssayShell from '@/components/EssayShell';
 import JsonLd from '@/components/JsonLd';
-import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
-import { essayBySlug } from '../essays';
+import { pageGraph, pageMetadata, postingGraph, type PageDescriptor } from '@/lib/site-metadata';
+import { categoryById, essayBySlug } from '../essays';
 
 const SLUG = 'the-ai-race-just-fractured';
 const essay = essayBySlug(SLUG)!;
@@ -33,22 +33,15 @@ const sources = [
 ];
 
 export default function Post() {
-  const posting = {
-    '@context': 'https://schema.org',
-    '@type': 'BlogPosting',
-    headline: essay.title,
-    description: page.description,
-    url: new URL(page.path, 'https://jasvant.me').href,
-    datePublished: essay.published,
-    dateModified: essay.published,
-    image: [new URL(`/og/blog-${SLUG}.png`, 'https://jasvant.me').href],
-    articleSection: 'Technology',
-    keywords: page.keywords?.join(', '),
-    isAccessibleForFree: true,
-    author: { '@type': 'Person', name: 'Jasvant Singh Dosanjh', url: 'https://jasvant.me' },
-    publisher: { '@type': 'Person', name: 'Jasvant Singh Dosanjh', url: 'https://jasvant.me' },
-    mainEntityOfPage: new URL(page.path, 'https://jasvant.me').href,
-  };
+  const posting = postingGraph({
+    path: page.path,
+    ogSlug: `blog-${SLUG}`,
+    title: essay.title,
+    description: page.description!,
+    published: essay.published,
+    section: categoryById(essay.category).label,
+    keywords: page.keywords,
+  });
 
   return (
     <>

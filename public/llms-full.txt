@@ -1,6 +1,6 @@
 # Jasvant Singh Dosanjh: full profile
 
-> Technical Program Manager in Seattle, WA. Open to hybrid or onsite roles in Seattle, WA and San Francisco, CA, and to remote roles anywhere in the USA. Last updated November 2026. Canonical site: https://jasvant.me
+> Technical Program Manager in Seattle, WA. Open to hybrid or onsite roles in Seattle, WA and San Francisco, CA, and to remote roles anywhere in the USA. Last updated December 2026. Canonical site: https://jasvant.me
 
 ## Summary
 
@@ -17,6 +17,15 @@ Jasvant Singh Dosanjh is a Technical Program Manager with 10+ years of experienc
 - Shipped 12 security and compliance products at Dosanjh Labs, including Sightline (22+ compliance frameworks in one dashboard) and Bastion (CMMC Level 2 self-assessment).
 - Built the Sikh Library, the largest known open Sikh text corpus (about 1.07 billion words), and translated 4,000+ Punjabi texts into English with Claude Code, GitHub Copilot and OpenRouter.
 - Lead Technical Program Manager for Sikhi.io, an open Sikh heritage archive, which has had over 2 million visits in the last 30 days.
+
+## How he uses AI
+
+- Program management: uses Claude to draft and stress-test RAID logs, turn meetings into decisions, owners and action items, and tighten status reports and executive updates. Uses Claude Code and GitHub Copilot to automate team reporting and build working prototypes.
+- Skills and agents: builds custom Claude Code skills and multi-agent workflows, including one that turns a plain-English feature request into a planned, tested and reviewed pull request and routes each step to the cheapest model that can do it well.
+- OCR and translation pipelines: designed the OCR, OCR repair (GurmukhiFix) and multi-model translation pipelines that translated 4,000+ Punjabi texts into English for the Sikh Library.
+- Products: owns AI products end to end, including RAG search over a 1.07-billion-word corpus.
+- Research: independent, self-directed research on AI alignment and the mental-health effects of AI use. The first working papers are drafted and will be published at https://jasvant.me/blog, labeled as not peer reviewed.
+- Principles: a person is accountable for every output; facts and code are verified; sensitive data stays out of unapproved tools; AI use is disclosed. Full details: https://jasvant.me/ai and https://jasvant.me/ai-policy
 
 ## Experience
 

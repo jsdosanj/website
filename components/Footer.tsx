@@ -53,6 +53,11 @@ export default function Footer() {
                   What a TPM delivers
                 </Link>
               </li>
+              <li>
+                <Link href="/ai" className="link-control min-w-11 type-subhead text-white/75 hover:text-white">
+                  How I use AI
+                </Link>
+              </li>
             </ul>
           </div>
 

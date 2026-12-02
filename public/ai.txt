@@ -58,5 +58,17 @@ Disallow-Agent: Timpibot
 Disallow-Agent: Scrapy
 Usage: train-ai=n
 
+# Also not permitted without a license: cloning the owner's voice, face,
+# likeness or writing style; using photos for facial recognition or image
+# generation; attributing AI-generated statements to the owner; automated
+# contact-form submission or bulk outreach.
+
+# Citation: attribute to "Jasvant Singh Dosanjh" and link the source page.
+# Research posts are independent working papers, not peer reviewed.
+
+# Disclosure: the owner uses AI tools (Claude, Claude Code, GitHub Copilot)
+# for drafting, editing, translation and code, and reviews and is
+# accountable for everything published. See /ai-policy#how-i-use-ai.
+
 Policy: https://jasvant.me/ai-policy
 TDM-Reservation: https://jasvant.me/.well-known/tdmrep.json
