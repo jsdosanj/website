@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-beyond-the-book': {
+    eyebrow: 'research paper',
+    title: 'Beyond the Book: knowledge, sahaj and the self in the Sikh katha tradition',
+  },
   'blog-the-ai-race-just-fractured': {
     eyebrow: 'essay',
     title: 'The AI race just fractured, and the US did it to itself',

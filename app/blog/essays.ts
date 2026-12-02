@@ -21,7 +21,7 @@ export const categories: Category[] = [
     id: 'research',
     label: 'Research',
     description:
-      'Independent working papers on AI alignment and the mental-health effects of AI use. Not peer reviewed; methods and sources are shown so you can check them. The first papers are drafted and coming soon.',
+      'Independent papers on Sikh thought and scripture, AI alignment, and the mental-health effects of AI use. Not peer reviewed; methods and sources are shown so you can check them.',
   },
   {
     id: 'tech',
@@ -61,6 +61,14 @@ export type Essay = {
 };
 
 export const essays: Essay[] = [
+  {
+    slug: 'beyond-the-book',
+    title: 'Beyond the Book',
+    date: 'December 2, 2026',
+    published: '2026-12-02',
+    dek: 'Viddiā, sahaj, and the measure of knowledge in Giani Mal Singh’s Katha Praman Sagar: a close reading of how the Sikh katha tradition judges learning by what it does to the knower.',
+    category: 'research',
+  },
   {
     slug: 'the-ai-race-just-fractured',
     title: 'The AI race just fractured, and the US did it to itself',

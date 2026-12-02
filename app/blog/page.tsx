@@ -14,10 +14,10 @@ const page: PageDescriptor = {
   ogSlug: 'blog',
   title: 'Writing: Research, Tech, Religion & Philosophy',
   description:
-    'Writing by Jasvant Singh Dosanjh: independent research on AI alignment and AI’s mental-health effects (not peer reviewed), plus essays on tech, security, Sikhi, philosophy and life.',
+    'Writing by Jasvant Singh Dosanjh: independent research on Sikh thought, AI alignment and AI’s mental-health effects (not peer reviewed), plus essays on tech, security, Sikhi, philosophy and life.',
   keywords: [
     'Jasvant Dosanjh blog', 'Jasvant Singh Dosanjh writing', 'AI alignment research',
-    'AI and mental health', 'local AI', 'AI security essays', 'Sikhi essays', 'Sikh philosophy',
+    'AI and mental health', 'Sikh studies', 'Gurbani', 'katha', 'local AI', 'AI security essays', 'Sikhi essays', 'Sikh philosophy',
     'technology and religion', 'program management blog', 'independent AI research',
   ],
 };
@@ -71,8 +71,8 @@ export default function Blog() {
             </span>
           </h1>
           <p className="reveal mt-5 max-w-2xl text-ink-600 leading-relaxed">
-            Independent working papers on AI alignment and how AI affects mental health, essays on
-            technology and security, and writing on Sikhi, philosophy and life. Research is labeled
+            Independent papers on Sikh thought and scripture, AI alignment and how AI affects mental
+            health, essays on technology and security, and writing on Sikhi, philosophy and life. Research is labeled
             clearly as not peer reviewed, and every post shows its sources.
           </p>
           <div className="reveal mt-6 control-row">
