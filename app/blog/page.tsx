@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import BlogIndex from '@/components/BlogIndex';
 import Icon from '@/components/Icon';
 import Portrait from '@/components/Portrait';
 import JsonLd from '@/components/JsonLd';
@@ -6,25 +7,55 @@ import SectionHeading from '@/components/SectionHeading';
 import { posts as linkedinPosts } from '@/data/posts';
 import { site } from '@/data/site';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
-import { essays } from './essays';
+import { categories, categoryById, essays } from './essays';
 
 const page: PageDescriptor = {
   path: '/blog',
   ogSlug: 'blog',
-  title: 'Writing: AI, Security & GRC Essays',
+  title: 'Writing: Research, Tech, Religion & Philosophy',
   description:
-    'Essays by Jasvant Singh Dosanjh on AI, security, GRC and building local-first, privacy-respecting software, plus recent LinkedIn posts. RSS feed available.',
-  keywords: ['Jasvant Dosanjh blog', 'local AI', 'GRC writing', 'privacy-respecting software', 'security essays'],
+    'Writing by Jasvant Singh Dosanjh: independent research on AI alignment and AI’s mental-health effects (not peer reviewed), plus essays on tech, security, Sikhi, philosophy and life.',
+  keywords: [
+    'Jasvant Dosanjh blog', 'Jasvant Singh Dosanjh writing', 'AI alignment research',
+    'AI and mental health', 'local AI', 'AI security essays', 'Sikhi essays', 'Sikh philosophy',
+    'technology and religion', 'program management blog', 'independent AI research',
+  ],
 };
 
 export const metadata = pageMetadata(page);
 
 export default function Blog() {
   const postsUrl = `${site.socials.linkedin}/recent-activity/all/`;
+  const [latest] = essays;
+  const counts = Object.fromEntries(categories.map((c) => [c.id, essays.filter((e) => e.category === c.id).length]));
+
+  // The Blog node every post's `isPartOf` points at, with its posts listed so
+  // a crawler that lands here sees the whole body of work under one author.
+  const blog = {
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    '@id': `${site.url}/blog#blog`,
+    url: `${site.url}/blog`,
+    name: `${site.founder}: Writing`,
+    description: page.description,
+    inLanguage: 'en',
+    author: { '@id': `${site.url}/#person` },
+    publisher: { '@id': `${site.url}/#person` },
+    about: categories.map((c) => ({ '@type': 'Thing', name: c.label, description: c.description })),
+    blogPost: essays.map((e) => ({
+      '@type': e.category === 'research' ? 'ScholarlyArticle' : 'BlogPosting',
+      '@id': `${site.url}/blog/${e.slug}#article`,
+      headline: e.title,
+      url: `${site.url}/blog/${e.slug}`,
+      datePublished: e.published,
+      articleSection: categoryById(e.category).label,
+      author: { '@id': `${site.url}/#person` },
+    })),
+  };
 
   return (
     <>
-      <JsonLd data={pageGraph(page)} />
+      <JsonLd data={pageGraph(page, [blog])} />
 
       {/* ===================== HERO ===================== */}
       <section className="relative pt-36 sm:pt-48 pb-4 overflow-hidden">
@@ -34,55 +65,136 @@ export default function Blog() {
         />
         <div className="container-x relative">
           <p className="reveal is-visible eyebrow">Writing</p>
-          <h1 className="mt-4 type-display-2 text-navy-900" data-kinetic>
+          <h1 className="mt-4 type-display-2 text-navy-900 max-w-4xl" data-kinetic>
             <span className="kin-line">
-              <span className="kin-inner">Notes on AI, security &amp; building things that last</span>
+              <span className="kin-inner">Research, essays &amp; notes on tech, faith and ideas</span>
             </span>
           </h1>
-          <p className="reveal mt-4 max-w-2xl text-ink-600 leading-relaxed">
-            Occasional essays on local-first AI, resilience and compliance, and the craft of building
-            software people can actually trust.
+          <p className="reveal mt-5 max-w-2xl text-ink-600 leading-relaxed">
+            Independent working papers on AI alignment and how AI affects mental health, essays on
+            technology and security, and writing on Sikhi, philosophy and life. Research is labeled
+            clearly as not peer reviewed, and every post shows its sources.
           </p>
+          <div className="reveal mt-6 control-row">
+            <a href="/feed.xml" className="btn btn-secondary">
+              Subscribe via RSS
+            </a>
+            <Link href="/ai-policy#how-i-use-ai" className="btn btn-quiet">
+              How I use AI in my writing <Icon name="arrow" size={16} />
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* ===================== ESSAYS ===================== */}
-      <section className="container-x mt-12 sm:mt-16">
-        <div className="grid lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem] gap-10 xl:gap-16 items-start">
-        <ul className="space-y-5 max-w-3xl" role="list">
-          {essays.map((p) => (
-            <li key={p.slug} className="reveal">
-              <Link href={`/blog/${p.slug}`} className="group block card card-hover border-glow p-6 sm:p-6 btn-press">
-                <span className="type-label text-kesari-700">{p.date}</span>
-                <h2 className="mt-2 type-title-3 text-navy-900 group-hover:text-kesari-700 transition-colors">
-                  {p.title}
-                </h2>
-                <p className="mt-3 type-subhead text-ink-600">{p.dek}</p>
-                <span className="mt-4 link-control type-subhead font-semibold text-navy-700">
+      {/* ===================== LATEST ===================== */}
+      {latest && (
+        <section className="container-x mt-14" aria-labelledby="latest-heading">
+          <h2 id="latest-heading" className="sr-only">Latest post</h2>
+          <Link
+            href={`/blog/${latest.slug}`}
+            className="reveal group block card card-hover border-glow overflow-hidden btn-press"
+          >
+            <div className="grid md:grid-cols-[minmax(0,1fr)_16rem]">
+              <div className="p-6 sm:p-10">
+                <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span className="eyebrow">Latest · {categoryById(latest.category).label}</span>
+                  <span className="type-mono-sm text-ink-500">
+                    <time dateTime={latest.published}>{latest.date}</time>
+                  </span>
+                </span>
+                <p className="mt-4 type-title-1 text-navy-900 group-hover:text-kesari-700 transition-colors">
+                  {latest.title}
+                </p>
+                <p className="mt-4 max-w-2xl type-body text-ink-600 leading-relaxed">{latest.dek}</p>
+                <span className="mt-6 link-control type-subhead font-semibold text-navy-700">
                   Read the post <Icon name="arrow" size={16} />
                 </span>
+              </div>
+              <div
+                className="hidden md:grid place-items-center bg-gradient-to-br from-navy-800 to-navy-950 text-kesari-400 gurmukhi type-display-1"
+                aria-hidden="true"
+                lang="pa"
+              >
+                ੴ
+              </div>
+            </div>
+          </Link>
+        </section>
+      )}
+
+      {/* ===================== ALL POSTS ===================== */}
+      <section id="posts" className="container-x mt-20 scroll-mt-28">
+        <div className="grid lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem] gap-10 xl:gap-16 items-start">
+          <div className="max-w-3xl">
+            <h2 className="reveal type-title-1 text-navy-900">All writing</h2>
+            <div className="mt-6">
+              <BlogIndex
+                items={essays.map((e) => ({ ...e, categoryLabel: categoryById(e.category).label }))}
+                topics={categories.map((c) => ({ id: c.id, label: c.label, count: counts[c.id] ?? 0 }))}
+              />
+            </div>
+          </div>
+
+          <aside className="sticky top-28 space-y-6" aria-label="About the author">
+            <div className="hidden lg:block overflow-hidden rounded-3xl border border-paper-400">
+              <Portrait
+                src="/images/beyond-tudor.webp"
+                alt="Jasvant smiling in a violet turban and saffron shawl in front of a half-timbered house"
+                className="aspect-[3/4]"
+                focus="50% 50%"
+                sizes="22rem"
+              />
+            </div>
+            <div>
+              <p className="font-display type-title-4 text-navy-900">Jasvant Singh Dosanjh</p>
+              <p className="mt-1 type-subhead text-ink-600">
+                Technical Program Manager in Seattle. I build with AI every day, research what it does to
+                people, and write about technology, Sikhi and the questions in between.
+              </p>
+              <div className="mt-1 control-row">
+              <Link href="/about" className="link-control type-subhead font-semibold text-navy-700">
+                More about me <Icon name="arrow" size={16} />
               </Link>
+              <Link href="/ai" className="link-control type-subhead font-semibold text-navy-700">
+                How I use AI <Icon name="arrow" size={16} />
+              </Link>
+              </div>
+            </div>
+            <div className="card p-5">
+              <p className="type-label text-kesari-700">Research standards</p>
+              <p className="mt-2 type-footnote text-ink-600 leading-relaxed">
+                Research posts are independent working papers. They are not peer reviewed, they state
+                their methods and limits, and they link every source. Corrections are dated and noted
+                in the post.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      {/* ===================== TOPICS ===================== */}
+      <section className="container-x mt-24" aria-labelledby="topics-heading">
+        <div className="reveal">
+          <p className="eyebrow">Topics</p>
+          <h2 id="topics-heading" className="mt-3 type-title-1 text-navy-900">What I write about</h2>
+        </div>
+        <ul className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-3" role="list">
+          {categories.map((c) => (
+            <li key={c.id} className="reveal">
+              <a href={`/blog?topic=${c.id}#posts`} className="group card card-hover p-6 h-full flex flex-col btn-press">
+                <span className="flex items-center justify-between gap-3">
+                  <span className="type-title-4 text-navy-900 group-hover:text-kesari-700 transition-colors">
+                    {c.label}
+                  </span>
+                  <span className="type-mono-sm text-ink-500">
+                    {counts[c.id] ? `${counts[c.id]} ${counts[c.id] === 1 ? 'post' : 'posts'}` : 'Coming soon'}
+                  </span>
+                </span>
+                <span className="mt-3 type-subhead text-ink-600 leading-relaxed">{c.description}</span>
+              </a>
             </li>
           ))}
         </ul>
-
-        {/* The blank space to the right of the list, on wide screens. */}
-        <aside className="hidden lg:block sticky top-28" aria-label="About the author">
-          <div className="overflow-hidden rounded-3xl border border-paper-400">
-            <Portrait
-              src="/images/beyond-tudor.webp"
-              alt="Jasvant smiling in a violet turban and saffron shawl in front of a half-timbered house"
-              className="aspect-[3/4]"
-              focus="50% 50%"
-              sizes="22rem"
-            />
-          </div>
-          <p className="mt-4 font-display type-title-4 text-navy-900">Jasvant Singh Dosanjh</p>
-          <p className="mt-1 type-subhead text-ink-600">
-            Technical Program Manager. I write about AI, security and building software people can trust.
-          </p>
-        </aside>
-        </div>
       </section>
 
       {/* ===================== LINKEDIN POSTS ===================== */}

@@ -47,7 +47,8 @@ const ogPages = {
   seva: { eyebrow: 'ik onkar', title: 'Parchar & Seva' },
   contact: { eyebrow: 'technical program manager', title: "Let's connect." },
   resume: { eyebrow: 'résumé', title: 'Résumé' },
-  blog: { eyebrow: 'writing', title: 'Notes on AI, security & building things that last' },
+  blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
+  ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
   'blog-the-ai-race-just-fractured': {
     eyebrow: 'essay',
     title: 'The AI race just fractured, and the US did it to itself',

@@ -14,7 +14,7 @@ export const site = {
   /** Square face crop used for the logo, icons, structured data and social cards. */
   faceImage: '/images/logo-face.webp',
   /** ISO date of the last meaningful content change; feeds the sitemap's lastmod. Update it when content changes. */
-  lastUpdated: '2026-11-08',
+  lastUpdated: '2026-12-02',
   // Hire-me positioning
   openToWork: true,
   targetRole: 'Technical Program / Project Manager',

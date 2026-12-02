@@ -161,7 +161,9 @@ export const skillGroups: SkillGroup[] = [
       'LLM Evals & Guardrails',
       'HuggingFace Spaces & Datasets',
       'Claude Code',
+      'Claude Code Skills & Agents',
       'GitHub Copilot',
+      'AI Alignment Research',
     ],
   },
   {

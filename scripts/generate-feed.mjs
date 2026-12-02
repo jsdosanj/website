@@ -30,6 +30,7 @@ const items = [...src.matchAll(/\{\s*slug:[\s\S]*?\n  \},/g)].map((m) => {
     title: field(block, 'title'),
     published: field(block, 'published'),
     dek: field(block, 'dek'),
+    category: field(block, 'category'),
   };
 });
 if (items.length === 0) throw new Error('generate-feed: found no essays in app/blog/essays.ts');
@@ -42,7 +43,7 @@ const xml = `<?xml version="1.0" encoding="UTF-8"?>
   <channel>
     <title>${esc(AUTHOR)}: Writing</title>
     <link>${SITE}/blog</link>
-    <description>Essays on AI, security, GRC and building local-first, privacy-respecting software.</description>
+    <description>Research, essays and notes on tech, AI, Sikhi, philosophy and life by Jasvant Singh Dosanjh.</description>
     <language>en-us</language>
     <lastBuildDate>${rfc822(newest)}</lastBuildDate>
     <atom:link href="${SITE}/feed.xml" rel="self" type="application/rss+xml" />
@@ -54,6 +55,7 @@ ${items
       <guid isPermaLink="true">${SITE}/blog/${i.slug}</guid>
       <pubDate>${rfc822(i.published)}</pubDate>
       <dc:creator>${esc(AUTHOR)}</dc:creator>
+      <category>${esc(i.category)}</category>
       <description>${esc(i.dek)}</description>
     </item>`
   )

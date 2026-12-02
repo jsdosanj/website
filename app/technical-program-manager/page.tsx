@@ -111,6 +111,10 @@ const faqs: { q: string; a: string }[] = [
     a: 'Agile, Scrum, Waterfall and Lean delivery, with Jira, Confluence, Azure DevOps and Microsoft Project. He works under NIST, HIPAA and FERPA requirements and builds software with Claude Code, GitHub Copilot and OpenRouter.',
   },
   {
+    q: 'How does he use AI as a program manager?',
+    a: 'He uses Claude to draft and stress-test RAID logs, turn meetings into decisions and owners, and tighten status reports, and Claude Code and GitHub Copilot to automate team reporting and build prototypes. He also builds Claude Code skills and agents, OCR and translation pipelines, and AI products. Details are at jasvant.me/ai.',
+  },
+  {
     q: 'Does he hold the PMP certification?',
     a: 'He is currently studying for the PMP exam and has not scheduled it yet. He already holds the Jamf Pro Certified Technician and Google Cloud Digital Leader certifications and the PMI CPMAI micro-credential.',
   },

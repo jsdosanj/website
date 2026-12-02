@@ -1323,6 +1323,10 @@ h1, h2, h3, h4, h5, h6 {
   }
   .marquee__track {
     animation: none;
+    /* flex-shrink: 0 above would hold the track at its one-line width, so it
+       never wraps and pushes the page ~2,800px wide. Let it take the row. */
+    flex-shrink: 1;
+    width: 100%;
     flex-wrap: wrap;
     justify-content: center;
     row-gap: 0.35rem;
@@ -1383,7 +1387,8 @@ h1, h2, h3, h4, h5, h6 {
   transition-timing-function: ease-out;
 }
 .tab-btn:hover { color: var(--color-navy-800); }
-.tab-btn[aria-selected='true'] {
+.tab-btn[aria-selected='true'],
+.tab-btn[aria-pressed='true'] {
   color: var(--color-navy-900);
   background: color-mix(in srgb, var(--color-kesari-400) 26%, transparent);
 }
