@@ -33,16 +33,13 @@ export default async function ProductCard({ product }: { product: Product }) {
       <div className="relative -mx-6 -mt-6 sm:-mx-7 sm:-mt-7 mb-5 rounded-t-[0.9rem] overflow-hidden border-b border-navy-800/[0.10]">
         <ProductVisual product={product} />
         {product.openSource && (
-          <span className="absolute top-3 left-3 inline-flex items-center gap-1.5 rounded-md bg-navy-950/70 backdrop-blur px-2 py-1 type-mono-sm text-status-green border border-status-green/20">
-            <span className="h-1.5 w-1.5 rounded-full bg-status-green" />
-            open source
-          </span>
+          // The same RAG chip the case studies use, so status reads one way
+          // site-wide. (A dark translucent pill here was a holdover from the
+          // old dark theme and read as dark-on-dark on the light covers.)
+          <span className="absolute top-3 left-3 chip chip-delivered">open source</span>
         )}
         {product.freeLimited && (
-          <span className="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] inline-flex items-center gap-1.5 rounded-md bg-navy-950/70 backdrop-blur px-2 py-1 type-mono-sm text-kesari-300 border border-kesari-400/25">
-            <span className="h-1.5 w-1.5 rounded-full bg-kesari-400" />
-            free · limited time
-          </span>
+          <span className="absolute top-3 left-3 max-w-[calc(100%-1.5rem)] chip chip-recovered">free · limited time</span>
         )}
       </div>
 
