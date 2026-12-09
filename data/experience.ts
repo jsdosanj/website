@@ -264,7 +264,7 @@ export const volunteerRoles: Role[] = [
     bullets: [
       'Brought one nonprofit tech portfolio under a single roadmap, measured by Sikhi.io and all of its subsidiary projects now sitting under Everythings13, by owning every technology initiative as one program.',
       'Grew Sikhi.io into a global platform, measured by over 3 million unique visits per month from more than 140 countries, by directing the platform and its connected projects: sikhiuni.com, punjabiuni.com, sikh.jp and sikh.ae.',
-      'Took Sikhi.io to mobile, measured by a live iOS app on the App Store with an Android app next, by running market research, product design, agile delivery, QA and launch as one product program.',
+      'Took Sikhi.io to mobile, measured by an iOS app launched on the App Store in one month (now moving to a different account and being rebranded), by running market research, product design, agile delivery, QA and launch as one product program.',
     ],
   },
   {

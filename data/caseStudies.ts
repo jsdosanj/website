@@ -43,7 +43,7 @@ export const caseStudies: CaseStudy[] = [
     date: 'Oct 2026 – Nov 2026',
     status: 'delivered',
     summary:
-      'A platform with over 3 million unique visits a month and no native app. I ran one product program from market research through design, agile delivery and QA to a 1.0.0 App Store launch, with Android next.',
+      'A platform with over 3 million unique visits a month and no native app. I ran one product program from market research through design, agile delivery and QA to a 1.0.0 App Store launch, with Android next. The app is now off the App Store while it moves to a different account and is rebranded.',
     metrics: [
       { value: '1 month', label: 'from kickoff to 1.0.0 on the App Store' },
       { value: '1 week', label: 'sprint length' },
@@ -100,6 +100,7 @@ export const caseStudies: CaseStudy[] = [
       'Sikhi.io for iOS shipped as version 1.0.0 on the App Store in one month, built in one-week sprints and tested on iPhones and iPads',
       'SGGS translations in 112 languages, Dasam and Sarbloh translations in 32 languages and Mahan Kosh translations in 28 languages, produced through our own translation pipeline',
       'The first app to include the Faridkot Teeka in English',
+      'Current status: off the App Store while the app moves to a different account and is rebranded',
       'A fast Gurbani search, an iPad and desktop view with a presenter view, tools for parchariks and ragis, a Santhiya learning curriculum, close to 100,000 recordings and the 108FM location-aware radio',
       'Android app planned next, on the same research, backlog and translation foundation',
     ],

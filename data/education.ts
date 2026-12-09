@@ -3,7 +3,7 @@
 // targeted, then security, cloud, and endpoint.
 export const education = [
   {
-    credential: 'Bachelor’s in Interdisciplinary Studies, Minor in Information Technology',
+    credential: 'Bachelor’s in Interdisciplinary Studies, Concentration in Technology Management, Minor in Information Technology',
     school: 'Oakland University',
   },
   {
@@ -27,7 +27,7 @@ export const education = [
 ];
 
 export const certifications = [
-  'PMP, Project Management Professional (PMI): in progress (studying, exam not yet scheduled)',
+  'PMP, Project Management Professional (PMI): in progress (exam scheduled for December 15, 2026)',
   'Cognitive Project Management in AI, CPMAI™ (PMI)',
   'Fundamentals of Agile Project Management (PMI)',
   'Fundamentals of Predictive Project Management (PMI)',
