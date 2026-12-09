@@ -36,7 +36,7 @@ export const helpAreas = [
       'The programs that never end: hardware lifecycle, the device fleet, audit readiness, and the team that keeps them moving. I own the budget, the compliance posture and the people side of all three.',
     proof: [
       'Kept a $250K annual hardware program on budget as the only Workday buyer by forecasting with department heads and negotiating with Dell and Apple',
-      'Kept a 9-person team delivering through a 3-month leadership gap by setting up formal ticket-dispatch accountability',
+      'Kept a 9-person team delivering through a leadership gap by setting up formal ticket-dispatch accountability',
       'Assessed 40 servers and sent fix-it plans to department heads by leading the college’s NIST SP 800-53 audits',
     ],
   },
