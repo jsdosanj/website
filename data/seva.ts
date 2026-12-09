@@ -21,7 +21,7 @@ export const engagements: SevaEngagement[] = [
   {
     org: 'Basics of Sikhi, Everything’s 13 (North America)',
     role: 'Public Speaker & Parcharik',
-    date: 'Jun 2024 – Present',
+    date: 'Jan 2023 – Present',
     icon: 'mic',
     description:
       'Speak and teach at Sikh camps, universities, Gurdwaras, and interfaith events across the U.S., Canada, the U.K. and Malaysia, sharing Gurmat principles and encouraging people to live with purpose and compassion. I have given 60+ talks, including in San Jose, Vancouver, Calgary, Winnipeg, Seattle, Detroit and Kuala Lumpur. I teach campers from age 8 to 50 at camps of 30 to 600 people, and speak at events of 500+. I also run events across the Pacific Northwest, coordinate Amrit Sanchars worldwide, and teach Santhiya (correct pronunciation and understanding of Gurbani) to students around the world.',

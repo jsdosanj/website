@@ -12,9 +12,9 @@ import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadat
 const page: PageDescriptor = {
   path: '/products',
   ogSlug: 'products',
-  title: 'Products: Sikhi University, Sightline & Bastion',
+  title: 'Products: Open-Source Tools, Sikhi University & Sightline',
   description:
-    'Products by Jasvant Dosanjh: a 12-product GRC and security suite (Sightline, Bastion, Ward), the Sikh Library dataset, Sikhi University, and open-source tools.',
+    'Free open-source tools (Ledger, Cairn, GurmukhiFix), the Sikh Library dataset, Sikhi University, and a GRC suite (Sightline, Bastion, Ward) in development.',
   keywords: [
     'Sikhi University', 'Sightline', 'Bastion', 'GurmukhiFix', 'Cairn', 'SikhLibrary dataset',
     'Gurmukhi OCR', 'compliance software', 'GRC suite',

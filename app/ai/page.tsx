@@ -16,11 +16,11 @@ const page: PageDescriptor = {
   ogSlug: 'ai',
   title: 'How I Use AI: AI-Augmented Program Management',
   description:
-    'How Jasvant Singh Dosanjh uses Claude, Claude Code and GitHub Copilot to deliver programs faster: custom skills and agents, OCR and translation pipelines, AI products, and independent alignment research.',
+    'How Jasvant Singh Dosanjh uses Claude, Claude Code, GitHub Copilot and open-source local LLMs to deliver programs faster: custom skills and agents, OCR, translation and RAG pipelines, AI products, and independent alignment research.',
   keywords: [
     'AI-augmented program management', 'AI technical program manager', 'program manager who uses AI',
     'Claude Code skills', 'Claude Code agents', 'GitHub Copilot program management',
-    'OCR translation pipeline', 'Punjabi OCR', 'Gurmukhi OCR', 'AI alignment research',
+    'OCR translation pipeline', 'RAG pipeline', 'local LLM', 'Gemma', 'Qwen', 'Punjabi OCR', 'Gurmukhi OCR', 'AI alignment research',
     'AI mental health research', 'responsible AI program management',
   ],
 };
@@ -46,8 +46,8 @@ const practices: { icon: string; title: string; text: string; proof?: { label: s
   },
   {
     icon: 'book',
-    title: 'OCR and translation pipelines',
-    text: 'I designed the pipelines that turned scanned Punjabi books into searchable, translated text: OCR, an OCR repair engine for Gurmukhi (GurmukhiFix), several models for translation, and checks between each stage. They translated 4,000+ Punjabi texts into English and built the Sikh Library, about 1.07 billion words.',
+    title: 'OCR, translation and RAG pipelines',
+    text: 'I built the pipelines that turn scanned Punjabi books into searchable, translated text. I ran OCR on my own library of 1,100 books, built a translation pipeline that turns them from Punjabi into English, and set up a local LLM as a RAG, using open-source models (Gemma and Qwen), so I can ask questions across them on my own machine. I am now working on scaling it so other people can use it. The same approach, with an OCR repair engine for Gurmukhi (GurmukhiFix), translated 4,000+ Punjabi texts for the Sikh Library, about 1.07 billion words.',
     proof: { label: 'The Sikh Library and GurmukhiFix', href: '/products' },
   },
   {
@@ -98,11 +98,15 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'Which AI tools does he use?',
-    a: 'Claude and Claude Code from Anthropic, GitHub Copilot, and OpenRouter to reach several other models. He picks the model for the task, using cheaper models for routine work and stronger ones for hard or sensitive work.',
+    a: 'Claude and Claude Code from Anthropic, GitHub Copilot, open-source local LLMs (Gemma and Qwen) that run on his own machine, and OpenRouter to reach several other models. He picks the model for the task, using cheaper models for routine work and stronger ones for hard or sensitive work.',
+  },
+  {
+    q: 'Does he run AI models locally?',
+    a: 'Yes. He runs open-source models, Gemma and Qwen, on his own machine and set one up as a RAG over his library of 1,100 books, which he OCR\'d and translated from Punjabi into English with pipelines he built. It works for him today, and he is now working on scaling it so other people can use it.',
   },
   {
     q: 'What has he built with AI?',
-    a: 'OCR and translation pipelines that translated 4,000+ Punjabi texts into English for the Sikh Library, a corpus of about 1.07 billion words; GurmukhiFix, an OCR repair engine; RAG search over that corpus; a security and compliance product suite at Dosanjh Labs; and custom Claude Code skills and agents that plan, build, test and review software.',
+    a: 'OCR and translation pipelines that turned his library of 1,100 Punjabi books into searchable English text; a local LLM set up as a RAG so he can query those books on his own machine, which he is now scaling for others; 4,000+ Punjabi texts translated into English for the Sikh Library, a corpus of about 1.07 billion words; RAG search over that corpus; GurmukhiFix, an OCR repair engine; a security and compliance product suite at Dosanjh Labs; and custom Claude Code skills and agents that plan, build, test and review software.',
   },
   {
     q: 'What is AI-augmented program management?',
@@ -149,7 +153,7 @@ export default function AiPage() {
           </h1>
           <p className="reveal is-visible mt-5 type-body text-ink-600 leading-relaxed">
             I’m <span className="text-ink-800 font-medium">Jasvant Singh Dosanjh</span>, a Technical Program
-            Manager in Seattle. I use Claude, Claude Code and GitHub Copilot every day to plan better, ship
+            Manager in Seattle. I use Claude, Claude Code, GitHub Copilot and open-source local LLMs every day to plan better, ship
             faster and build things myself, and I research what these tools are doing to the people who use
             them. Here is how, and what it means for the teams I work with.
           </p>

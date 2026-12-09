@@ -45,17 +45,17 @@ export type MoreProject = {
 
 export const headlineProjects: LedProject[] = [
   {
-    title: '12-product security & compliance suite',
+    title: '12+ product security & compliance suite',
     mark: 'suite',
     status: 'active',
     facts: [
-      { label: 'Products', value: '12 live' },
+      { label: 'Products', value: '12+' },
       { label: 'Frameworks', value: '22+' },
       { label: 'Role', value: 'Owner' },
     ],
     org: 'Dosanjh Labs',
     date: '2026 – present',
-    text: 'Took a security and compliance suite from zero to market, with 12 live products covering GRC, HIPAA risk, vendor risk, policy management and incident response. I did it by owning product strategy, the roadmap and the full software lifecycle from requirements to deployment, using Agile sprints and AI tools (Claude Code, GitHub Copilot and OpenRouter) to keep releases moving.',
+    text: 'Built a security and compliance suite from zero, with 12+ products covering GRC, HIPAA risk, vendor risk, policy management and incident response. Three tools are released as free open source (Ledger, Cairn and GurmukhiFix) and the rest are in development. I did it by owning product strategy, the roadmap and the full software lifecycle from requirements to deployment, using Agile sprints and AI tools (Claude Code, GitHub Copilot and OpenRouter) to keep work moving.',
   },
   {
     title: 'Departmental onboarding program',

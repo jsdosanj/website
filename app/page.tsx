@@ -50,7 +50,7 @@ const principles = [
   {
     icon: 'sparkles',
     title: 'Estimates from someone who builds',
-    text: 'I still ship real products, like a 12-product compliance suite and OCR repair for endangered scripts, built with Claude Code, GitHub Copilot and OpenRouter. That is why my estimates hold up when engineering pushes back.',
+    text: 'I still build real products, like a 12+ product compliance suite and GurmukhiFix, a free open-source OCR repair tool for endangered scripts, built with Claude Code, GitHub Copilot and OpenRouter. That is why my estimates hold up when engineering pushes back.',
   },
   {
     icon: 'globe',
@@ -94,7 +94,7 @@ export default function Home() {
                 I’m <span className="text-white font-medium">Jasvant Singh Dosanjh</span>, a program
                 manager with 10 years in higher ed, healthcare, gaming and big tech. I own the roadmap,
                 the budget, the vendors and the software lifecycle. I built the process that moved eight
-                university departments onto central IT. I have also shipped 12 products, built a $750K
+                university departments onto central IT. I have also created 12+ products, released three as free open source, built a $750K
                 studio, and finished a six-month security migration with zero downtime.
               </p>
 

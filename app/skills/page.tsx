@@ -77,7 +77,7 @@ export default function Skills() {
               </div>
               <div className="mt-6 pt-6 hairline grid sm:grid-cols-3 gap-4 type-subhead">
                 <p className="text-ink-600">
-                  <span className="text-navy-900 font-medium">12 products</span>: shipped end to end,
+                  <span className="text-navy-900 font-medium">12+ products</span>: built end to end,
                   from requirements to deployment.
                 </p>
                 <p className="text-ink-600">

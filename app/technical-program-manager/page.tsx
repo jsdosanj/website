@@ -19,7 +19,7 @@ const page: PageDescriptor = {
   ogSlug: 'technical-program-manager',
   title: 'Technical Program Manager: What I Deliver',
   description:
-    'What a technical program manager does, and the results Jasvant Singh Dosanjh has delivered: 8 departments onto central IT, 12 products, zero-downtime migrations.',
+    'What a technical program manager does, and the results Jasvant Singh Dosanjh has delivered: 8 departments onto central IT, 12+ products, zero-downtime migrations.',
   keywords: [
     'what does a technical program manager do', 'technical program manager Seattle',
     'technical program manager San Francisco', 'remote technical program manager',
@@ -39,7 +39,7 @@ const facts: { label: string; value: React.ReactNode }[] = [
   {
     label: 'Recent results',
     value:
-      'Moved 8 University of Washington departments onto central IT with one repeatable process. Shipped 12 security and compliance products. Finished a six-month security migration with zero downtime.',
+      'Moved 8 University of Washington departments onto central IT with one repeatable process. Built 12+ security and compliance products, three of them released as free open source. Finished a six-month security migration with zero downtime.',
   },
   {
     label: 'Certifications',
@@ -75,8 +75,8 @@ const results = [
     href: '/about',
   },
   {
-    stat: '12 products',
-    text: 'shipped end to end in a security and compliance suite, from requirements to deployment, including Sightline, which brings 22+ compliance frameworks into one dashboard.',
+    stat: '12+ products',
+    text: 'built end to end in a security and compliance suite, from requirements to deployment. Three are released as free open source. The rest are in development, including Sightline, which brings 22+ compliance frameworks into one dashboard.',
     href: '/products',
   },
 ];
@@ -92,7 +92,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'Who is Jasvant Singh Dosanjh?',
-    a: 'Jasvant Singh Dosanjh is a Technical Program Manager based in Seattle, Washington, with 10+ years of experience in higher education, healthcare, gaming and big tech. He built the repeatable process that moved eight University of Washington departments onto central IT, and he founded Dosanjh Labs, which has shipped 12 security and compliance products.',
+    a: 'Jasvant Singh Dosanjh is a Technical Program Manager based in Seattle, Washington, with 10+ years of experience in higher education, healthcare, gaming and big tech. He built the repeatable process that moved eight University of Washington departments onto central IT, and he founded Dosanjh Labs, which has built 12+ security and compliance products. Three are free and open source, and the rest are in development.',
   },
   {
     q: 'What has Jasvant delivered as a program manager?',
