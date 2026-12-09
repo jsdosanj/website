@@ -27,7 +27,7 @@ export const education = [
 ];
 
 export const certifications = [
-  'PMP, Project Management Professional (PMI): in progress (exam scheduled for December 15, 2026)',
+  'Project Management Professional (PMP), Project Management Institute (PMI), 2026 to Present',
   'Cognitive Project Management in AI, CPMAI™ (PMI)',
   'Fundamentals of Agile Project Management (PMI)',
   'Fundamentals of Predictive Project Management (PMI)',
