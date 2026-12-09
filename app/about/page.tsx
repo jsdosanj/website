@@ -55,7 +55,7 @@ const raid = [
     heading: 'Issues',
     rule: 'Owned by a name, not a team.',
     text: 'Work assigned to "IT" is work nobody has picked up. Every open issue gets a person and a date, and the dispatch is visible enough that the team can hold each other to it.',
-    evidence: 'During a three-month leadership gap, set up formal ticket-dispatch accountability across a 9-person team that included 4 union civil-service staff, and service never dropped.',
+    evidence: 'During a leadership gap, set up formal ticket-dispatch accountability across a 9-person team that included 4 union civil-service staff, and service never dropped.',
   },
   {
     key: 'D',
