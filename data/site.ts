@@ -4,7 +4,7 @@ export const site = {
   tagline: 'Programs that ship: scoped, staffed and measured.',
   shortTagline: 'Technical Program Manager in Seattle',
   description:
-    'Jasvant Singh Dosanjh is a Technical Program Manager with 10+ years of experience in higher education, healthcare, gaming and big tech. He built the repeatable process that moved eight University of Washington departments onto central IT. He has built 12+ security and compliance products (three released as free open source), run $250K and $750K budgets, led a team of 9, and finished a six-month security migration with zero downtime. He uses Agile and Waterfall, owns the software lifecycle from requirements to deployment, and manages risk under HIPAA, FERPA and NIST rules. He builds with Claude Code, GitHub Copilot and OpenRouter. He is currently studying for the PMP exam and has not scheduled it yet.',
+    'Jasvant Singh Dosanjh is a Technical Program Manager with 10+ years of experience in higher education, healthcare, gaming and big tech. He built the repeatable process that moved eight University of Washington departments onto central IT. He has built 12+ security and compliance products (three released as free open source), run $250K and $750K budgets, led a team of 9, and finished a six-month security migration with zero downtime. He uses Agile and Waterfall, owns the software lifecycle from requirements to deployment, and manages risk under HIPAA, FERPA and NIST rules. He builds with Claude Code, GitHub Copilot and OpenRouter. He has scheduled the PMP exam for December 15, 2026.',
   location: 'Seattle, WA · San Francisco, CA · Remote (USA)',
   /** Full sentence for places that have room for it. */
   workPreference: 'Looking for Technical Program Manager and Technical Project Manager roles, hybrid or onsite in Seattle, WA and San Francisco, CA, or remote anywhere in the USA.',
@@ -33,7 +33,7 @@ export const site = {
   // the roles being targeted. Superseded IT Manager / Senior Systems Engineer
   // variants were removed rather than left to go stale; they remain in git history.
   resumes: [
-    { label: 'Technical Program Manager', short: 'Program Manager', href: '/resumes/JSD Technical Program Manager Resume Nov 2026.pdf', primary: true },
+    { label: 'Technical Program Manager', short: 'Program Manager', href: '/resumes/JSD Technical Program Manager Resume Dec 2026.pdf', primary: true },
   ],
 };
 

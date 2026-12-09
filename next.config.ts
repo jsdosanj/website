@@ -47,6 +47,7 @@ const nextConfig: NextConfig = {
       'JSD Systems Engineer Resume June 2026',
       'JSD Technical Program Manager Resume Sept 2026',
       'JSD Technical Program Manager Resume Oct 2026',
+      'JSD Technical Program Manager Resume Nov 2026',
     ];
     return [
       // robots.txt used to name this file; the sitemap has always been /sitemap.xml.

@@ -63,7 +63,7 @@ export const skillGroups: SkillGroup[] = [
   {
     title: 'Leadership & Team Management',
     icon: 'spark',
-    blurb: 'Getting people, vendors and executives working toward one outcome, including the hard version: someone else’s team during a vacancy.',
+    blurb: 'Getting people, vendors and executives working toward one outcome, including the hard version: someone else’s team during vacancies.',
     skills: [
       'People Management',
       'Union Staff Management',

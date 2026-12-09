@@ -41,21 +41,21 @@ const raid = [
     heading: 'Risks',
     rule: 'Surfaced in week two, not week ten.',
     text: 'A risk raised early is a scheduling conversation; the same risk raised late is an apology. I would rather give a later date I can hold than an early one that slips twice, and I would rather be the one who names the problem.',
-    evidence: 'Planned a six-month, multi-building security migration one building at a time, so a failure could never take the whole college down. Zero downtime.',
+    evidence: 'Planned a six-month, multi-building security migration one building at a time, so a failure could never take the whole department down, and so the devices were no longer exposed to everyone or open to hackers. Zero downtime.',
   },
   {
     key: 'A',
     heading: 'Assumptions',
     rule: 'Written down, then re-tested.',
     text: 'Most slipped programs were scoped on an assumption nobody wrote down. I put them on the page where stakeholders can disagree with them early, and I revisit them when the ground moves.',
-    evidence: 'Forecast a $250K annual hardware program with department heads, not for them, so the device counts were their numbers, matched to their budgets, before a purchase order was raised.',
+    evidence: 'Built the $250K annual hardware forecast with department heads, not for them. The device counts were theirs, matched to their budgets before any purchase order was raised.',
   },
   {
     key: 'I',
     heading: 'Issues',
     rule: 'Owned by a name, not a team.',
     text: 'Work assigned to "IT" is work nobody has picked up. Every open issue gets a person and a date, and the dispatch is visible enough that the team can hold each other to it.',
-    evidence: 'During a leadership gap, set up formal ticket-dispatch accountability across a 9-person team that included 4 union civil-service staff, and service never dropped.',
+    evidence: 'During multiple leadership gaps, set up formal ticket-dispatch accountability across a 9-person team that included 4 union civil-service staff, and service never dropped.',
   },
   {
     key: 'D',
@@ -71,11 +71,6 @@ const raid = [
 // ended green is a different (harder) claim than one that was never red.
 const statusChip = { delivered: 'chip-delivered', active: 'chip-active', recovered: 'chip-recovered' } as const;
 const statusLabel = { delivered: 'Delivered', active: 'In flight', recovered: 'Recovered' } as const;
-
-const philosophyQuotes = [
-  { text: 'What truly sets him apart is how approachable, patient, and generous he is with that expertise.', name: 'Kevin P. Thompson', role: 'Associate Dean for Advancement, UW' },
-  { text: 'In a space often occupied by people unable to explain complexity, Jasvant has always valued being the complete opposite.', name: 'Tiffany Calverley', role: 'Director of Development, Social Sciences, UW' },
-];
 
 /** One card in the "Things I build" showcase. */
 function ShowcaseCard({ p }: { p: Product }) {
@@ -276,8 +271,8 @@ export default function About() {
         {/* The senior difference */}
         <div className="turn mt-8 relative card border-glow overflow-hidden p-8 sm:p-10">
           <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full bg-kesari-500/10 blur-3xl" aria-hidden="true" />
-          <div className="relative grid lg:grid-cols-[1.25fr_1fr] gap-8 items-center">
-            <div className="min-w-0">
+          <div className="relative">
+            <div className="min-w-0 max-w-3xl">
               <h3 className="type-title-3 text-navy-900">Depth you can trust, explained so everyone gets it</h3>
               <p className="mt-4 text-ink-600 leading-relaxed">
                 The part I take most seriously is understanding a system well enough to explain it
@@ -287,17 +282,34 @@ export default function About() {
                 between a program that stalls in status meetings and one that ships.
               </p>
             </div>
-            <div className="space-y-4">
-              {philosophyQuotes.map((q) => (
-                <figure key={q.name} className="rounded-xl bg-paper-200/60 border border-navy-800/[0.10] p-5">
-                  <blockquote className="type-subhead leading-relaxed text-ink-700">“{q.text}”</blockquote>
-                  <figcaption className="mt-3 type-caption text-ink-500">
-                    {q.name}, <span className="text-ink-600">{q.role}</span>
-                  </figcaption>
-                </figure>
-              ))}
-            </div>
           </div>
+        </div>
+      </section>
+
+      {/* ===================== RECOMMENDATIONS ===================== */}
+      <section className="container-x mt-28">
+        <SectionHeading eyebrow="In their words" title="Recommendations" />
+        <div className="mt-10 grid gap-5 md:grid-cols-3">
+          {recommendations.map((r) => (
+            <figure key={r.name} className="reveal card p-6 flex flex-col">
+              <div className="text-kesari-500/55 font-display type-display-2 leading-none" aria-hidden="true">
+                “
+              </div>
+              <blockquote className="-mt-3 type-subhead leading-relaxed text-ink-700 flex-1">{r.text}</blockquote>
+              <figcaption className="mt-5 pt-5 hairline">
+                <p className="font-display type-subhead font-semibold text-navy-900">{r.name}</p>
+                <p className="type-caption text-ink-500 mt-0.5">{r.title}</p>
+                <a
+                  href={r.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-control type-caption text-navy-600 hover:underline underline-offset-4"
+                >
+                  <Icon name="linkedin" size={13} /> LinkedIn
+                </a>
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </section>
 
@@ -526,33 +538,6 @@ export default function About() {
               ))}
             </ul>
           </div>
-        </div>
-      </section>
-
-      {/* ===================== RECOMMENDATIONS ===================== */}
-      <section className="container-x mt-28">
-        <SectionHeading eyebrow="In their words" title="Recommendations" />
-        <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {recommendations.map((r) => (
-            <figure key={r.name} className="reveal card p-6 flex flex-col">
-              <div className="text-kesari-500/55 font-display type-display-2 leading-none" aria-hidden="true">
-                “
-              </div>
-              <blockquote className="-mt-3 type-subhead leading-relaxed text-ink-700 flex-1">{r.text}</blockquote>
-              <figcaption className="mt-5 pt-5 hairline">
-                <p className="font-display type-subhead font-semibold text-navy-900">{r.name}</p>
-                <p className="type-caption text-ink-500 mt-0.5">{r.title}</p>
-                <a
-                  href={r.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="link-control type-caption text-navy-600 hover:underline underline-offset-4"
-                >
-                  <Icon name="linkedin" size={13} /> LinkedIn
-                </a>
-              </figcaption>
-            </figure>
-          ))}
         </div>
       </section>
 

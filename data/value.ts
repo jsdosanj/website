@@ -36,7 +36,7 @@ export const helpAreas = [
       'The programs that never end: hardware lifecycle, the device fleet, audit readiness, and the team that keeps them moving. I own the budget, the compliance posture and the people side of all three.',
     proof: [
       'Kept a $250K annual hardware program on budget as the only Workday buyer by forecasting with department heads and negotiating with Dell and Apple',
-      'Kept a 9-person team delivering through a leadership gap by setting up formal ticket-dispatch accountability',
+      'Kept a 9-person team delivering through multiple leadership gaps by setting up formal ticket-dispatch accountability',
       'Assessed 40 servers and sent fix-it plans to department heads by leading the college’s NIST SP 800-53 audits',
     ],
   },
@@ -83,7 +83,7 @@ export const metricGroups: MetricGroup[] = [
     title: 'Scale',
     icon: 'server',
     metrics: [
-      { value: '9', label: 'person team led through a vacancy', source: 'UW · incl. 4 union civil-service staff' },
+      { value: '9', label: 'person team led through vacancies', source: 'UW · incl. 4 union civil-service staff' },
       { value: '15,000', label: 'students equipped 1:1', source: 'Rochester · one device per student, 31 schools inventoried' },
       { value: '2,000+', label: 'devices on zero-touch enrollment', source: 'UW · Autopilot + Jamf pipeline' },
       { value: '5,000+', label: 'engineers unblocked on Linux', source: 'Meta · BeyondTrust porting docs' },
