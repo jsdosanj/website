@@ -53,7 +53,7 @@ The goal is for a search on any topic the site covers to surface the name. The l
 
 LinkedIn ranks profiles on keyword match in the headline, about section, job titles and skills, then on connection distance, profile completeness and recent activity.
 
-- **Headline** (220 characters). Lead with the target title and location terms, then proof. For example: `Technical Program Manager | Seattle & San Francisco | 8 departments onto central IT, 12 products shipped, zero-downtime migrations | Higher Ed, Healthcare, GRC`
+- **Headline** (220 characters). Lead with the target title and location terms, then proof. For example: `Technical Program Manager | Seattle & San Francisco | 8 departments onto central IT, 12+ products built, zero-downtime migrations | Higher Ed, Healthcare, GRC`
 - **About.** The first 300 characters show before "see more", so put the title, location and best results there. Repeat the exact phrases people search: technical program manager, technical project manager, IT program manager, roadmap, risk, budget, vendor management, HIPAA, NIST.
 - **Experience.** Use the same job titles as your résumé. For UW, use the HR title and the two job titles as separate positions under one employer. Put results in the first line of each role.
 - **Skills.** Pin the top three: Technical Program Management, Program Management, Project Management. Then Agile, Risk Management, Budget Management, Vendor Management, Stakeholder Management, HIPAA, NIST. Ask colleagues to endorse the top three.

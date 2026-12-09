@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next';
+import { site } from './data/site';
 
 // Content-Security-Policy. Next inlines its bootstrap script and the site
 // emits JSON-LD, so script-src needs 'unsafe-inline' (a nonce would force every
@@ -36,7 +37,8 @@ const nextConfig: NextConfig = {
   // those as "Not found (404)". A permanent redirect hands the old URL's
   // standing to its replacement instead of dropping it.
   async redirects() {
-    const currentResume = '/resumes/JSD%20Technical%20Program%20Manager%20Resume%20Oct%202026.pdf';
+    // Read from data/site.ts so a new résumé never leaves these pointing at a dead file.
+    const currentResume = encodeURI(site.resumes[0]!.href);
     const retiredResumes = [
       'JSD IT Manager Resume Aug 2026',
       'JSD IT Manager Resume June 2026',
@@ -44,6 +46,7 @@ const nextConfig: NextConfig = {
       'JSD Senior Systems Engineer Resume Aug 2026',
       'JSD Systems Engineer Resume June 2026',
       'JSD Technical Program Manager Resume Sept 2026',
+      'JSD Technical Program Manager Resume Oct 2026',
     ];
     return [
       // robots.txt used to name this file; the sitemap has always been /sitemap.xml.

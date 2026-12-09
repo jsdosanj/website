@@ -4,7 +4,7 @@ export const site = {
   tagline: 'Programs that ship: scoped, staffed and measured.',
   shortTagline: 'Technical Program Manager in Seattle',
   description:
-    'Jasvant Singh Dosanjh is a Technical Program Manager with 10+ years of experience in higher education, healthcare, gaming and big tech. He built the repeatable process that moved eight University of Washington departments onto central IT. He has shipped 12 security and compliance products, run $250K and $750K budgets, led a team of 9, and finished a six-month security migration with zero downtime. He uses Agile and Waterfall, owns the software lifecycle from requirements to deployment, and manages risk under HIPAA, FERPA and NIST rules. He builds with Claude Code, GitHub Copilot and OpenRouter. He is currently studying for the PMP exam and has not scheduled it yet.',
+    'Jasvant Singh Dosanjh is a Technical Program Manager with 10+ years of experience in higher education, healthcare, gaming and big tech. He built the repeatable process that moved eight University of Washington departments onto central IT. He has built 12+ security and compliance products (three released as free open source), run $250K and $750K budgets, led a team of 9, and finished a six-month security migration with zero downtime. He uses Agile and Waterfall, owns the software lifecycle from requirements to deployment, and manages risk under HIPAA, FERPA and NIST rules. He builds with Claude Code, GitHub Copilot and OpenRouter. He is currently studying for the PMP exam and has not scheduled it yet.',
   location: 'Seattle, WA · San Francisco, CA · Remote (USA)',
   /** Full sentence for places that have room for it. */
   workPreference: 'Looking for Technical Program Manager and Technical Project Manager roles, hybrid or onsite in Seattle, WA and San Francisco, CA, or remote anywhere in the USA.',
@@ -23,7 +23,7 @@ export const site = {
     'Technical Project Manager',
   ],
   positioning:
-    'Technical Program Manager with 10+ years of experience in higher ed, healthcare, gaming and big tech. I own the roadmap, the budget, the vendors and the full software lifecycle. I built the repeatable process that moved eight university departments onto central IT. I have shipped 12 security and compliance products, run $250K and $750K programs, led a team of 9 that included union staff, and finished a six-month, multi-building security migration with zero downtime. I write the runbook, read the audit control, and still hold the roadmap.',
+    'Technical Program Manager with 10+ years of experience in higher ed, healthcare, gaming and big tech. I own the roadmap, the budget, the vendors and the full software lifecycle. I built the repeatable process that moved eight university departments onto central IT. I have built 12+ security and compliance products, released three as free open source, run $250K and $750K programs, led a team of 9 that included union staff, and finished a six-month, multi-building security migration with zero downtime. I write the runbook, read the audit control, and still hold the roadmap.',
   socials: {
     linkedin: 'https://linkedin.com/in/jasvantsd',
     github: 'https://github.com/jsdosanj',

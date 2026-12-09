@@ -13,7 +13,7 @@ export const helpAreas = [
     blurb:
       'I run programs with many workstreams from start to finish: strategy, roadmap, budget and the software lifecycle underneath them. Engineering, vendors and leadership all work from one plan they can trust.',
     proof: [
-      'Shipped 12 live security and compliance products by owning strategy, the roadmap and the software lifecycle from requirements to deployment',
+      'Built 12+ security and compliance products, and released three as free open source, by owning strategy, the roadmap and the software lifecycle from requirements to deployment',
       'Brought 22+ compliance frameworks into one dashboard by building Sightline on top of the tools an organization already runs',
       'Helped a startup raise $2M+ from Nestlé and the Chilean government by defining MVP requirements and managing stakeholders through launch',
     ],
@@ -62,7 +62,7 @@ export const metricGroups: MetricGroup[] = [
     title: 'Delivery',
     icon: 'workflow',
     metrics: [
-      { value: '12', label: 'products shipped end to end', source: 'Dosanjh Labs · requirements → CI/CD' },
+      { value: '12+', label: 'products built end to end, 3 open source', source: 'Dosanjh Labs · requirements → CI/CD' },
       { value: '8', label: 'departments moved onto central IT', source: 'UW · Dean’s Office onboarding program' },
       { value: 'Zero', label: 'downtime across a 6-month migration', source: 'UW · multi-building security cutover' },
       { value: '96', unit: '%', label: 'faster response, 48 hrs to 2', source: 'UW · Speech & Hearing Clinic' },
