@@ -96,7 +96,7 @@ export const headlineProjects: LedProject[] = [
     ],
     org: 'University of Washington',
     date: '2025 – 2026',
-    text: 'Kept college-wide IT running through a leadership gap, with a 9-person infrastructure and help desk team (4 of them union civil-service staff) working with no break in service. I did it by leading the team day to day, owning work assignments and setting up formal ticket-dispatch accountability that lasted beyond the gap.',
+    text: 'Kept college-wide IT running through multiple leadership gaps, with a 9-person infrastructure and help desk team (4 of them union civil-service staff) working with no break in service. I did it by leading the team day to day, owning work assignments and setting up formal ticket-dispatch accountability that lasted beyond the gap.',
   },
   {
     title: 'Zero-to-one gaming-studio IT buildout',

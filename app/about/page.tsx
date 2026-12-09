@@ -41,21 +41,21 @@ const raid = [
     heading: 'Risks',
     rule: 'Surfaced in week two, not week ten.',
     text: 'A risk raised early is a scheduling conversation; the same risk raised late is an apology. I would rather give a later date I can hold than an early one that slips twice, and I would rather be the one who names the problem.',
-    evidence: 'Planned a six-month, multi-building security migration one building at a time, so a failure could never take the whole college down. Zero downtime.',
+    evidence: 'Planned a six-month, multi-building security migration one building at a time, so a failure could never take the whole department down. Zero downtime.',
   },
   {
     key: 'A',
     heading: 'Assumptions',
     rule: 'Written down, then re-tested.',
     text: 'Most slipped programs were scoped on an assumption nobody wrote down. I put them on the page where stakeholders can disagree with them early, and I revisit them when the ground moves.',
-    evidence: 'Forecast a $250K annual hardware program with department heads, not for them, so the device counts were their numbers, matched to their budgets, before a purchase order was raised.',
+    evidence: 'Built the $250K annual hardware forecast with department heads, not for them. The device counts were theirs, matched to their budgets before any purchase order was raised.',
   },
   {
     key: 'I',
     heading: 'Issues',
     rule: 'Owned by a name, not a team.',
     text: 'Work assigned to "IT" is work nobody has picked up. Every open issue gets a person and a date, and the dispatch is visible enough that the team can hold each other to it.',
-    evidence: 'During a leadership gap, set up formal ticket-dispatch accountability across a 9-person team that included 4 union civil-service staff, and service never dropped.',
+    evidence: 'During multiple leadership gaps, set up formal ticket-dispatch accountability across a 9-person team that included 4 union civil-service staff, and service never dropped.',
   },
   {
     key: 'D',
@@ -301,6 +301,33 @@ export default function About() {
         </div>
       </section>
 
+      {/* ===================== RECOMMENDATIONS ===================== */}
+      <section className="container-x mt-28">
+        <SectionHeading eyebrow="In their words" title="Recommendations" />
+        <div className="mt-10 grid gap-5 md:grid-cols-3">
+          {recommendations.map((r) => (
+            <figure key={r.name} className="reveal card p-6 flex flex-col">
+              <div className="text-kesari-500/55 font-display type-display-2 leading-none" aria-hidden="true">
+                “
+              </div>
+              <blockquote className="-mt-3 type-subhead leading-relaxed text-ink-700 flex-1">{r.text}</blockquote>
+              <figcaption className="mt-5 pt-5 hairline">
+                <p className="font-display type-subhead font-semibold text-navy-900">{r.name}</p>
+                <p className="type-caption text-ink-500 mt-0.5">{r.title}</p>
+                <a
+                  href={r.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="link-control type-caption text-navy-600 hover:underline underline-offset-4"
+                >
+                  <Icon name="linkedin" size={13} /> LinkedIn
+                </a>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
       {/* ===================== PROGRAMS I'VE LED ===================== */}
       <section className="container-x mt-28">
         <SectionHeading eyebrow="Selected work" title="Programs & projects I’ve led" align="center">
@@ -526,33 +553,6 @@ export default function About() {
               ))}
             </ul>
           </div>
-        </div>
-      </section>
-
-      {/* ===================== RECOMMENDATIONS ===================== */}
-      <section className="container-x mt-28">
-        <SectionHeading eyebrow="In their words" title="Recommendations" />
-        <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {recommendations.map((r) => (
-            <figure key={r.name} className="reveal card p-6 flex flex-col">
-              <div className="text-kesari-500/55 font-display type-display-2 leading-none" aria-hidden="true">
-                “
-              </div>
-              <blockquote className="-mt-3 type-subhead leading-relaxed text-ink-700 flex-1">{r.text}</blockquote>
-              <figcaption className="mt-5 pt-5 hairline">
-                <p className="font-display type-subhead font-semibold text-navy-900">{r.name}</p>
-                <p className="type-caption text-ink-500 mt-0.5">{r.title}</p>
-                <a
-                  href={r.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="link-control type-caption text-navy-600 hover:underline underline-offset-4"
-                >
-                  <Icon name="linkedin" size={13} /> LinkedIn
-                </a>
-              </figcaption>
-            </figure>
-          ))}
         </div>
       </section>
 
