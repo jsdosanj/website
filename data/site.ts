@@ -33,7 +33,7 @@ export const site = {
   // the roles being targeted. Superseded IT Manager / Senior Systems Engineer
   // variants were removed rather than left to go stale; they remain in git history.
   resumes: [
-    { label: 'Technical Program Manager', short: 'Program Manager', href: '/resumes/JSD Technical Program Manager Resume Nov 2026.pdf', primary: true },
+    { label: 'Technical Program Manager', short: 'Program Manager', href: '/resumes/JSD Technical Program Manager Resume Dec 2026.pdf', primary: true },
   ],
 };
 
