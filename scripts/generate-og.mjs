@@ -49,6 +49,7 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-the-discerning-mind': { eyebrow: 'research paper', title: 'The Discerning Mind' },
   'blog-the-hidden-jewel': {
     eyebrow: 'research paper',
     title: 'The Hidden Jewel: tasting, telling and the jewel that cannot be hidden',

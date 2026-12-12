@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-discerning-mind',
+    title: 'The Discerning Mind',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Bibek in Gurbani, the rahitnamas and the langar: how discernment of the mind became a rule of the kitchen, and why it must never become pride.',
+    category: 'research',
+  },
+  {
     slug: 'the-hidden-jewel',
     title: 'The Hidden Jewel',
     date: 'December 12, 2026',

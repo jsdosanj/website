@@ -326,3 +326,50 @@ Academic and historical sources used, all confirmed through Crossref or OpenAlex
 - Yaden et al. 2016, doi 10.1037/rel0000043 (author list checked against Crossref)
 - Sosis & Bressler 2003, doi 10.1177/1069397103037002003
 - Grewal 2011, doi 10.1093/acprof:oso/9780198070740.003.0003 (container "History, Literature, and Identity")
+
+## The Discerning Mind (Gurmat Bibek): `app/blog/the-discerning-mind`
+
+| Lecture claim / citation | Verified as | Notes |
+|---|---|---|
+| ਬਿਬੇਕ ਬੁਧੀ ਸੁਖਿ ਰੈਣਿ ਵਿਹਾਣੀ, called a "diagnosis of loss" | Ang 772, Guru Amar Das, Suhi ✓; the line is **positive** (what the Guru's teaching gives) | Paper corrects the reading. |
+| ਬਾਬਾ ਹੋਰੁ ਖਾਣਾ ਖੁਸੀ ਖੁਆਰੁ as a dietary rule | Ang 16, Guru Nanak, Sri Raag ✓; the preceding verse makes all "flavours" spiritual (believing, listening, speaking) | Paper reads it as a teaching about what nourishes, not a diet. |
+| ਘਾਲਿ ਖਾਇ ਕਿਛੁ ਹਥਹੁ ਦੇਇ | Ang 1245, Guru Nanak, salok in Sarang ki Var ✓ | |
+| ਹਕੁ ਪਰਾਇਆ ਨਾਨਕਾ | Ang 141, Guru Nanak, salok in Majh ki Var ✓ | |
+| ਸਾਕਤ ਹਰਿ ਰਸ ਸਾਦੁ ਨ ਜਾਣਿਆ, "Ang 171" | **Ang 13**, Guru Ram Das, Sohila | |
+| ਨਿੰਦਾ ਭਲੀ ਕਿਸੈ ਕੀ ਨਾਹੀ | Ang 755 ✓, **Guru Amar Das**, Suhi | |
+| ਸੁਣਿਐ ਸਿਧ ਪੀਰ ਸੁਰਿ ਨਾਥ, "pauri 11" | Ang 2, Japji **pauri 8** | |
+| ਮਿਠ ਬੋਲੜਾ ਜੀ ਹਰਿ ਸਜਣੁ, "Ang 488" | **Ang 784**, Guru Arjan, Suhi | |
+| ਝਾਲਾਘੇ ਉਠਿ ਨਾਮੁ ਜਪਿ, "Ang 305" | **Ang 255**, Guru Arjan, Gauri Bavan Akhri salok | Not quoted in paper. |
+| ਸਾਕਤ ਸੰਗੁ ਨ ਕੀਜਈ ਪਿਆਰੇ, "Ang 680" | **Ang 641**, Guru Arjan, Sorath | |
+| "Ang 480 on saakat sangat" | No ਸਾਕਤ line on Ang 480 | Paper uses Ang 641 and Kabir's salok 93 (Ang 1369). |
+| ਸਤਿਗੁਰ ਬਾਝਹੁ ਗੁਰੁ ਨਹੀ ਕੋਈ ਨਿਗੁਰੇ ਕਾ ਹੈ ਨਾਉ ਬੁਰਾ, "Ang 434", called "the most direct statement on eating from nigure" | **Ang 435**, Guru Amar Das, Asa Patti; says nothing about food | Paper says so. |
+| ਜਿਨਿ ਜਪਿਆ ਤਿਸ ਕਉ ਬਲਿਹਾਰ, "Ang 723" | **Ang 724**, Guru Arjan, Tilang | |
+| "Ang 15 ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ" applied to nigure | Line is on Ang 441 and is not about nigure | Not used. |
+| ਆਈ ਪੰਥੀ ਸਗਲ ਜਮਾਤੀ | Ang 6, Japji pauri 28 ✓ | |
+| ਚੋਰਾ ਜਾਰਾ… (Ang 790); Ang 394 | ✓ | Not quoted in paper. |
+| Lalo and Malik Bhago "referenced in Bhai Gurdas, Vaar 1, Pauri 27" | Vaar 1.27 celebrates Guru Nanak's appearance; **no mention of Lalo or Bhago** | Paper attributes the story to the janamsakhi tradition. |
+| Daya Singh rahitnama: ਪਾਤ੍ਰ ਸਰਬ ਸੁ ਲੋਹ ਕੇ… ਲੋਹ ਪਾਤ੍ਰ ਮੈਂ ਛਕੈ (Padam p. 75) | Found in SikhLibrary `rehatnamabhaidayasingh` (p. 9) as ਪਾਤ੍ਰ ਸਰਬ ਸੁਲੋਹ ਕੇ, ਭੁਗਤੇ ਅਸਨ ਸੁਆਦਿ / ਲੋਹ ਪਾਤ੍ਰ ਮੈਂ ਛਕੈ | Padam page number not checked against print. |
+| Nand Lal Tankhahnama: ਜੋ ਪ੍ਰਸਾਦ ਕੋ ਬਾਂਟ ਹੈ… (v. 6) and ਰਹਿਤ ਬਿਨਾ ਪ੍ਰਸਾਦ ਵਰਤਾਵਹਿ… (v. 10) | Found in `khajana-rehatnama-bhai-nandlal-ji` ✓ | v. 10 also lists not attending the diwan, wearing red and taking snuff; paper gives the full verse. |
+| Nand Lal: ਨੜੀ ਮਾਰ, ਸਿਰ ਗੁੰਮ, ਕੁੜੀ-ਮਾਰ ਨਾਲ ਰੋਟੀ ਬੇਟੀ ਦਾ ਨਾਤਾ ਨਹੀਂ ਰੱਖਣਾ | **Not found** in the Nand Lal texts; it is a modern Punjabi paraphrase (similar wording is in the SRM and in commentary) | Not used. |
+| Prahlad Singh vv. 14–15, 20, 33 | Found in `rehatnama-prahlad-singh` ✓; v. 14 reads ਸਭ **ਬਰਤਨ** ਮਿਥਿਆ ਤਿਸ ਮਾਨੋ; v. 20 reads ਕੁੜੀਮਾਰ **ਮੰਸਦ** | Paper quotes v. 20 and paraphrases 14–15 and 33. |
+| Chaupa Singh: ਗੁਰੂ ਕਾ ਸਿਖ, ਸਰਦਾਰ ਹੋਵੈ… ਕੁਰਹਿਤੀਆ ਨਾ ਰਖੈ | Found in `rehatnama-bhai-chaupa-singh` (orig. p. 67) ✓ | The dataset's English gloss is unreliable; paper gives a fresh translation. |
+| Chaupa Singh: ਜੋ ਨਿਗੁਰੇ, ਅਣਪਾਹੁਲੀਏ ਨਾਲ ਵਰਤੇ, ਸੋ ਭੀ ਤਨਖਾਹੀਆ | Found, §378 ✓ | |
+| Chaupa Singh: ਜਾਕੀ ਰਹਤਿ ਨ ਜਾਣੀਐ ਗੁਰਮੰਤ੍ਰ ਨਹੀ ਚੀਤ… | **Not found** in the text consulted | Omitted; the paper says so. |
+| Sarabloh: ਖ਼ਾਲਸਾ ਮੇਰੋ ਰੂਪ ਹੈ ਖ਼ਾਸ; ਜਬ ਲਗ ਖ਼ਾਲਸਾ ਰਹੇ ਨਿਆਰਾ; ਖ਼ਾਲਸਾ ਅਕਾਲ ਪੁਰਖ ਕੀ ਫ਼ੌਜ | Shabad OS source 11, Khalsa Mahima ✓ | Paper quotes the full passage, including ਜਬ ਇਹ ਗਹੈ ਬਿਪਰਨ ਕੀ ਰੀਤ, and notes the disputed authorship. |
+| Sarabloh: ਸਾਰ ਮੰਤ੍ਰ ਚਾਰੋਂ ਕਾ ਚਾਰ | Shabad OS source 11, Furmaan Dasmesh ✓ | Not quoted in paper. |
+| SRM (dated "1932"): "(ੲ) … ਲੰਗਰ ਪਕਾਣ ਦੀ ਸੇਵਾ ਕੇਵਲ ਸਿਖ ਹੀ ਕਰ ਸਕਦਾ ਹੈ" | **Not found** in three SRM texts checked; the SRM records SGPC approval on **3-2-1945, resolution 97** | Paper quotes the actual langar clauses (ੳ, ਅ), including the one-plate rule. |
+| Chhibber favours "Brahman Sikhs" | Supported by Grewal 2011a abstract ✓ | |
+| Malik Bhago / Uch da Pir / Guru Arjan food stories | Tradition, not checked | Not used, except Lalo (marked as janamsakhi). |
+| Modern sources (Health Pothi, Sant Waryam Singh, Darshan Singh, Kapur Singh, Dilgeer) | Not verified | Not used. |
+| Mahan Kosh ਬਿਬੇਕ, ਬਿਬੇਕੀ, ਸਰਬਲੋਹ | Checked | ਬਿਬੇਕ has three senses; ਬਿਬੇਕੀ sense 3 = ਸ੍ਵਯੰਪਾਕੀ. |
+
+Academic sources used, all confirmed through Crossref or OpenAlex. Claims are limited to what each abstract states:
+- Grewal 2011a, "The Sikh faith and the Khalsa Panth", doi 10.1093/acprof:oso/9780198070740.003.0013 (Chhibber)
+- Grewal 2011b, "The Singh way of life", doi 10.1093/acprof:oso/9780198070740.003.0012 (rahitnamas)
+- Johnson 2014, doi 10.1093/oxfordhb/9780199699308.013.044
+- Fischler 2011, doi 10.1177/0539018411413963
+- Keune 2021, doi 10.1093/oso/9780197574836.001.0001
+- Daffu-O'Reilly et al. 2024, doi 10.1007/s10943-024-02077-6
+- Ophir, Nass & Wagner 2009, doi 10.1073/pnas.0903620106
+
+Historical sources: the rahitnamas (Daya Singh, Nand Lal, Prahlad Singh, Chaupa Singh) as given in the SikhLibrary corpus; the Sarabloh Granth and Bhai Gurdas via Shabad OS; the 1945 SRM.
