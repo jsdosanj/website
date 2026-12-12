@@ -151,3 +151,39 @@ limited to what each abstract or summary states):
 - Robles et al. 2014, doi 10.1037/a0031859
 - Holt-Lunstad, Smith & Layton 2010, doi 10.1371/journal.pmed.1000316
 - K. Singh 2026, doi 10.1017/9781009452311; Mandair 2026 (SEP)
+
+## Ghee and Sugar (bhagti): `app/blog/ghee-and-sugar`
+
+Source lecture: "The Alchemy of the Heart: Analyzing ਭਗਤੀ as a Framework for
+Existential Completion". Its source chapter is *Katha Praman Sagar*, "ਭਗਤੀ",
+pp. 87–90 (confirmed).
+
+| Lecture said | Verified | Note |
+|---|---|---|
+| ਬਿਨੁ ਭਗਤੀ ਤਨੁ ਹੋਸੀ ਛਾਰੁ: Ang 240 (KPS: ੯੮੦) | **Ang 290**, Sukhmanī | |
+| ਭਾਈ ਰੇ ਭਗਤਿਹੀਣੁ ਕਾਹੇ ਜਗਿ ਆਇਆ: Ang 32 (KPS: ੬੪) | Ang 32 ✓ | |
+| ਅਜਹੂ ਕਛੁ ਬਿਗਰਿਓ ਨਹੀ: Ang 726 | Ang 726 ✓, Guru Tegh Bahadur | |
+| ਭਗਤਿ ਭਾਵ ਇਹੁ ਮਾਰਗੁ ਬਿਖੜਾ: Ang 440 | Ang 440 ✓ (Anand) | |
+| Ghee/misrī passage, Suraj Prakash Rās 5, Aṃsū 46, vv. 34–36 | Found in the SikhLibrary *Suraj Granth* text, Rās 5, Guru Hargobind episode | Aṃsū number could not be confirmed (scrambled extraction). Line 3 reads **ਕਫੀ** (phlegmatic constitution), not "ਕਭੀ"; the last line is ਦੁਹੂੰਅਨਿ ਕੇ ਤਨ ਸੁਖ ਉਪਜਾਇ. |
+| Questioner "ਭਾਈ ਜੈਤਾ ਸੇਠ" | Named by KPS p. 87; the Suraj Granth's surrounding lines name "ਜੈਤ ਸੇਠ" among Sikhs present | Reported as KPS's attribution. |
+| ਨਵਧਾ ਭਗਤੀ "appears in SGGS (Ang 244)" | **Not in SGGS.** KPS cites the Damdami Taksal *steek* (commentary), Ang 244, for the exemplars | The list is from *Bhāgavata Purāṇa* 7.5.23. The paper says so. |
+| ਕੋਟਿ ਕਰਨ ਦੀਜਹਿ: Ang 261 | **Ang 781** (KPS correct) | |
+| ਹਰਿ ਹਰਿ ਕਬਹੂ ਨ ਮਨਹੁ ਬਿਸਾਰੇ: Ang 210 | Ang 210 ✓ | Next line begins ਈਹਾ ਊਹਾ. |
+| ਲਾਖ ਜਿਹਵਾ ਦੇਹੁ: Ang 210 | **Ang 780** (KPS correct) | |
+| ਹਰਿ ਚਰਣ ਕਵਲ ਮਕਰੰਦ: Ang 13 | Ang 13 ✓ | |
+| ਪਾਸਿ ਬੈਠੀ ਬੀਬੀ ਕਵਲਾ ਦਾਸੀ: Ang 469 | **Ang 479**, Kabir, Āsā (KPS correct) | |
+| ਤੇਰਾ ਨਾਮੁ ਕਰੀ ਚਨਣਾਠੀਆ: Ang 468 | **Ang 489**, Guru Nanak, Gūjarī (KPS correct) | |
+| ਹੈ ਖਰੀਦੁ ਹਉ ਦਾਸਰੇ ਤੇਰਾ: Ang 138 | **ਬੈ ਖਰੀਦੁ ਹਉ ਦਾਸਰੋ ਤੇਰਾ, Ang 739** (KPS correct) | |
+| ਤੂ ਮੇਰਾ ਸਖਾ ਤੂਹੀ ਮੇਰਾ ਮੀਤੁ: Ang 161 | **Ang 181** (KPS correct) | |
+| ਨਮਸਕਾਰ ਬੰਦਉਤਿ ਬੰਦਨਾ: Ang 820 | Ang 820 ✓; text is **ਡੰਡਉਤਿ** | |
+| ਤੁਧੁ ਆਗੈ ਅਰਦਾਸਿ ਹਮਾਰੀ: Ang 383 | Ang 383 ✓ | |
+| Bhai Gurdas ਨਿਭ ਚਲਾਵੇ ਨਵੈ ਨਾਭਿ…: Vār 2, Pauṛī 6 (KPS: Vār 1, Pauṛī 9) | **Vār 7, Pauṛī 9** | First line is ਨਥਿ ਚਲਾਏ ਨਵੈ ਨਾਥਿ ("bridled the nine Nāths"), not "nine gates transcended". Line 6 left untranslated in the paper. |
+| ਖੰਨਿਅਹੁ ਤਿਖੀ ਵਾਲਹੁ ਨਿਕੀ: Ang 917 | **Ang 918** (Anand) | |
+| *bhakti* from *bhaj*, "to share" | Mahan Kosh s.v. ਭਗਤਿ: first sense ਵਿਭਾਗ, ਬਾਂਟ | Supported. |
+| (added) ਹਰਿ ਭਗਤਿ ਹਰਿ ਕਾ ਪਿਆਰੁ ਹੈ | Ang 28 ✓ (cited by Mahan Kosh) | |
+
+Academic sources used, all confirmed through Crossref or OpenAlex:
+- Ram-Prasad 2022, doi 10.1007/s11407-022-09328-9
+- Whitcomb et al. 2015, doi 10.1111/phpr.12228
+- Porter et al. 2022, doi 10.1038/s44159-022-00081-9
+- Shackle 2008, JSTOR 40378770; Mandair 2026 (SEP)

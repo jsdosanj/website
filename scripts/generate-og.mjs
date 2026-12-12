@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-ghee-and-sugar': {
+    eyebrow: 'research paper',
+    title: 'Ghee and Sugar: bhagti, knowledge and the nine forms of devotion in Gurbani',
+  },
   'blog-the-ocean-in-the-pot': {
     eyebrow: 'research paper',
     title: 'The Ocean in the Pot: grihast, renunciation and the householder in Gurbani',

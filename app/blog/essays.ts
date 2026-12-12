@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'ghee-and-sugar',
+    title: 'Ghee and Sugar',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Bhagti in Giani Mal Singh’s Katha Praman Sagar: why devotion is asked of everyone, Guru Hargobind’s parable of knowledge as ghee and devotion as sugar, and how nine inherited forms of devotion become one.',
+    category: 'research',
+  },
+  {
     slug: 'the-ocean-in-the-pot',
     title: 'The Ocean in the Pot',
     date: 'December 12, 2026',
