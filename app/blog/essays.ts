@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-form-of-the-formless',
+    title: 'The Form of the Formless',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Nirgun and sargun in Gurbani: why the Gurus refuse to choose between God without qualities and God with them, Bhai Gurdas’s garland and its fragrance, and whether bowing to the Guru Granth Sahib is idolatry.',
+    category: 'research',
+  },
+  {
     slug: 'a-lamp-lit-from-a-lamp',
     title: 'A Lamp Lit from a Lamp',
     date: 'December 12, 2026',

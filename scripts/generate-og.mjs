@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-the-form-of-the-formless': {
+    eyebrow: 'research paper',
+    title: 'The Form of the Formless: nirgun, sargun and the worship of the Guru Granth Sahib',
+  },
   'blog-a-lamp-lit-from-a-lamp': {
     eyebrow: 'research paper',
     title: 'A Lamp Lit from a Lamp: Satguru, the ten Gurus and the guruship of the Word',

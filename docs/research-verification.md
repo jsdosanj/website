@@ -264,3 +264,36 @@ Academic sources used, all confirmed through Crossref or OpenAlex. Claims are li
 - Deol 2001, doi 10.1017/s0041977x01000039
 - Hegarty 2010, doi 10.1558/rosa.v3i2.183
 - Copeman & Ikegame 2012, doi 10.4324/9780203116258-1 (dictionary definition quoted in their introduction)
+
+## The Form of the Formless (Nirgun/Sargun): `app/blog/the-form-of-the-formless`
+
+| Lecture claim / citation | Verified as | Notes |
+|---|---|---|
+| ਨਿਰਗੁਣੁ ਆਪਿ ਸਰਗੁਣੁ ਭੀ ਓਹੀ…, "Ang 894" | **Ang 287**, Sukhmani; SGGS spelling ਨਿਰਗੁਨੁ / ਸਰਗੁਨੁ | |
+| ਸਰਗੁਣ ਨਿਰਗੁਣ ਨਿਰੰਕਾਰ ਸੁੰਨ ਸਮਾਧੀ ਆਪਿ, "Ang 441" | **Ang 290**, Sukhmani, salok opening the 21st aṣṭapadī | |
+| ਗੋਬਿੰਦੁ ਗੁਰ ਉਪਾਸਨਾ / ਗੁਰੁ ਜਗਤ ਕਾ ਚਿੰਤਾਮਣਿ… / ਗੁਰ ਕੀ ਟਹਲ ਸਭ ਮਹਿ ਊਚੀ…, "Ang 864 (verify tuk)" | **Not found as quoted.** The Ang 864 hymn is Gond M5, ਗੁਰੁ ਮੇਰੀ ਪੂਜਾ ਗੁਰੁ ਗੋਬਿੰਦੁ | Paper quotes the real opening lines; the other two lines are omitted. |
+| ਗਾਵੀਐ ਸੁਣੀਐ ਮਨਿ ਰਖੀਐ ਭਾਉ | Ang 2, Japji pauṛī 5 ✓ | |
+| ਵਿਚਿ ਦੁਨੀਆ ਸੇਵ ਕਮਾਈਐ, attributed to Bhai Gurdas | **Guru Nanak**, Sri Raag, Ang 26 | |
+| ਮਨ ਤੂ ਜੋਤਿ ਸਰੂਪ ਹੈ, Ang 441 | Ang 441 ✓, **Guru Amar Das**, Āsā; text reads ਮਨ ਤੂੰ ਜੋਤਿ ਸਰੂਪੁ ਹੈ | |
+| KPS p. 83: ਆਪਿ ਨਰਾਇਣੁ ਕਲਾ ਧਾਰਿ… applied to Guru Nanak | Ang 1395, Bhatt Kirat ✓ | The stanza is in the savaiye in praise of **Guru Amar Das**; it traces the light through Nanak and Angad to Amar Das. |
+| KPS p. 85: Kabitt 81 ਨਿਰਗੁਨ ਸਰਗੁਨ ਕੁਸਮਾਵਲੀ ਸੁਗੰਧਿ | Kabitt 81 ✓ | Paper uses the Shabad OS text (KPS has small spelling differences). |
+| KPS p. 85: ਸਤਿਗੁਰ ਨੋ ਸਭੁ ਕੋ ਵੇਖਦਾ… | Ang 594, Guru Amar Das, Vaḍhans ✓ | |
+| KPS p. 84: ਸੁਣਿ ਸਖੀਏ ਮੇਰੀ ਨੀਦ ਭਲੀ… | Ang 249, Guru Arjan, Gauṛī ✓ | |
+| (added) ਰੂਪੁ ਨ ਰੇਖ ਨ ਰੰਗੁ ਕਿਛੁ… | Ang 283 ✓ | KPS p. 83 gives it as "Sukhmani" without an Ang. |
+| (added) ਨਿਰੰਕਾਰ ਆਕਾਰ ਆਪਿ ਨਿਰਗੁਨ ਸਰਗੁਨ ਏਕ | Ang 250, Bavan Akhri ✓ | |
+| (added) ਨਿਰਗੁਣੁ ਸਰਗੁਣੁ ਆਪੇ ਸੋਈ / ਤਤੁ ਪਛਾਣੈ ਸੋ ਪੰਡਿਤੁ ਹੋਈ | Ang 128, Guru Amar Das, Mājh ✓ | |
+| (added) ਬਾਣੀ ਗੁਰੂ ਗੁਰੂ ਹੈ ਬਾਣੀ | Ang 982 ✓ | |
+| (added) Jāp Sāhib, ਚੱਕ੍ਰ ਚਿਹਨ ਅਰੁ ਬਰਨ ਜਾਤਿ… | Dasam Granth p. 1 ✓ | Paraphrased only. |
+| Rahitnama attributed to Bhai Nand Lal, "ਤੀਨ ਰੂਪ ਹੈ ਮੋਹਿ ਕੇ" | Quoted from KPS pp. 346–347; not in Shabad OS | Paper flags authorship and date as uncertain and notes that the couplet's order (nirgun, sargun, gur shabad) differs from the explanation's order (formless, Granth, Sikh). |
+| Bhai Randhir Singh, "Is the worship of SGGS idolatry?", quotes on ਜੜ੍ਹ ਵਸਤੂ, two theses, water and coolness | **Verified** in SikhLibrary HF dataset (12th ed., Bhai Sahib Randhir Singh Trust, 2004), pp. 6, 8, 12, 74 | The lecture's "1903 original" conflicts with the preface (first printed 1910, name revealed in the 2nd ed., 1923). The book's own p. 9 footnote says 1903. Paper gives 1910 and notes the conflict. Lecture said "English doctor"; the book names Doctors Daub and Fisher (p. 5). |
+| Pyara Bhai Daya Singh, *Bibek Updesh* (all quotes) | Found in SikhLibrary as **modern English katha notes**, not a historical text | Not used. The three-stage scheme is identified as Vedantic (śravaṇa, manana, nididhyāsana); the lecture's spelling "ਨਿਧਾਸਨ" corrected. |
+| Mandair 2009, p. 327: SGGS as "the living presence of the guru" | **Not verified** (book not accessible) | Omitted. |
+| Ten Gurus survey: Guru Angad's 6–7 years of service, Guru Angad "developed" Gurmukhi, Guru Har Rai's hospital, Guru Har Krishan and smallpox | Not checked against historical sources | Omitted from the paper, which says so. |
+| Mahan Kosh ਨਿਰਗੁਣ, ਸਰਗੁਣ, ਉਪਾਸਨਾ | Checked | ਉਪਾਸਨਾ: first sense "the act of sitting near." |
+
+Academic sources used, all confirmed through Crossref or OpenAlex. Claims are limited to what each abstract states:
+- Doniger 2014, doi 10.1093/acprof:oso/9780199360079.003.0012
+- DeNapoli 2018, doi 10.3390/rel9120408
+- P. Singh 2003, doi 10.1093/acprof:oso/9780195663341.003.0009
+- Ikeda 2019, doi 10.62307/srj.v4i1.113
+- Holmes-Tagchungdarpa 2021, doi 10.22332/mav.ess.2021.5
