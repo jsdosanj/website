@@ -187,3 +187,43 @@ Academic sources used, all confirmed through Crossref or OpenAlex:
 - Whitcomb et al. 2015, doi 10.1111/phpr.12228
 - Porter et al. 2022, doi 10.1038/s44159-022-00081-9
 - Shackle 2008, JSTOR 40378770; Mandair 2026 (SEP)
+
+## Priceless Hands (sevā), `/blog/priceless-hands`
+
+Source chapter: *Katha Praman Sagar* (M. Singh, 2010), "ਸੇਵਾ ਨੌਂ ਤਰ੍ਹਾਂ ਦੀ", pp. 281–285 (lecture said 281–285 ✓).
+
+| Lecture said | Verified | Note |
+|---|---|---|
+| ਚਿਰੰਕਾਲ ਮਾਨਸ ਜਨਮ…: Kabitt 91 | **Kabitt 17** (KPS correct) | Shabad OS reads ਹਸਨ in line 4; KPS and the sense read ਹਸਤ (hands). Paper prints ਹਸਤ. |
+| ਗੁਰ ਸੇਵਾ ਤੇ ਸੁਖੁ ਊਪਜੈ ਫਿਰਿ ਦੁਖੁ ਨ ਲਗੈ ਆਇ: Ang 651 (KPS: ੫੧) | Ang 651 ✓, Guru Amar Das, Soraṭh kī Vār | |
+| ਸਤਿਗੁਰ ਕੀ ਸੇਵਾ ਸਫਲੁ ਹੈ: Ang 648 (KPS: ੪੪) | **Ang 644** | |
+| ਹਰਿ ਕੀ ਤੁਮ ਸੇਵਾ ਕਰਹੁ: Ang 490 | Ang 490 ✓, Guru Amar Das, Gūjarī | |
+| Two-boats image: "Bhai Gurdas, Vārāṅ" | **Kabitt Savaiye, Kabitt 467** (KPS prints ੪੯੭) | Paper quotes lines 1 and 4 only; lines 2–3 paraphrased. |
+| ਪ੍ਰਭ ਇਹੈ ਮਨੋਰਥੁ ਮੇਰਾ: Ang 533 | Ang 533 ✓, Guru Arjan, Devagandhārī | |
+| ਸਾਧ ਨਾਮ ਨਿਰਮਲ ਤਾ ਕੇ ਕਰਮ: Ang 268 (KPS: ੨੬੬) | **Ang 296**, Sukhmanī | |
+| ਚਾਰਿ ਪਦਾਰਥ ਜੇ ਕੋ ਮਾਗੈ: Ang 266 | Ang 266 ✓, Sukhmanī | |
+| ਸਾਧ ਵਹੀ ਜਗ ਜਾਨੀਐ…: "ਸਾਰਕੁਤਾਵਲੀ", Pandit Haridayal | **Not located.** KPS p. 284 is the only source found | Reported as KPS gives it. Mahan Kosh ਹਰਿਦਯਾਲ lists only Guru Nanak's family priest. |
+| ਪੰਚ ਬਾਰ ਗੰਗ ਜਾਇ…: Kabitt 613 | **Kabitt 673** (KPS correct) | Lecture translated ਨਵਾਏ as "bowing"; it means "bathing (another)". Shabad OS reads ਸਤ ਮੰਦਰ ("seven temples"); KPS reads ਸਭ. |
+| ਵਿਚਿ ਦੁਨੀਆ ਸੇਵ ਕਮਾਈਐ: Ang 26 | Ang 26 ✓, Guru Nanak, Sirī Rāg, shabad 33 (Angs 25–26) | The whole hymn is the "lamp" hymn (ਬਿਨੁ ਤੇਲ ਦੀਵਾ ਕਿਉ ਜਲੈ). |
+| ਸੇਵ ਕਰੀ ਇਨਹੀ ਕੀ ਭਾਵਤ: "Dasam Granth" (no page) | **Dasam Granth p. 716, Khālsā Mahimā, Savaiyā 3** | KPS gives three lines; paper gives all four from Shabad OS. Lecture's translation omitted line 4. |
+| ਜਿ ਸਤਿਗੁਰੁ ਸੇਵੇ ਆਪਣਾ ਤਿਸ ਨੋ ਪੂਜੇ ਸਭੁ ਕੋਇ: Ang 491 | **Ang 511** (KPS correct) | |
+| (KPS) ਜਿਨੀ ਸਤਿਗੁਰੁ ਪੁਰਖੁ ਮਨਾਇਆ ਤਿਨ ਪੂਜੇ ਸਭੁ ਕੋਈ: Ang 451 | Ang 451 ✓, Guru Ram Das | |
+| ਹਉਮੈ ਦੀਰਘ ਰੋਗੁ ਹੈ: Ang 466 | Ang 466 ✓, Guru Angad, Āsā kī Vār | Paper adds the following pauṛī (Angs 466–467), ਸੇਵ ਕੀਤੀ ਸੰਤੋਖੀਈਂ. |
+| ਹਉਮੈ ਬੂਝੈ ਤਾ ਦਰੁ ਸੂਝੈ: Ang 466 | Ang 466 ✓ | Not used in paper. |
+| ਆਤਮਾ ਪਰਮਾਤਮਾ ਏਕੋ ਕਰੈ: Ang 661 | Ang 661 ✓; text reads **ਪਰਾਤਮਾ** | Hymn's own route is grace and remembrance, not sevā; paper says so. |
+| ਆਪਿ ਕਰੇ ਸਚੁ ਅਲਖ ਅਪਾਰੁ: Ang 711 | **Ang 356**, Guru Nanak, Āsā | Not used in paper. |
+| Guru Amar Das served 12 years | KPS p. 282 | Reported as KPS's account. |
+| "Mian Daulat's wells" | KPS p. 284 OCR reads ਮੀਆਂ ਵੌਲਾ; not identifiable | Omitted; Chheharta well kept. |
+| (added) ਸੇਵਾ ਕਰਤ ਹੋਇ ਨਿਹਕਾਮੀ | Ang 286 ✓, Sukhmanī | |
+| (added) ਵਿਣੁ ਸੇਵਾ ਧ੍ਰਿਗੁ ਹਥ ਪੈਰ | Bhai Gurdas, Vār 27, Pauṛī 10 ✓ | |
+| Mahan Kosh ਸੇਵਾ, ਸਾਧੁ, ਉਪਾਧਿ, ਕਾਰ, ਲੰਗਰ | Checked | ਕਾਰ sense 9 (Arabic: silt of well or tank) is given as a separate word; paper says it does not claim an etymology. |
+
+Academic sources used, all confirmed through Crossref or OpenAlex. Claims are limited to what each abstract states:
+- Ram 2026, doi 10.1080/17448727.2026.2694169 (title only cited)
+- P. Singh 2024, doi 10.1093/oxfordhb/9780192894328.013.10
+- N. Singh 2022, doi 10.1080/17448727.2022.2084946
+- Okun, Yeung & Brown 2013, doi 10.1037/a0031519
+- Jenkinson et al. 2013, doi 10.1186/1471-2458-13-773
+- Dunn, Aknin & Norton 2008, doi 10.1126/science.1150952
+- Aknin et al. 2020, doi 10.1037/pspa0000191
+- Mandair 2026 (SEP)

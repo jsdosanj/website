@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'priceless-hands',
+    title: 'Priceless Hands',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Sevā in Giani Mal Singh’s Katha Praman Sagar: why service needs a humble mind and also makes one, the nine kinds of service and their proof-texts, and what research on volunteering can and cannot say.',
+    category: 'research',
+  },
+  {
     slug: 'ghee-and-sugar',
     title: 'Ghee and Sugar',
     date: 'December 12, 2026',

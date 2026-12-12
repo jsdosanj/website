@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-priceless-hands': {
+    eyebrow: 'research paper',
+    title: 'Priceless Hands: sevā, humility and the nine kinds of service in Gurbani',
+  },
   'blog-ghee-and-sugar': {
     eyebrow: 'research paper',
     title: 'Ghee and Sugar: bhagti, knowledge and the nine forms of devotion in Gurbani',
