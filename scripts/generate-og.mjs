@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-a-lamp-lit-from-a-lamp': {
+    eyebrow: 'research paper',
+    title: 'A Lamp Lit from a Lamp: Satguru, the ten Gurus and the guruship of the Word',
+  },
   'blog-priceless-hands': {
     eyebrow: 'research paper',
     title: 'Priceless Hands: sevā, humility and the nine kinds of service in Gurbani',

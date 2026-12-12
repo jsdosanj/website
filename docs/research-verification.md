@@ -188,7 +188,7 @@ Academic sources used, all confirmed through Crossref or OpenAlex:
 - Porter et al. 2022, doi 10.1038/s44159-022-00081-9
 - Shackle 2008, JSTOR 40378770; Mandair 2026 (SEP)
 
-## Priceless Hands (sevā), `/blog/priceless-hands`
+## Priceless Hands (sevā): `app/blog/priceless-hands`
 
 Source chapter: *Katha Praman Sagar* (M. Singh, 2010), "ਸੇਵਾ ਨੌਂ ਤਰ੍ਹਾਂ ਦੀ", pp. 281–285 (lecture said 281–285 ✓).
 
@@ -227,3 +227,40 @@ Academic sources used, all confirmed through Crossref or OpenAlex. Claims are li
 - Dunn, Aknin & Norton 2008, doi 10.1126/science.1150952
 - Aknin et al. 2020, doi 10.1037/pspa0000191
 - Mandair 2026 (SEP)
+
+## A Lamp Lit from a Lamp (Satguru and guruship): `app/blog/a-lamp-lit-from-a-lamp`
+
+No *Katha Praman Sagar* chapter; the lecture works from Gurbani directly. Gurbani gave no Ang numbers in the lecture; all were located in Shabad OS.
+
+| Lecture said | Verified | Note |
+|---|---|---|
+| ਸਤਿਗੁਰੁ ਮੇਰਾ ਸਦਾ ਸਦਾ ਨਾ ਆਵੈ ਨ ਜਾਇ | Ang 759, Guru Ram Das, Sūhī; text reads ਨਾ ਆਵੈ **ਨਾ** ਜਾਇ | |
+| ਸਭ ਤੇ ਵਡਾ ਸਤਿਗੁਰੁ ਨਾਨਕੁ | Ang 750, Guru Arjan, Sūhī ✓ | |
+| ਇਕ ਮਨਿ ਪੁਰਖੁ ਧਿਆਇ ਬਰਦਾਤਾ… | Ang 1389, Bhatt Kalh ✓ | Lecture read ਤਾਸੁ ਚਰਨ as Guru Nanak's feet; grammatically ਤਾਸੁ points back to ਪੁਰਖੁ. Paper notes both readings. |
+| ਗੁਰ ਮੂਰਤਿ ਗੁਰ ਸਬਦੁ ਹੈ | Bhai Gurdas, **Vār 24, Pauṛī 11** | Lecture gave no reference. |
+| ਗੁਰ ਅੰਮ੍ਰਿਤ ਭਿੰਨੀ ਦੇਹੁਰੀ | Ang 449, Guru Ram Das, Āsā ✓ | |
+| ਜੋਤਿ ਰੂਪਿ ਹਰਿ ਆਪਿ ਗੁਰੂ ਨਾਨਕੁ ਕਹਾਯਉ… | Ang 1408, Bhatt Mathura ✓ | |
+| ਪਿਤਾ ਕਾ ਜਨਮੁ ਕਿ ਜਾਨੈ ਪੂਤੁ | Ang 284, Sukhmanī ✓ | |
+| ਆਪੀਨ੍ਹੈ ਆਪੁ ਸਾਜਿਓ… | Ang 463, Āsā kī Vār ✓ | |
+| ਕਿਲਵਿਖ ਸਭਿ ਦੋਖ ਬਿਨਾਸਨੁ… ਗੁਰ ਮੰਤਨ ਕੈ | Ang 925, Guru Arjan, Rāmkalī ✓ | |
+| ਸਾਧ ਰੂਪ ਅਪਨਾ ਤਨੁ ਧਾਰਿਆ | Ang 1005, Guru Arjan, Mārū ✓ | |
+| ਪੂਰਬ ਕਰਮ ਅੰਕੁਰ ਜਬ ਪ੍ਰਗਟੇ | Ang 204 ✓ | Not used in paper. |
+| Guru Arjan "ਗੁਰ ਅਵਤਾਰ ਧਾਰਿਆ" (Bhatt Savaiye) | **Not found as quoted.** Closest: Bhatt Mathura, Ang 1409, ਅਵਤਾਰੁ ਉਜਾਗਰੁ ਆਨਿ ਕੀਅਉ and ਜਗ ਤਾਰਨ ਕਉ ਅਵਤਾਰੁ ਬਨਾਯਉ | Paper cites Ang 1409 for "placed the Guru's light in Arjan" (ਗੁਰ ਜੋਤਿ ਅਰਜੁਨ ਮਾਹਿ ਧਰੀ). |
+| ਸੰਤਾ ਕੇ ਕਾਰਜਿ ਆਪਿ ਖਲੋਇਆ, "first hukamnama" | Ang 783, Guru Arjan, Sūhī chhant ✓ | The hymn celebrates the completed pool; "first hukam" reported as tradition. |
+| ਬਾਬਾ ਪੈਧਾ ਸਚਿ ਖੰਡਿ…, "at the Bein river" | Bhai Gurdas, **Vār 1, Pauṛī 24** ✓ | Bhai Gurdas names no river. The Veīṅ episode is from the janamsākhīs; Mahan Kosh s.v. ਵੇਈਂ confirms only that Guru Nanak bathed there at Sultanpur. |
+| ਅਪਰੰਪਰ ਪਾਰਬ੍ਰਹਮੁ ਪਰਮੇਸਰੁ ਨਾਨਕ ਗੁਰੁ ਮਿਲਿਆ ਸੋਈ, given as the answer to the Siddhs' "who is your Guru?" | Ang 599, Guru Nanak, Soraṭh ✓, **but not a Siddh dialogue** | The Siddhs' question is in Siddh Goshṭ, **Ang 942** (ਤੇਰਾ ਕਵਣੁ ਗੁਰੂ ਜਿਸ ਕਾ ਤੂ ਚੇਲਾ); the answer is **Ang 943** (ਸਬਦੁ ਗੁਰੂ ਸੁਰਤਿ ਧੁਨਿ ਚੇਲਾ). |
+| ਮੋਹਰੀ ਪੁਤੁ ਸਨਮੁਖੁ ਹੋਇਆ, Ramkali Sadd | Ang 924, Baba Sundar ✓ | Lecture said Guru Amar Das's sons did not accept Guru Ram Das and that the Guru stopped accepting obeisance; the Sadd says neither. It says the Guru set all Sikhs, kin and sons at Ram Das's feet (Ang 923) and that Mohri bowed. Paper reports what the Sadd says. |
+| Guru Nanak lived on after installing Guru Angad | Satta and Balvand, Ang 966: ਗੁਰਿ ਚੇਲੇ ਰਹਰਾਸਿ ਕੀਈ ਨਾਨਕਿ ਸਲਾਮਤਿ ਥੀਵਦੈ ✓ | Added. |
+| Guru Tegh Bahadur "watches two other Guruships" | He lived through three: Guru Hargobind (his father), Guru Har Rai, Guru Har Krishan | Paper says three. |
+| Khande di pahul "made under the leadership of Guru Granth Sahib"; changed "because the Guru would no longer have a body" | **Not verified** in any source consulted | First claim omitted; second reported as the lecture's suggestion only. |
+| Bhai Randhir Singh, *Sachkhand Darshan* | Not checked against the text | Omitted. |
+| (added) ਬਾਣੀ ਗੁਰੂ ਗੁਰੂ ਹੈ ਬਾਣੀ | Ang 982 ✓ | |
+| (added) ਗੁਰੁ ਪਰਮੇਸਰੁ ਏਕੋ ਜਾਣੁ | Ang 864 ✓ | |
+| (added) Sarabloh: ਗੁਰੂ ਅਪਨਪੌ ਖਾਲਸੇ ਦੀਨਾ, ਦੁਤਿਯ ਰੂਪ ਸਤਿਗੁਰੁ ਗੁਰੁਗ੍ਰੰਥਾ | Quoted from Mahan Kosh s.v. ਸਰਬਲੋਹ | Nabha doubts the attribution to Guru Gobind Singh (mentions Rūpdīp, Samvat 1776); paper says so. Same entry gives the Guru's death as Samvat 1765. |
+| (added) Mahan Kosh s.v. ਗੁਰੁ: four kinds of guru, "ਦੀਪਕ ਗੁਰੁ" | Checked | Attributed by Nabha to Guru Hargobind. |
+
+Academic sources used, all confirmed through Crossref or OpenAlex. Claims are limited to what each abstract states:
+- Mann 2001, doi 10.1093/0195130243.001.0001
+- Deol 2001, doi 10.1017/s0041977x01000039
+- Hegarty 2010, doi 10.1558/rosa.v3i2.183
+- Copeman & Ikegame 2012, doi 10.4324/9780203116258-1 (dictionary definition quoted in their introduction)

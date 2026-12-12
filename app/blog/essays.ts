@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'a-lamp-lit-from-a-lamp',
+    title: 'A Lamp Lit from a Lamp',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Satguru and guruship in Gurbani: what the Bhatts, Satta and Balvand, and Bhai Gurdas say about one light in ten bodies, why the Gurus waited for the seat, and how it passed to the Word.',
+    category: 'research',
+  },
+  {
     slug: 'priceless-hands',
     title: 'Priceless Hands',
     date: 'December 12, 2026',
