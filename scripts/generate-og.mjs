@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-before-the-first-step': {
+    eyebrow: 'research paper',
+    title: 'Before the First Step: kirpā, effort and the channels of grace in Gurbani',
+  },
   'blog-the-double-search': {
     eyebrow: 'research paper',
     title: 'The Double Search: khoj, discovery and the seeker in the Sikh katha tradition',

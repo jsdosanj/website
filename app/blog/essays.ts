@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'before-the-first-step',
+    title: 'Before the First Step',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Kirpā and effort in Giani Mal Singh’s Katha Praman Sagar: four channels of grace, two grades of it, and Gurbani’s answer to the old puzzle of grace and effort, a prayer to be made to try.',
+    category: 'research',
+  },
+  {
     slug: 'the-double-search',
     title: 'The Double Search',
     date: 'December 12, 2026',

@@ -58,3 +58,41 @@ Academic sources used, all confirmed through Crossref or OpenAlex:
 - McGrath 2021, doi 10.1111/zygo.12733
 - K. Singh 2026, doi 10.1017/9781009452311
 - Shackle 2008, JSTOR 40378770
+
+## Before the First Step (kirpā): `app/blog/before-the-first-step`
+
+Source lecture: "The Sovereign Act: Deconstructing the Layers of ਕਿਰਪਾ (Grace)
+in Gurbani". Its source chapter is *Katha Praman Sagar*, pp. 80–82 (confirmed).
+Where KPS prints an Ang that differs from the standard text, it is noted below.
+
+| Lecture said | Verified | Note |
+|---|---|---|
+| ਪ੍ਰਭ ਕਿਰਪਾ ਤੇ ਨਾਮੁ ਧਿਆਈਐ: Ang 180 (KPS: 190) | Ang 180 ✓, Guru Arjan, Gauṛī | |
+| ਗੁਰ ਕਿਰਪਾ ਤੇ ਨਾਮੁ ਵਖਾਣੁ: Ang 189 (KPS: 199) | Ang 189 ✓ | |
+| Pillar 3 quoted as ਸੰਤ ਸਹਾਈ… / ਕਰਿ ਕਿਰਪਾ ਸੰਤਨ ਸਚੁ ਕਹਿਆ, Ang 188 | KPS's proof-text is **ਸੰਤ ਕ੍ਰਿਪਾ ਤੇ ਜਪੀਐ ਨਾਮੁ, Ang 189** | The lecture's two lines are Ang 136 and Ang 179. The paper uses the KPS line. |
+| ਸਾਧ ਕ੍ਰਿਪਾ ਤੇ ਸੂਕਾ ਹਰਿਆ | Ang 102 ✓ | |
+| ਤੁਮਰੀ ਕ੍ਰਿਪਾ ਤੇ ਮਾਨੁਖ ਦੇਹ ਪਾਈ ਹੈ (KPS: 201) | **Ang 207** | |
+| ਉਦਮੁ ਕਰਿ ਹਰਿ ਜਾਪਣਾ: Ang 522 | **Ang 48**, Sirī Rāg M5 | Ang 522 is a different line: ਉਦਮੁ ਕਰੇਦਿਆ ਜੀਉ ਤੂੰ…, which the paper also quotes. |
+| ਉਦਮੁ ਕਰਤ ਮਨੁ ਨਿਰਮਲੁ ਹੋਆ: Ang 1059 | **Ang 99**, Mājh M5 | |
+| ਆਪਣਾ ਆਪੁ ਪਛਾਣਿਆ ਨਾਮੁ ਨਿਧਾਨੁ ਪਾਇਆ: Ang 1128 | **Ang 1088**, Guru Amar Das, Mārū | |
+| ਆਪੁ ਗਇਆ ਸੁਖੁ ਪਾਇਆ: Ang 241 | **Ang 22**, Guru Nanak, Sirī Rāg | |
+| ਤਨੁ ਮਨੁ ਅਰਪਿ ਕਰਉ ਜਨ ਸੇਵਾ: Ang 1003 | **Ang 533**, Devgandhārī M5 | Not used in the paper. |
+| ਜਿਸੁ ਹਥਿ ਜੋਰੁ ਕਰਿ ਵੇਖੈ ਸੋਇ (no Ang given) | Ang 7, Japjī Pauṛī 33 | |
+| ਭਾਈ ਰੇ ਇਸੁ ਮਨ ਕਉ ਸਮਝਾਇ: Ang 287 | **Ang 28**, Guru Amar Das, Sirī Rāg | |
+| ਉਦਮੁ ਸੋਈ ਕਰਾਇ ਪ੍ਰਭ: Ang 523 | **Ang 137**, *Din Raiṇ*, Mājh M5 | It is a prayer: "have me make that effort". |
+| ਕ੍ਰਿਪਾ ਕਰਹੁ ਗੁਰੁ ਮੇਲਹੁ…ਮੋਖ ਦੁਆਰੁ: Ang 1279 (KPS: 1216) | **Ang 1276**, Guru Amar Das, Malār | |
+| ਸਰਣਿ ਪਏ ਪ੍ਰਭ ਆਪਣੇ: Ang 520 | **Ang 48** | Not used in the paper. |
+| ਗੁਰੁ ਜਹਾਜੁ… / ਗੁਰੁ ਨਾਨਕੁ ਨਿਕਟਿ… / ਬੰਦਹਿ ਜੋ ਚਰਣ… | Ang 1401 ✓ | By Bhaṭṭ Gayand, not a Guru. |
+| ਨਦਰਿ ਕਰੇ ਤਾ ਸਿਮਰਿਆ ਜਾਇ | Ang 661 ✓, Guru Nanak, Dhanāsarī | |
+| ਕ੍ਰਿਪਾ ਕਰੇ ਜਿਸੁ ਪ੍ਰਾਨਪਤਿ ਦਾਤਾ | Ang 628 ✓ | |
+| ਕਰਿ ਕਿਰਪਾ ਗੁਰ ਪਾਰਬ੍ਰਹਮ ਪੂਰੇ | Ang 543 ✓ | |
+| ਆਤਮ ਰਸ ਜਿਹ ਜਾਨਹੀ ਸੋ ਹੈ ਖ਼ਾਲਸ ਦੇਵ | Sarabloh Granth, Khālsā Mahimā ✓ | ਖ਼ਾਲਸਾ ਮੇਰੋ ਰੂਪ ਹੈ ਖ਼ਾਸ is in the same section. |
+| Vishishṭ kirpā is "earned-by-proximity" | KPS p. 81 says it is made manifest "through karam khaṇḍ" and is the "certificate of success" of the journey | Corrected in the paper. |
+| ਆਤਮ ਕਿਰਪਾ as a fifth pillar | Not in KPS | Presented in the paper as the lecture's own proposal. |
+
+Academic sources used, all confirmed through Crossref or OpenAlex:
+- Neff 2003, doi 10.1080/15298860309032
+- Breines & Chen 2012, doi 10.1177/0146167212445599
+- Chen, Kim & VanderWeele 2020, doi 10.1093/ije/dyaa120
+- Dunbar 2020, doi 10.1080/2153599X.2020.1712618
+- Barua 2010, doi 10.7825/2164-6279.1462
