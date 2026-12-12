@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-ocean-in-the-pot',
+    title: 'The Ocean in the Pot',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Grihast in Giani Mal Singh’s Katha Praman Sagar: how Gurbani answers the four stages of life, why it keeps renunciation but moves it inside the home, and what the Lāvāṅ ask of a marriage.',
+    category: 'research',
+  },
+  {
     slug: 'before-the-first-step',
     title: 'Before the First Step',
     date: 'December 12, 2026',

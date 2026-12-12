@@ -96,3 +96,58 @@ Academic sources used, all confirmed through Crossref or OpenAlex:
 - Chen, Kim & VanderWeele 2020, doi 10.1093/ije/dyaa120
 - Dunbar 2020, doi 10.1080/2153599X.2020.1712618
 - Barua 2010, doi 10.7825/2164-6279.1462
+
+## The Ocean in the Pot (grihast): `app/blog/the-ocean-in-the-pot`
+
+Source lecture: "Sacred Living: The Metaphysics of ਗ੍ਰਿਹਸਤ (Grihst) in a Modern
+World". Its source chapter is *Katha Praman Sagar*, "ਗ੍ਰਿਹਸਤ ਆਸ਼ਰਮ", pp. 294–307
+(confirmed).
+
+| Lecture said | Verified | Note |
+|---|---|---|
+| ਗ੍ਰਿਹਸਤ = ਗ੍ਰਿਹਾ + ਸਤ, per Mahan Kosh | KPS p. 294 gives ਗ੍ਰਿਹ + ਸਤ and attributes the meanings of ਸਤ to Mahan Kosh. Mahan Kosh s.v. ਗ੍ਰਿਸਤ derives the word from Sanskrit ਗ੍ਰਿਹਸ੍‍ਥ, "one who lives in the house" | The paper presents ਗ੍ਰਿਹ+ਸਤ as Mal Singh's homiletic reading and gives the Sanskrit gṛha + stha. |
+| "Ocean in a pot" quote attributed to KPS ("ਜਿਸ ਤਰ੍ਹਾਂ ਸਮੁੰਦਰ ਦੀ ਵਿਸ਼ਾਲਤਾ ਇਕ ਘੜੇ ਵਿਚ…") | Not in KPS pp. 294–307 | KPS's actual sentence (p. 294) says the *word* is "like an ocean shut inside a pot". The paper quotes that. |
+| "ਗ੍ਰਿਹਸਤ ਧਰਮ ਸਭ ਤੋਂ ਉੱਚਾ ਇਸ ਕਰਕੇ ਹੈ ਕਿ…ਸਹਾਰਾ ਦਿੰਦਾ ਹੈ" attributed to KPS | Not in KPS | The nearest is p. 306: renouncers "fill their stomachs" only at householders'. The paper quotes that. |
+| ਸਤੁ ਪੁਰਖੁ ਜਿਨਿ ਜਾਣਿਆ…: Ang 286 | Ang 286 ✓, but the text is ਸਤਿ ਪੁਰਖੁ ਜਿਨਿ ਜਾਨਿਆ | Not used in the paper. |
+| Mahan Kosh quote on the stages ("ਪੰਜਾਬੀ ਵਿਚ ਵਿਆਹ…") | This is KPS p. 296, on the word ਵਿਆਹ, not Mahan Kosh on the āśramas | Not used. |
+| ਵਿਚਿ ਦੁਨੀਆ ਸੇਵ ਕਮਾਈਐ: Ang 26 | Ang 26 ✓ | |
+| ਘਾਲਿ ਖਾਇ ਕਿਛੁ ਹਥਹੁ ਦੇਇ: Ang 1245 | Ang 1245 ✓ | |
+| Bhai Gurdas ਸਕਲ ਧਰਮ ਮੈ ਗ੍ਰਿਹਸਤੁ ਪ੍ਰਧਾਨ ਹੈ: Kabitt 376 | Kabitt 376 ✓ (KPS prints ੩੧੬) | |
+| ਜੋਗੀ ਜੰਗਮ ਸੰਨਿਆਸੀ॥ ਏਕੁ ਨ ਚੀਨਹਿ ਅਬਿਨਾਸੀ॥: Ang 1162 | **Not found in Gurbani** | Nearest genuine line: ਜੋਗੀ ਜੰਗਮ ਸੰਨਿਆਸੀ ਭੁਲੇ…, Ang 513 (Gūjarī kī Vār M3). The paper uses that and says so. |
+| ਸਗਲ ਬਨਸਪਤਿ ਮਹਿ ਬੈਸੰਤਰੁ: Ang 617 | Ang 617 ✓ | Not used. |
+| ਬਨ ਸੇ ਸਦਨ…ਮਨ ਹੀ ਮਾਹਿ ਉਦਾਸਾ: Dasam 709 | Dasam Granth p. 709 ✓, Shabad Hazāre (KPS prints "੧੦੯") | |
+| ਗੁਰਮੁਖਿ ਸਚੁ ਸੰਜਮੁ ਤਤੁ ਗਿਆਨੁ: Ang 116 | **Ang 559**, Guru Amar Das, Vaḍahaṃs | |
+| ਪਵਣੁ ਗੁਰੂ ਪਾਣੀ ਪਿਤਾ: Ang 8 | Ang 8 ✓ (Japjī salok) | Not used. |
+| ਜਿਨਿ ਸੇਵਿਆ ਤਿਨਿ ਪਾਇਆ ਮਾਨੁ: Ang 2 | Ang 2 ✓ | Not used. |
+| Second lāv: Ang 773 | **Ang 774** | First lāv is Ang 773. |
+| ਧਰਮ ਦ੍ਰਿੜਹੁ…ਧ੍ਰਿੜਾਇਆ, ਜੀਓ | Text is ਧਰਮੁ ਦ੍ਰਿੜਹੁ…ਦ੍ਰਿੜਾਇਆ, ਜੀਉ | Spelling. |
+| Fourth lāv couplet ਹਰਿ ਪਾਇਆ ਪ੍ਰਭੁ ਆਪਣਾ ਮਨਿ ਸੁਖੁ ਵਸਾਇਆ / …ਵਡਭਾਗੀਆ | **Not in the hymn** | The hymn's last line is ਜਨੁ ਨਾਨਕੁ ਬੋਲੇ ਚਉਥੀ ਲਾਵੈ ਹਰਿ ਪਾਇਆ ਪ੍ਰਭੁ ਅਵਿਨਾਸੀ ॥੪॥੨॥ (Ang 774). Removed. |
+| ਲਾਂਵ from a Sanskrit root meaning "to circle" | Unverified | KPS p. 303 says ਲਾਂਵ = rope, from root ਲੂ "to cut". The paper reports both as unverified claims. |
+| Lāv = ਪ੍ਰਣ "in ਦੁੱਖ-ਸੁੱਖ", attributed to Subedar Baghel Singh's *Anand Karaj Vidhi* | Found in KPS p. 303 | Baghel Singh's text was not consulted; the paper cites KPS only. |
+| ਘਰ ਹੀ ਮਹਿ ਅੰਮ੍ਰਿਤੁ ਭਰਪੂਰੁ ਹੈ: Ang 1156 | **Ang 644**, Guru Amar Das, Soraṭh | In context ਘਰ is the inner self; the paper says so. |
+| ਸਬਦੁ ਗੁਰੂ ਸੁਰਤਿ ਧੁਨਿ ਚੇਲਾ: Ang 943 | Ang 943 ✓ | Not used. |
+| ਇਹ ਲੋਕ ਸੁਖੀਏ ਪਰਲੋਕ ਸੁਹੇਲੇ: Ang 292 | Ang 292 ✓ (Sukhmanī) | |
+| KPS: ਜਿਉ ਜਲ ਮਹਿ ਕਮਲੁ ਅਲਿਪਤੋ…: ੯੮੯ | **Ang 949** (Rāmkalī kī Vār M3); text ਵਿਚੇ ਗਿਰਹ ਉਦਾਸੁ | |
+| KPS: ਰਾਮ ਜਪਹੁ ਜੀਅ ਐਸੇ ਐਸੇ: ੩੩੭ | Ang 337 ✓; text ਰਾਮ ਜਪਉ ਜੀਅ… | |
+| KPS: ਜੋਗੁ ਨ ਭਗਵੀ ਕਪੜੀ…: ੧੪੨੧ | Ang 1421 ✓ | |
+| KPS: ਹੋਇ ਅਤੀਤੁ ਗ੍ਰਿਹਸਤਿ ਤਜਿ…: Vār 1.40 | ✓ (Achal Baṭālā) | |
+| KPS: ਜੈਸੇ ਪ੍ਰਾਤ ਸਮੈ ਖਗ…: ੫੪੮ | Kabitt 548 ✓ | |
+| KPS: ਤੁਸ ਮੈ ਤੰਦੁਲ…: ੧੨੧ | Kabitt 121 ✓ | |
+| KPS: ਜੈਸੇ ਮਛ ਕਛ…: ੩੭ | **Kabitt 375** | |
+| KPS: ਧਨ ਪਿਰੁ ਏਹਿ ਨ ਆਖੀਅਨਿ: ੭੮੮ | Ang 788 ✓ | |
+| KPS: ਇਸੁ ਭੇਖੈ ਥਾਵਹੁ ਗਿਰਹੋ ਭਲਾ: ੫੮੭ | Ang 587 ✓ | |
+| KPS: ਕਬੀਰ ਜਉ ਗ੍ਰਿਹੁ ਕਰਹਿ…: ੧੩੭੭ | Ang 1377 ✓ | |
+| KPS: ਸਤਿਗੁਰ ਕੀ ਐਸੀ ਵਡਿਆਈ…: ੬੬੧ | Ang 661 ✓ | |
+| KPS: ਹਸੰਦਿਆ ਖੇਲੰਦਿਆ…: ੫੨੨ | Ang 522 ✓ | |
+| Mahan Kosh s.v. ਗ੍ਰਿਸਤ cites ਵਿਚੇ ਗ੍ਰਿਸਤ ਉਦਾਸ ਰਹਾਈ | Ang 494 ✓, Guru Ram Das, Gūjarī | Added in the paper. |
+| (added) ਗੁਰਮੁਖਿ ਪਰਵਿਰਤਿ ਨਰਵਿਰਤਿ ਪਛਾਣੈ | Ang 941 ✓, Sidh Goshṭ | Mahan Kosh s.v. ਪਰਵਿਰਤੀ cites it. |
+| Conceptual references (Madanjit Kaur 1983; Bhai Vir Singh 1944; Jodh Singh 1998) | Not verified | Not used. |
+
+Academic sources used, all confirmed through Crossref or OpenAlex (claims
+limited to what each abstract or summary states):
+- Olivelle 1993, doi 10.1093/oso/9780195083279.001.0001 (quotes are from the publisher's summary)
+- Rinehart 2008 (review of Nayar & Sandhu 2007), doi 10.1017/s0021911808002258
+- Proulx, Helms & Buehler 2007, doi 10.1111/j.1741-3737.2007.00393.x
+- Robles et al. 2014, doi 10.1037/a0031859
+- Holt-Lunstad, Smith & Layton 2010, doi 10.1371/journal.pmed.1000316
+- K. Singh 2026, doi 10.1017/9781009452311; Mandair 2026 (SEP)

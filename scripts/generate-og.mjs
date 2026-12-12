@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-the-ocean-in-the-pot': {
+    eyebrow: 'research paper',
+    title: 'The Ocean in the Pot: grihast, renunciation and the householder in Gurbani',
+  },
   'blog-before-the-first-step': {
     eyebrow: 'research paper',
     title: 'Before the First Step: kirpā, effort and the channels of grace in Gurbani',
