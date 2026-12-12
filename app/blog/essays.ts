@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-hidden-jewel',
+    title: 'The Hidden Jewel',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'A close reading of Guru Ram Das’s Sorath hymn (Angs 607–608): eating the uneatable, the arrows of love, a gift you must keep asking for, and why the taste cannot be told but the jewel cannot be hidden.',
+    category: 'research',
+  },
+  {
     slug: 'the-form-of-the-formless',
     title: 'The Form of the Formless',
     date: 'December 12, 2026',

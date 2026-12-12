@@ -297,3 +297,32 @@ Academic sources used, all confirmed through Crossref or OpenAlex. Claims are li
 - P. Singh 2003, doi 10.1093/acprof:oso/9780195663341.003.0009
 - Ikeda 2019, doi 10.62307/srj.v4i1.113
 - Holmes-Tagchungdarpa 2021, doi 10.22332/mav.ess.2021.5
+
+## The Hidden Jewel (Sorath M4, Angs 607–608): `app/blog/the-hidden-jewel`
+
+| Lecture claim / citation | Verified as | Notes |
+|---|---|---|
+| Full hymn "Ang 607" | **Angs 607–608**; lines 4.2 onward are on Ang 608 ✓ | |
+| ਰਤਨੁ ਲੁਕਾਇਆ **ਲੁਕੈ ਨ ਲਾਗੈ** (opening and Section 4) | Text reads ਰਤਨੁ ਲੁਕਾਇਆ **ਲੂਕੈ ਨਾਹੀ** ਜੇ ਕੋ ਰਖੈ ਲੁਕਾਈ (Ang 608) | Appendix had it right; paper uses the text and notes the misquote. |
+| ਅਚਰੁ ਚਰੈ = "eating what the world calls uneatable", i.e. discipline / taking Amrit | Mahan Kosh s.v. ਅਚਰ, sense 4 = ਅਵਿਦ੍ਯਾ (ignorance), citing this line; parallel Ang 159 (Gauri M3) uses ਅਚਰੁ ਚਰੈ of mastering the untamed mind | Paper gives the plain sense first and marks the lecture's reading as a homiletic application. |
+| ਘਰ ਹੀ ਮਹਿ ਅੰਮ੍ਰਿਤੁ ਭਰਪੂਰੁ ਹੈ, "Ang 1156" | **Ang 644**, Guru Amar Das, salok in Sorath ki Var | |
+| ਜੋ ਜੈਸੀ ਸੰਗਤਿ ਮਿਲੈ… ॥੮੬॥ | Ang 1369, Kabir salok 86 ✓ | |
+| ਦੇਵਣ ਵਾਲੇ ਕੈ ਹਥਿ ਦਾਤਿ ਹੈ ਗੁਰੂ ਦੁਆਰੈ ਪਾਇ | Ang 33, Guru Amar Das, Sri Raag ✓ | Lecture gave no reference. |
+| ਹਰਿ ਨਾਮੁ ਸਖਾਈ ਮਿਤ੍ਰੁ ਹਮਾਰਾ | Ang 592, Guru Ram Das, Vadhans ki Var ✓ | |
+| ਬਚਨੀ ਤੋਰ ਮੋਰ ਮਨੁ ਮਾਨੈ ਜਨ ਕਉ ਪੂਰਨੁ ਦੀਜੈ (used for Amrit) | Ang 694, **Bhagat Ravidas**, Dhanasari | Not used in paper. |
+| ਏਕੁ ਚੀਜੁ ਮੁਝੈ ਦੇਹਿ ਅਵਰ ਜਹਰ ਚੀਜ ਨ ਭਾਇਆ | Ang 1291, Guru Nanak, Malar ✓ | Not used in paper. |
+| ਏਕੁ ਤੂੰ ਤਾ ਸਭੁ ਕਿਛੁ ਹੈ… / ਬਾਬਾ ਬਿਖੁ ਦੇਖਿਆ ਸੰਸਾਰੁ | Ang 382, Guru Arjan, Asa ✓ | |
+| (added) Mute-and-sweet parallels | Ang 334 Kabir; Ang 657 Namdev; Ang 635 Guru Nanak; Ang 311 Guru Ram Das ✓ | Figure 1. |
+| (added) ਸਾਧੂ ਕੈ ਸੰਗਿ ਅਜਰੁ ਸਹੈ | Ang 271, Sukhmani ✓ | Quoted via Mahan Kosh s.v. ਅਜਰ. |
+| (added) ਪ੍ਰਗਟ ਭਈ ਸਗਲੇ ਜੁਗ ਅੰਤਰਿ ਗੁਰ ਨਾਨਕ ਕੀ ਵਡਿਆਈ | Ang 611, Guru Arjan, Sorath ✓ | Quoted via Mahan Kosh s.v. ਵਡਿਆਈ. |
+| Mahan Kosh ਬਿਬੇਕ, ਰਤਨ, ਅਜਰ, ਵਡਿਆਈ | Checked | |
+| Names of retreat organisers and speakers | Private individuals | Omitted from the paper. |
+
+Academic and historical sources used, all confirmed through Crossref or OpenAlex. Claims are limited to what each abstract states, plus the standard content of James 1902 and Jackson 1986:
+- James 1902, doi 10.1037/10004-000 (historical). Quote from Lecture XVI. The OpenAlex abstract for this DOI is mismatched; Crossref metadata is correct.
+- Jackson 1986, doi 10.2307/2026143 (Mary thought experiment)
+- Duncan 2021, doi 10.1111/phc3.12727
+- Braud 2002, doi 10.1207/s15327582ijpr1203_02
+- Yaden et al. 2016, doi 10.1037/rel0000043 (author list checked against Crossref)
+- Sosis & Bressler 2003, doi 10.1177/1069397103037002003
+- Grewal 2011, doi 10.1093/acprof:oso/9780198070740.003.0003 (container "History, Literature, and Identity")
