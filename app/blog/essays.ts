@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-double-search',
+    title: 'The Double Search',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Khoj, discovery and the seeker in Giani Mal Singh’s Katha Praman Sagar: why the Sikh searches twice, for a living and for life’s aim, and why the seeker grows while the debater perishes.',
+    category: 'research',
+  },
+  {
     slug: 'beyond-the-book',
     title: 'Beyond the Book',
     date: 'December 2, 2026',

@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-the-double-search': {
+    eyebrow: 'research paper',
+    title: 'The Double Search: khoj, discovery and the seeker in the Sikh katha tradition',
+  },
   'blog-beyond-the-book': {
     eyebrow: 'research paper',
     title: 'Beyond the Book: knowledge, sahaj and the self in the Sikh katha tradition',
