@@ -425,3 +425,68 @@ Academic and historical sources, confirmed through Crossref or OpenAlex. Claims 
 - Mandair 2023, doi 10.1017/s0034412523000598
 - Grewal 2011, doi 10.1093/acprof:oso/9780198070740.003.0008 (Guru Tegh Bahadur)
 - Mal Singh 2010 (KPS) and Nabha 1930 (Mahan Kosh) as traditional sources.
+
+## Breath by Breath (Naam Simran): `app/blog/breath-by-breath`
+
+| Lecture claim / citation | Verified as | Notes |
+|---|---|---|
+| ਆਪੀਨੑੈ ਆਪੁ ਸਾਜਿਓ | Ang 463 ✓, Guru Nanak, Asa ki Var | |
+| ਕਿਰਤਮ ਨਾਮ ਕਥੇ ਤੇਰੇ ਜਿਹਬਾ | Ang 1083 ✓, Guru Arjan, Maru Solhe | Mahan Kosh s.v. ਕਿਰਤਮ: "artificial, imagined, made". |
+| ਨਾਮ ਕੇ ਧਾਰੇ ਸਗਲੇ ਜੰਤ | Ang 284 ✓ | |
+| ਵਾਹਿਗੁਰੂ ਗੁਰ ਮੰਤ੍ਰ ਹੈ | Bhai Gurdas Var 13.2 ✓ | |
+| ਵਾਹਿਗੁਰੂ ਸਚੁ ਮੰਤ੍ਰੁ ਸੁਣਾਇਆ | Var 11.3 ✓ | |
+| ਵੇਦ ਕਤੇਬ ਅਗੋਚਰਾ | Var 12.17 ✓ | |
+| Four letters of Waheguru from the four ages | Bhai Gurdas Var 1.49 ✓ | Not cited in lecture; added. |
+| ਸਾਰ ਮੰਤ੍ਰ ਚਾਰੋਂ ਕਾ ਚਾਰ | Sarabloh Granth (Shabad OS, "Furmaan Dasmesh Jee Daa") ✓ | Authorship disputed; treated as later witness. |
+| "Waheguru appears in no scripture before Guru Nanak" | Not verifiable | In SGGS the word occurs only in Bhatt Gayand's savaiye, 13 times on Angs 1402–1403. |
+| Kanshi's *Waheguru Mantrarath Granth* syllable analysis | Not consulted | Not reproduced. Mahan Kosh s.v. ਗੁਰ gives a different etymology (root "to swallow/explain"). |
+| ਉਲਟੀ ਗੰਗਾ ਜਮੁਨ ਮਿਲਾਵਉ | Ang 327 ✓, Kabir | "Sushumna" is the translator's interpretation; next line internalises the Prayag pilgrimage. Mahan Kosh s.v. ਸੁਖਮਨਾ: "a channel imagined by yogis". |
+| ਸ੍ਰਵਨ ਗੋਬਿੰਦ ਗੁਨੁ ਸੁਨਉ | Ang 631 ✓, Guru Tegh Bahadur | |
+| ਵਾਜੇ ਨਾਦ ਅਨੇਕ ਅਸੰਖਾ | Ang 6 ✓ | Not quoted in paper. |
+| ਰਾਮ ਕਬੀਰਾ ਏਕ ਭਏ ਹੈ | Ang 969 ✓ | |
+| ਸਾਸਿ ਸਾਸਿ ਸਿਮਰਹੁ ਗੋਬਿੰਦ | Ang 295 ✓ | |
+| ਅੰਮ੍ਰਿਤ ਵੇਲਾ ਸਚੁ ਨਾਉ | Ang 2 ✓ | |
+| ਕੁੰਡਲਨੀ ਸੁਰਝੀ ਸਤਸੰਗਤਿ, "kundalini rises" | Ang 1402 ✓, **Bhatt Gayand** | ਸੁਰਝੀ = "untangled, freed" (Mahan Kosh s.v. ਸੁਰਝਨਾ), not "rises". |
+| ਆਪਿ ਨ ਡਰਉ ਨ ਅਵਰ ਡਰਾਵਉ as proof of the second chakra | Ang 327 ✓ | Line says nothing about chakras. |
+| Six-chakra table | Not in Gurbani | Randhir Singh, *Anhad Shabad* (SikhLibrary p. 116): "no need to get stuck in the six chakras". |
+| ਆਤਮ ਰਸ ਜਿਹ ਜਾਨਹੀ | Sarabloh, Khalsa Mahima ✓ | Not used in paper. |
+| ਜਗੁ ਸੁਪਨਾ ਬਾਜੀ ਬਨੀ | Ang 18 ✓ | |
+| ਚਉਥੈ ਪਹਰਿ ਸਬਾਹ ਕੈ, "Anand Sahib, Ang 917" | **Ang 146**, Guru Angad, salok in Majh ki Var | |
+| Turia in Gurbani | Ang 154, Ang 356 (Guru Nanak); Bhai Gurdas Kabitt 159 | Added. |
+| ਗੁਰ ਸਿਖੀ ਬਾਰੀਕ ਹੈ ਸਿਲ ਚਟਣੁ ਫਿਕੀ, "Vaar 1, Pauri 2" | **Var 9, pauri 2** | In context, describes the whole path as hard, not just its start. |
+| ਫਰੀਦਾ ਜੇ ਤੂ ਅਕਲਿ ਲਤੀਫੁ | Ang 1378 ✓ | Not used. |
+| ਬਾਣੀ ਗੁਰੂ ਗੁਰੂ ਹੈ ਬਾਣੀ | Ang 982 ✓, Guru Ram Das | Not used. |
+| ਸਤਿਗੁਰੁ ਸੇਵੇ ਤਾ ਨਾਮੁ ਲਹੈ | Ang 1262 ✓ | Not used. |
+| ਭਾਂਡਾ ਧੋਇ ਬੈਸਿ ਧੂਪੁ ਦੇਵਹੁ, "Asa di Vaar" | Ang 728 ✓, Guru Nanak, **Suhi** (not Asa di Var) | Not used; not found quoted in *Ammrit Kee Hain*. |
+| ਨਉ ਨਿਧਿ ਅੰਮ੍ਰਿਤੁ ਪ੍ਰਭ ਕਾ ਨਾਮੁ | Ang 293 ✓, Guru Arjan, Sukhmani | Lecture credited the line to KPS; it is Sukhmani. |
+| ਆਪੇ ਗੁਰਮੁਖਿ ਆਪੇ ਦੇਵੈ | Ang 930 ✓ | Not used. |
+| ਅੰਮ੍ਰਿਤੁ ਹਰਿ ਹਰਿ ਨਾਮੁ ਹੈ ਮੇਰੀ ਜਿੰਦੁੜੀਏ | Ang 538 ✓, Guru Ram Das | Not used. |
+| ਜੋਗੁ ਨ ਭਗਵੀ ਕਪੜੀ | Ang 1421 ✓, Guru Amar Das (lecture said Guru Nanak) | |
+| ਚਲਤ ਬੈਸਤ ਸੋਵਤ ਜਾਗਤ | Ang 1006 ✓ | |
+| ਬਿਨੁ ਜਿਹਵਾ ਜੋ ਜਪੈ ਹਿਆਇ | Ang 1256 ✓, Guru Nanak, Malar | Added (also quoted in *Anhad Shabad*). |
+| ਖਾਣੀ ਚਾਰੇ ਬਾਣੀ ਭੇਦਾ | Ang 839 ✓ | Cited by Mahan Kosh s.v. ਚਾਰ ਬਾਣੀਆ. |
+| Four levels of speech; ਪਰਾ at the navel | Mahan Kosh s.v. ਚਾਰ ਬਾਣੀਆ puts ਪਰਾ at the **mūlādhāra** | Desnitskaya 2024: Bhartṛhari had three levels; ਪਰਾ added by Pratyabhijñā. |
+| Breath method "Waa (inhale), Hey (diaphragm), Guru (exhale)", credited to *Anhad Shabad* | Not found in *Anhad Shabad* (English, 9th ed., SikhLibrary) | Bhai Randhir Singh describes breath held "pressed within the navel" (pp. 25, 113, 120). |
+| "Exhale longer to clear CO2" | No source | Dropped. |
+| Zaccaro 2018: slow breathing "reduces cortisol" | Abstract reports HRV, EEG alpha, mood; **no cortisol** | Corrected. |
+| "Cortisol rises ~90 min before waking" | No source given or found | Replaced with Stalder et al. 2016 (CAR follows waking). |
+| Dusek 2008 (gene expression) | Real paper (relaxation-response practitioners) | Not used. |
+| Jerath 2015 | Real paper; no abstract available | Not used. |
+| Binaural beats "confirmed" by EEG (Jirakittayakorn 2017) | Single study of 28; authors call responses "controversial" | Ingendoh et al. 2023 review: 5 of 14 studies support entrainment, 8 contradict, 1 mixed. |
+| "ਪ੍ਰੇਮ ਹੈ, ਵੈਰਾਗ ਹੈ, ਪਰ ਅਫਸੋਸ ਰਸ ਨਹੀਂ" (Rajahmundry jail) | ✓ *Ammrit Kee Hain*, SikhLibrary pp. 2–4, 8, 10 | The book is Bhai Kartar Singh's record of conversations with Bhai Randhir Singh (ed. Balbir Singh, intro. Trilochan Singh, 1975), not Randhir Singh's own book. |
+| Four qualities of ras (sweetness, coolness, fragrance, light) | ✓ *Ammrit Kee Hain*, SikhLibrary pp. 18, 22 | |
+| Bhai Randhir Singh kavita lines, *Soora* articles, Maskeen katha, Baba Darshan Singh 1996 Q&A, Dr Inder Mohan Singh, AllAboutSikhs | Informal or unverifiable transcripts | Omitted. |
+| "Sixteen years of imprisonment" (Randhir Singh) | Not verified | Omitted; the "16 years" in *Ammrit Kee Hain* is Kartar Singh's years of practice. |
+
+Academic sources, all confirmed through Crossref or OpenAlex. Claims are limited to what each abstract states:
+- Myrvold 2016, doi 10.21313/hawaii/9780824855680.003.0006, in Eifring (ed.), *Asian Traditions of Meditation*, pp. 103–121
+- Zaccaro et al. 2018, doi 10.3389/fnhum.2018.00353
+- Berkovich-Ohana et al. 2015, doi 10.1002/brb3.346
+- Desnitskaya 2024, doi 10.55512/wmo625853
+- Ferrante 2019, doi 10.1007/s10781-019-09412-2
+- Ingendoh et al. 2023, doi 10.1371/journal.pone.0286023
+- Jirakittayakorn & Wongsawat 2017, doi 10.3389/fnins.2017.00365
+- Stalder et al. 2016, doi 10.1016/j.psyneuen.2015.10.010. OpenAlex lists it as 2015; Psychoneuroendocrinology vol. 63 is the January 2016 issue.
+- Williams 2008, doi 10.1080/00332920802457760
+
+Historical sources: Bhai Gurdas (Vārāṅ, Kabitt); Mahan Kosh; *Anhad Shabad Dasam Duar*; *Ammrit Kee Hain*; *Sarabloh Granth*.

@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'breath-by-breath',
+    title: 'Breath by Breath',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Naam simran in Gurbani, Bhai Gurdas and Bhai Randhir Singh, and what research on breathing and mantra can and cannot show.',
+    category: 'research',
+  },
+  {
     slug: 'the-eight-treasures',
     title: 'The Eight Treasures',
     date: 'December 12, 2026',
