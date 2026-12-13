@@ -235,7 +235,7 @@ export default function Post() {
           quotes the nineteenth-century <i>Panth Prakash</i> of Giani Gian Singh, which calls the Guru{' '}
           <i>hind dī chādar</i>, the covering of India. That account belongs to later tradition. What the Guru’s
           own hymns show, as J. S. Grewal (2011) notes, is a Guru writing in a new situation of confrontation
-          with the state, and using a rich vocabulary for the state of liberation, including <i>jīvan mukti</i>
+          with the state, and using a rich vocabulary for the state of liberation, including <i>jīvan mukti</i>{' '}
           and the “fearless state,” <i>nirbhai pad</i>.
         </p>
 
