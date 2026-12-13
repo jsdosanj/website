@@ -490,3 +490,36 @@ Academic sources, all confirmed through Crossref or OpenAlex. Claims are limited
 - Williams 2008, doi 10.1080/00332920802457760
 
 Historical sources: Bhai Gurdas (Vārāṅ, Kabitt); Mahan Kosh; *Anhad Shabad Dasam Duar*; *Ammrit Kee Hain*; *Sarabloh Granth*.
+
+## The Nectar Within (Amrit): `app/blog/the-nectar-within`
+
+Lecture: "The Divine Nectar Within". Every Gurbani and Bhai Gurdas line was checked against Shabad OS. I read *Katha Praman Sagar* pp. 72–79, the Mahan Kosh entries (ਅਮ੍ਰਿਤ, ਪਾਹ, ਪਾਹੁਲ, ਚਰਣਾਮ੍ਰਿਤ, ਸਰਮ), the SGPC Rehat Maryada (SikhLibrary pp. 10, 17–18) and *Ammrit Kee Hain* (SikhLibrary p. 2).
+
+| Lecture claim | Verified | Action |
+|---|---|---|
+| ਸੁਰਿ ਨਰ ਮੁਨਿ ਜਨ ਅੰਮ੍ਰਿਤੁ ਖੋਜਦੇ, "Ang 917" | **Ang 918**, Guru Amar Das, Anand | Corrected. |
+| ਅੰਮ੍ਰਿਤੁ ਏਕੋ ਸਬਦੁ ਹੈ, "Guru Nanak" | **Ang 644, Guru Amar Das** (salok in Sorath ki Var) | Corrected. |
+| ਨਾਨਕ ਅੰਮ੍ਰਿਤੁ ਏਕੁ ਹੈ…, "Guru Ram Das" | **Ang 1238, Guru Angad** (salok M2 in Sarang ki Var M4) | Corrected. KPS p. 74 has it right. |
+| ਅੰਮ੍ਰਿਤੁ ਪੀਵੈ ਅਮਰੁ ਸੋ ਹੋਇ, "Ang 263" | **Ang 287**, Sukhmani | Corrected. |
+| ਰੋਸੁ ਨ ਕੀਜੈ, "Ang 831" / ਖੋਜਤ ਖੋਜਤ ਅੰਮ੍ਰਿਤੁ ਪੀਆ, "Ang 832" | **Ang 931 / Ang 932** | Not used / not used. |
+| ਘਟ ਅੰਤਰਿ ਅੰਮ੍ਰਿਤੁ ਰਖਿਓਨੁ, "Ang 651" | **Ang 951**, Guru Amar Das, Ramkali ki Var | Corrected. |
+| ਅੰਤਰੁ ਸੀਤਲੁ ਸਾਂਤਿ ਹੋਇ, "Ang 981" | **Ang 424**, Guru Amar Das, Asa | Corrected. |
+| Angs 31, 100, 293, 538, 598, 657, 930, 982, 993 | ✓ | Used. |
+| Paah image (Asa di Var) applied to Amrit Sanchar | Ang 468 ✓. In the verse the mordant is ਸਰਮੁ and the vat is ਭੈ (an inner discipline). Mahan Kosh s.v. ਪਾਹੁਲ derives *pāhul* from *pāh* | Paper uses the image but flags the ceremony reading as later and interpretive. |
+| Pre-1699 charan pahul | ✓ Bhai Gurdas Var 1.23; Mahan Kosh s.v. ਚਰਣਾਮ੍ਰਿਤ ("ਨੌ ਸਤਿਗੁਰਾਂ ਵੇਲੇ…") | Used. Koer Singh's *Gurbilas* (cited by the lecture with page numbers) was not consulted, so it is not cited. |
+| Puranic churning myth | ✓ KPS p. 72, which adds that it "has no connection with Gurmat" | Used with that caveat. |
+| Historical sources on 1699 (Suraj Prakash, Panth Prakash, Prachin Panth Prakash) | ✓ quoted in KPS pp. 75–79 | Cited as quoted in KPS, and labelled later tradition. |
+| "1699 one of the most documented events" | Not supported. Dhavan 2011: the earliest narratives conflict. Fenech 2021: "meagre" scholarship on the Five | Replaced. |
+| Guru Gobind Singh taking amrit from the five | Tradition. Earliest checked form: Bhai Gurdas Singh, Var 41.1 "ਆਪੇ ਗੁਰੁ ਚੇਲਾ" | Stated as tradition. |
+| SRM procedure (bata, banis, chulle, parents, kurahits) | ✓ SRM pp. 17–18. Benti Chaupai ends at ਦੁਸਟ ਦੋਖ ਤੇ ਲੇਹੁ ਬਚਾਈ (Dasam panna 1388) | Used. |
+| Sarabloh Granth section | Authorship disputed; SRM requires only the iron bowl | Not built on. |
+| *Ammrit Kee Hain* "by Bhai Randhir Singh" | Kartar Singh's record of conversations. 1st ed. notice by Nahar Singh Giani, 10 April 1938; 2nd ed. 1975 (Balbir Singh) | Attributed correctly; the "only from the Guru's house" quote is dated 1938. |
+| Lecture citations of Oberoi, Mandair, Nikky Singh, Kapur Singh, Mann, Pashaura Singh | Not checked against texts | Not cited. |
+
+Academic sources, confirmed through Crossref and OpenAlex. Claims are limited to what each abstract states:
+- Grewal 2020, doi 10.1093/oso/9780199494941.003.0007, pp. 127–150
+- Dhavan 2011, doi 10.1093/acprof:oso/9780199756551.003.0002, pp. 23–46
+- Fenech 2021, doi 10.1093/oso/9780197532843.003.0001, pp. 1–32
+- Myrvold 2016, doi 10.21313/hawaii/9780824855680.003.0006
+
+Historical sources: Bhai Gurdas (Var 1.23); Bhai Gurdas Singh (Var 41); Mahan Kosh (1930); SGPC Rehat Maryada (1945); *Ammrit Kee Hain* (1938/1975); *Katha Praman Sagar* (2010) for the Suraj Prakash and Panth Prakash passages.

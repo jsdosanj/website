@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-nectar-within',
+    title: 'The Nectar Within',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Amrit in Gurbani and in khande dī pāhul: the myth the Gurus set aside, the Word they put in its place, the dyer’s mordant, and how ceremony and grace fit together.',
+    category: 'research',
+  },
+  {
     slug: 'breath-by-breath',
     title: 'Breath by Breath',
     date: 'December 12, 2026',
