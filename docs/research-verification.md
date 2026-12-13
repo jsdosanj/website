@@ -560,3 +560,49 @@ Academic sources, confirmed through OpenAlex and Crossref. Claims are limited to
 - Pereira et al. 2011, doi 10.1371/journal.pone.0027241
 
 Historical sources: Bhai Gurdas; Mahan Kosh (1930); Mansukhani (1982); Beant Singh (1978/2012); *Jot Vigās* (via *Sūrā*, 1995); *Ammrit Kee Hain*.
+
+## The Pen and the Grace (Karam): `app/blog/the-pen-and-the-grace`
+
+Lecture: "ਗੁਰਮਤਿ ਕਰਮ ਫ਼ਲਸਫ਼ਾ" (Gurmat Karam Philosophy). Every Gurbani, Dasam Granth and Bhai Gurdas line was checked against Shabad OS. I read the karam chapter of *Katha Praman Sagar* (pp. 55–71), the Mahan Kosh entries (ਕਰਮ, ਕਰਮੁ, ਕਰਮਖੰਡ, ਹੁਕਮ, ਪ੍ਰਾਰਬਧ, ਸੰਚਿਤ, ਗੁਲਾਬਸਿੰਘ) and Raghbir Singh's 1971 Panjab University thesis (SikhLibrary "concepts-of-karma-and-transmigration…").
+
+| Lecture claim | Verified | Action |
+|---|---|---|
+| ਕਰਮ ਕਰਤ ਹੋਵੈ ਨਿਹਕਰਮ, Ang 278 | **Ang 274** (Sukhmani) | Corrected. |
+| ਕਰਮੀ ਸਤਿਗੁਰੁ ਭੇਟੀਐ, Ang 851, Guru Ram Das | Ang 851 ✓, but **Guru Amar Das**, salok in Bilaval ki Var | Corrected. |
+| ਨਾਨਕ ਸਤਿਗੁਰੁ ਸੇਵਿ… ਕਰਾਮੁ, Ang 851 | **Ang 1248, Guru Amar Das, Sarang** (ਜਿਨੑ ਪੂਰਬਿ) | Not used. |
+| ਕਰਮ ਧਰਮ ਪਾਖੰਡ…, Ang 150 | **Ang 747, Suhi M5** | Corrected. |
+| ਤੀਰਥ ਨਾਇ ਨ ਉਤਰਸਿ ਮੈਲੁ, Ang 770 (KPS: 687) | **Ang 890, Ramkali M5** | Corrected. |
+| ਕਰਮ ਭੂਮਿ ਮਹਿ ਬੋਅਹੁ ਨਾਮੁ, Ang 1168 | **Ang 176, Gauri M5** | Corrected. |
+| ਕਰਮ ਪੇੜੁ…, Ang 1198 | **Ang 1168, Basant M1**; text ਕਰਮ ਪੇਡੁ ਸਾਖਾ ਹਰੀ ਧਰਮੁ ਫੁਲੁ ਫਲੁ ਗਿਆਨੁ | Corrected. |
+| ਗੁਰਮੁਖਿ ਜਾਤਾ ਕਰਮਿ ਬਿਧਾਤਾ, Ang 1048 (KPS: 1044) | **Ang 1054, Maru, Guru Amar Das** | Corrected. |
+| ਮੁਸਨ ਪ੍ਰੇਮ ਪਿਰੰਮ ਕੈ…, Ang 1348 | **Ang 1364, Chaubole M5**; text ਮੂਸਨ | Corrected. |
+| ਨਾਨਕ ਹੁਕਮੀ ਲਿਖੀਐ ਲੇਖੁ, Ang 433 | **Ang 466**, Asa ki Var | Corrected. |
+| ਹੁਕਮੀ ਲਿਖੈ ਸਿਰਿ ਲੇਖੁ ਵਿਟਹੁ ਕਲਮ…, Ang 1280 | Ang 1280 ✓; text **ਵਿਣੁ ਕਲਮ** | Corrected. |
+| ਹੁਕਮੁ ਸਾਜਿ ਹੁਕਮੈ ਵਿਚਿ ਰਖੈ…, Ang 1243, "M4" | Ang 1243 ✓, but **Guru Angad** (salok in Sarang ki Var M4) | Corrected. |
+| ਹੁਕਮਿ ਚਲਾਏ ਆਪਣੈ ਕਰਮੀ ਵਹੈ ਕਲਾਮ, Ang 1241, "M3" | Ang 1241 ✓, **Guru Nanak** | Corrected. |
+| ਲੇਖੁ ਨ ਮਿਟਈ ਹੇ ਸਖੀ, Ang 931 | **Ang 937**, Dakhani Oankar | Corrected. |
+| Paras tuk ਲੋਹਾ ਪਾਰਸਿ ਛੇਟੀਐ…, Ang 1248 | **Ang 1245, Guru Ram Das**; text ਲੋਹਾ ਪਾਰਸਿ ਭੇਟੀਐ | Corrected. |
+| ਕਰਮਾ ਉਪਰਿ ਨਿਬੜੈ (KPS: Ang 151) | **Ang 157** | Noted in text; line not quoted. |
+| ਜੋ ਉਪਜਿਓ ਸੋ ਬਿਨਸਿ ਹੈ (KPS: Ang 1428) | **Ang 1429**, Guru Tegh Bahadur | Corrected. |
+| Angs 433, 730, 268, 78, 308, 635, 8, 1, 261, 1195 (Ramanand), 466, 1115, 1014, 134, 277, 870 (Kabir), 787, 262, 1138, 948 | ✓ (1014 text ਪੂਰਬ) | Used where relevant. |
+| Bhai Gurdas: *karam jog dehee kare…* and *hukamai andari sabhu ko mannai hukamu…*, "Vaar 3" | **Vār 1, pauris 12–13** | Corrected (pauri 13 quoted). |
+| Bhai Gurdas: *hukamai andar sabh ko kudarat kis dee…*, "Vaar 24, Pauri 1" | **Vār 24, pauri 4** | Corrected. |
+| Dasam Granth ਸਾਧ ਕਰਮ ਜੋ ਪੁਰਖ ਕਮਾਵੈ…, "Bachitar Natak, adhyay 1" | Bachittar Natak, **panna 48**; text ਜੇ…ਕਰਹੀਂ…ਤਿਨ ਕੋ | Paraphrased with panna. |
+| Dasam "ਜੋ ਕਿਛੁ ਲੇਖੁ ਲਿਖਿਓ ਬਿਧਨਾ" (KPS p. 58) | Panna 716, Swayya (Khalsa Mahima); KPS text garbled | Not used. |
+| Nine meanings of ਕਰਮ (KPS p. 55) | ✓ KPS pp. 55–56 | Figure 1, Angs corrected. |
+| Moksh Panth couplet (Pandit Gulab Singh) | ✓ as quoted in KPS p. 57; Mahan Kosh s.v. ਗੁਲਾਬਸਿੰਘ: Nirmala scholar, *Mokshpanth* S. 1835. Not checked in an edition of the work | Quoted as KPS's witness, with caveat. |
+| Clay pot and quiver images, Suraj "Rut 5, Ang 41" | ✓ KPS pp. 62–65 citing *Suraj* rut 5, ansu 41 (Bhai Daya Singh answers the Khalsa) | Quiver used. |
+| Three fruits of prarabdh (jati, ayu, bhog) | ✓ KPS p. 65 | Used. |
+| "The King from Kalianna" sakhi | KPS pp. 60–62 (*Suraj* ras 2, ansu 33–34): **Bhai Kalyana** brought the **raja of Suket (Hari Sen)** to Guru Arjan | Corrected. |
+| Sulakhni sakhi, Suraj "Rut 6, Ang 29" | KPS pp. 69–71: Guru Hargobind, *Suraj* **ras 6, ansu 54**; Santokh Singh names her **Desan**, Gian Singh Sulakhni; second version with Guru Gobind Singh, *Suraj* ain 1, ansu 21 | Corrected, both names given. |
+| Bhai Randhir Singh, *Gurmat Adhyatm Karam Falsafi* (page cites throughout) | Book not in the corpus; not checked | Not used. |
+| Kapur Singh, *Parasaraprasna*; Mandair 2009, 2022; Pashaura Singh 2000, 2006; Nikky-Guninder Kaur Singh 1993, 1995, 2011; Kamalroop Singh's Sarbloh Granth translation; Sarbloh authorship debate (via Wikipedia) | Not checked page by page | Not used. |
+| Jodh Singh, *Vārān Bhāī Gurdās* | Not checked | Lines cited from Shabad OS instead. |
+
+Academic sources, confirmed through OpenAlex and Crossref. Claims are limited to what each abstract states:
+- Horowitz 2007, USF thesis, https://digitalcommons.usf.edu/etd/2223 (degree level not confirmed; cited as "graduate thesis")
+- Keshav Singh 2021, *The Monist*, doi 10.1093/monist/onab003
+- Keshav Singh 2026, *Sikh Ethics*, doi 10.1017/9781009452311
+- Pashaura Singh 1999/2013, in Hinnells & Porter (eds), *Religion, Health and Suffering*, doi 10.4324/9780203039243-10 (editors confirmed from reviews: doi 10.1017/s1356186302380155)
+
+Historical sources: Bhai Gurdas; Mahan Kosh (1930); *Gur Pratap Suraj* (1843) via KPS; Sher Singh 1938 SOAS thesis, doi 10.25501/soas.00029631 (abstract only); Raghbir Singh 1971 Panjab University thesis (SikhLibrary; pp. 97, 102–103 read).

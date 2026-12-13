@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-pen-and-the-grace',
+    title: 'The Pen and the Grace',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Karam in Gurbani: one spelling for deed and for grace, the field and the seed, who writes the ledger, golden chains, the rewritten forehead, and the realm of grace.',
+    category: 'research',
+  },
+  {
     slug: 'the-taste-of-the-name',
     title: 'The Taste of the Name',
     date: 'December 12, 2026',
