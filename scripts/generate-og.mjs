@@ -49,6 +49,7 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-the-taste-of-the-name': { eyebrow: 'research paper', title: 'The Taste of the Name' },
   'blog-the-nectar-within': { eyebrow: 'research paper', title: 'The Nectar Within' },
   'blog-breath-by-breath': { eyebrow: 'research paper', title: 'Breath by Breath' },
   'blog-the-eight-treasures': { eyebrow: 'research paper', title: 'The Eight Treasures' },

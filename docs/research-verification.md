@@ -523,3 +523,40 @@ Academic sources, confirmed through Crossref and OpenAlex. Claims are limited to
 - Myrvold 2016, doi 10.21313/hawaii/9780824855680.003.0006
 
 Historical sources: Bhai Gurdas (Var 1.23); Bhai Gurdas Singh (Var 41); Mahan Kosh (1930); SGPC Rehat Maryada (1945); *Ammrit Kee Hain* (1938/1975); *Katha Praman Sagar* (2010) for the Suraj Prakash and Panth Prakash passages.
+
+## The Taste of the Name (Ras): `app/blog/the-taste-of-the-name`
+
+Lecture: "ਰਸ: The Compounding Sweetness of Naam and Kirtan". Every Gurbani and Bhai Gurdas line was checked against Shabad OS. I read the Mahan Kosh entries (ਰਸ, ਰਹਾਉ, ਚੂਰਾ, ਚੋਲ੍ਹਾ, ਅਲੂਣੀ, ਕੀਰਤਨ, ਸੁਰਤਿ), Mansukhani 1982 (SikhLibrary), Beant Singh's biography of Bhai Randhir Singh (SikhLibrary) and the *Sūrā* reprint of *Jot Vigās* st. 34 (SikhLibrary "keertan-shally").
+
+| Lecture claim | Verified | Action |
+|---|---|---|
+| ਹਰਿ ਧਨੁ ਸੰਚਹੁ… ਏਹੁ ਨਾਨਕ ਕੀਨੋ ਚੋਲਾ, "robe", Ang 672 | Ang 672 ✓, but the text is ਸੰਚਨੁ… ਇਹੁ… **ਚੋਲੑਾ** = a rich meal or feast (Mahan Kosh s.v. ਚੋਲ੍ਹਾ) | Text and translation corrected. |
+| ਅਖੰਡ ਕੀਰਤਨ ਤਿਨਿ ਭੋਜਨੁ ਚੂਰਾ, Ang 236 | ✓ (ਕੀਰਤਨੁ). ਚੂਰਾ = ਚੂਰਮਾ (Mahan Kosh) | Used. |
+| ਭਲੋ ਭਲੋ ਰੇ ਕੀਰਤਨੀਆ, Ang 885 | ✓ Ramkali M5 | Used. |
+| ਭਈ ਪਰਾਪਤਿ ਮਾਨੁਖ ਦੇਹੁਰੀਆ, "Gauree Sukhmani" | Ang 12 ✓, but **So Purakh / Asa M5**, not Sukhmani | Not used. |
+| ਧੁਨਿ ਮਹਿ ਧਿਆਨੁ…, Ang 879 | ✓ Guru Nanak, Ramkali | Used. |
+| ਧੰਨੁ ਸੁ ਰਾਗ ਸੁਰੰਗੜੇ, Ang 958 | ✓ Salok M5, Ramkali ki Var | Used. |
+| ਸਾਚਾ ਨਾਮੁ ਮੇਰਾ ਆਧਾਰੋ as "the Rahao of Anand Sahib" | Ang 917 ✓, but it opens Anand pauri 4; **the Anand has no rahāu** | Corrected in text. |
+| ਹਮ ਹੋਵਹ ਲਾਲੇ ਗੋਲੇ…, "Ang 731, Soohi" | **Ang 493, Gujri**, Guru Ram Das | Corrected. |
+| ਗੁਰ ਸਿਖੀ ਬਾਰੀਕ ਹੈ ਸਿਲ ਚਟਣੁ ਫਿਕੀ, "Var 1.2" | **Var 9.2** | Corrected. Paper adds Var 13.14, Var 28.4 and Ang 966: the stone is said to surpass nectars, not only to be a beginner's stage. |
+| ਪਵਣੁ ਗੁਰੂ… Ang 8; ਬਾਣੀ ਗੁਰੂ… Ang 982 | ✓ | Not used. |
+| Pashaura Singh's "four levels of Naam" (akhri, sookhsham, vyaapak, anubhavi); Gurnam Singh quotations; Sharma 2024 (*Swar Sindhu*); Mandair on "pre-givenness"; Kapur Singh quotations; Grewal on the Sarbloh Granth; Nikky Singh quote | Not checked against the books | Not used. |
+| Pr. Gurmukh Singh, *Soora* 1994/1996 (Keertan Shally: professional kirtan, sangati abhyaas, women, 1953 Delhi smagam); *Jiwan Jhalkan* 1972; Inder Mohan Singh (chardikalaa.com) | The SikhLibrary "keertan-shally" file is a different, short article (*Sūrā*, June 1995) on Bhai Sahib's literary style | Not quoted; the debate is described without quotations. |
+| *Jot Vigās* "ਅੰਮ੍ਰਿਤ ਵੇਲੜਾ ਬਿਰਤੀਆਂ ਜੋੜਨੇ ਦਾ…" | ✓ st. 34 in the *Sūrā* reprint (spelling ਬਿਸਕੋਲ੍ਹਆਂ, ਮਿਸਟੋਲ੍ਹਆਂ) | Quoted as printed. Bands 327–395 of *Nirban Kirtani* not consulted, so not quoted. |
+| Biography: born 1878; 16 years' imprisonment; died 1961 | ✓ Beant Singh: b. 7 July 1878; amrit 14 June 1903; released 4 Oct 1930 "after a separation of sixteen long years"; d. 16 April 1961 | Used. |
+| Solitary confinement; made sarbloh karas for kirtan in prison | Beant Singh: dark cells, no speech with other prisoners. **Karas not found** | Karas omitted. |
+| 31 main and 31 mixed ragas; nine chaunkis table (Sharma 2024) | Not checked | Omitted. |
+| "Tenth rasa" | Mansukhani 1982, corpus p. 52: "the Gurus added the tenth rasa… Nam or Amrit rasa" | Used. |
+
+Academic sources, confirmed through OpenAlex and Crossref. Claims are limited to what each abstract states:
+- Baldeep Singh 2011, doi 10.1080/17448727.2011.637382
+- Bhogal 2016, doi 10.1080/17448727.2016.1147183
+- Bhogal 2026, doi 10.1093/mts/mtag048
+- Khalsa 2012, doi 10.1080/17448727.2012.720751
+- Kaur 2024, doi 10.1093/oso/9780197566237.003.0015
+- Kaur 2026, doi 10.1093/oso/9780197538982.003.0002
+- Pearce et al. 2015, doi 10.1098/rsos.150221
+- Tarr et al. 2014, doi 10.3389/fpsyg.2014.01096
+- Pereira et al. 2011, doi 10.1371/journal.pone.0027241
+
+Historical sources: Bhai Gurdas; Mahan Kosh (1930); Mansukhani (1982); Beant Singh (1978/2012); *Jot Vigās* (via *Sūrā*, 1995); *Ammrit Kee Hain*.

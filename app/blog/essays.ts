@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-taste-of-the-name',
+    title: 'The Taste of the Name',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'Ras, kirtan and naam simran: the tenth rasa, Bhai Gurdas’s tasteless stone, rāg and refrain, Bhai Randhir Singh, and what research on music can and cannot explain.',
+    category: 'research',
+  },
+  {
     slug: 'the-nectar-within',
     title: 'The Nectar Within',
     date: 'December 12, 2026',
