@@ -373,3 +373,55 @@ Academic sources used, all confirmed through Crossref or OpenAlex. Claims are li
 - Ophir, Nass & Wagner 2009, doi 10.1073/pnas.0903620106
 
 Historical sources: the rahitnamas (Daya Singh, Nand Lal, Prahlad Singh, Chaupa Singh) as given in the SikhLibrary corpus; the Sarabloh Granth and Bhai Gurdas via Shabad OS; the 1945 SRM.
+
+## The Eight Treasures (Chaar Padarath): `app/blog/the-eight-treasures`
+
+Most of the lecture's Ang errors are not in its source: Mal Singh's *Katha Praman Sagar* (pp. 133–141) gives most references correctly.
+
+| Lecture claim / citation | Verified as | Notes |
+|---|---|---|
+| ਚਾਰਿ ਪਦਾਰਥ ਜੇ ਕੋ ਮਾਗੈ; ਸਰਬ ਧਰਮ ਮਹਿ ਸ੍ਰੇਸਟ ਧਰਮੁ | Ang 266, Guru Arjan, Sukhmani ✓ | |
+| ਸੰਤ ਕਾ ਮਾਰਗੁ ਧਰਮ ਕੀ ਪਉੜੀ | Ang 622 ✓ | |
+| ਨਾਮ ਕੇ ਧਾਰੇ ਸਗਲੇ ਜੰਤ | Ang 284 ✓ | |
+| ਉਦਮੁ ਕਰੇਦਿਆ ਜੀਉ ਤੂੰ | Ang 522 ✓, Guru Arjan, salok in Gujri ki Var | |
+| "ਰੇ ਮਨ ਐਸੇ ਕਰਿ **ਸੀਂਤਿਆਸਾ**" | ਰੇ ਮਨ ਐਸੋ ਕਰ **ਸੰਨਿਆਸਾ**, Dasam Granth p. 709, Ramkali P10 (Shabad Hazare) | |
+| ਧਰਮ ਅਰਥ ਅਰੁ ਕਾਮ ਮੋਖ ਦੇਤੇ ਨਹੀ ਬਾਰ, "Ang 826" | **Ang 816**, Guru Arjan, Bilaval (KPS has 816) | The subject is the Lord, not "the Guru". |
+| Ang 451 stanza, "Ang 453" | **Ang 451**, Guru Ram Das, Asa ✓ (KPS has 451) | The four-levels-of-desire mapping is Mal Singh's reading (KPS pp. 137–138); the paper says so. |
+| ਇਛਾ ਪੂਰਕੁ ਸਰਬ ਸੁਖਦਾਤਾ | Ang 669 ✓ | |
+| ਕਈ ਜਨਮ ਭਏ ਕੀਟ ਪਤੰਗਾ | Ang 176 ✓ | |
+| ਭਈ ਪਰਾਪਤਿ ਮਾਨੁਖ ਦੇਹੁਰੀਆ | Ang 12 ✓ | |
+| ਜੋ ਮੰਗਹਿ ਸੋ ਲੇਵਹਿ, "Ang 628", used for moksha | **Ang 626**; context is the recovery of (Guru) Hargobind from illness (KPS has 686) | Not used in paper. |
+| ਅੰਤਰਿ ਰਤਨੁ ਪਦਾਰਥੁ ਮੇਰੈ, "Ang 364" | **Ang 764**, Guru Nanak, Suhi (KPS has 764) | Not quoted. |
+| ਗਿਆਨ ਪਦਾਰਥੁ… (Ang 60 ×2; Ang 520) | ✓; Ang 520 reads ਪਾਇਐ | |
+| ਪ੍ਰੇਮ ਪਦਾਰਥੁ ਪਾਈਐ ਗੁਰ ਭਗਤੀ, "Ang 428" | **Ang 429**, Guru Amar Das | |
+| ਪ੍ਰੇਮ ਪਦਾਰਥੁ ਨਾਮੁ ਹੈ ਭਾਈ | Ang 640 ✓, Guru Arjan | |
+| ਪ੍ਰੇਮ ਪਦਾਰਥੁ ਪਾਈਐ ਭਾਈ ਸਚੁ ਨਾਮੁ ਆਧਾਰੁ | Ang 638 ✓, Guru Amar Das | |
+| ਪਿਰਮ ਪਦਾਰਥੁ ਮੰਨਿ ਲੈ, "Ang 1088" | **Ang 1089**, Guru Amar Das | |
+| ਨਾਮੁ ਪਦਾਰਥੁ ਅਮਰੁ ਹੈ, "Ang 1072" | **Ang 1011**, Guru Nanak, Maru (KPS has 1012) | |
+| ਨਾਮੁ ਪਦਾਰਥੁ ਸਹਜੇ ਪਾਇਆ, "Ang 1264" | **Ang 1265**, Guru Ram Das, Malar (KPS has 1295) | |
+| ਨਾਮੁ ਪਦਾਰਥੁ ਗੁਰ ਤੇ ਪਾਇਆ ਅਖੁਟ, "Ang 611" | **Ang 911**, Guru Amar Das, Ramkali (KPS also has 611) | |
+| ਪਰਮ ਪਦਾਰਥੁ ਪਾਵੈ ਸੋਈ | Ang 232 ✓ | Not quoted. |
+| ਜਨਮੁ ਪਦਾਰਥੁ ਗੁਰਮੁਖਿ ਜੀਤਿਆ, "Ang 1228" | **Ang 1226** (KPS has 1226) | |
+| ਜਨਮੁ ਪਦਾਰਥੁ ਜਿਣਿ ਚਲਿਆ, "Ang 1003" | **Ang 1007** (KPS has 1007) | |
+| ਜਨਮੁ ਪਦਾਰਥੁ ਸਫਲੁ ਹੋਇ, "Ang 863" | **Ang 963** (KPS has 963) | |
+| ਅਰਥ ਧਰਮ ਕਾਮ ਮੋਖ ਕਾ ਦਾਤਾ, "Ang 804" | **Angs 805–806**, Guru Arjan, Bilaval | Mahan Kosh s.v. ਚਾਰ ਪਦਾਰਥ labels it ਮਃ ੪ (slip); s.v. ਅਰਥ, ਮਃ ੫. |
+| ਪੀਊ ਦਾਦੇ ਕਾ ਖੋਲਿ ਡਿਠਾ ਖਜਾਨਾ, "Ang 185" | **Ang 186** | |
+| ਪਦਾਰਥ from "Bhai Vir Singh's SGGS Kosh" | KPS p. 133 cites "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਕੋਸ਼ ਡਾ: ਵੀਰ ਸਿੰਘ" | Not checked directly; paper cites via Mal Singh and uses the Mahan Kosh. |
+| Etymology "pada + artha = fundamental meaning of existence" | Mahan Kosh sense 1 = "the meaning of a word, the sense of a line" | Corrected. |
+| Eight treasures as a Gurbani list | The list of eight is Mal Singh's grouping (KPS p. 139), not a list in Gurbani | Paper says so. |
+| "The liberated soul retains individuality" | Not settled by Gurbani; Ang 278 uses merging imagery (ਜਿਉ ਜਲ ਮਹਿ ਜਲੁ…) | Paper gives both images. |
+| West/East "lame life" civilisational claim (KPS p. 136) | Generalisation | Reported, not relied on. |
+| Maslow's top level is "self-referential" | Koltko-Rivera 2006: Maslow later added self-transcendence | Corrected in paper. |
+| Hind di Chadar verses (Panth Prakash; bhatt verse) | Quoted in KPS p. 135 (bhatt named "ਚੁਹਾਨ ਭੱਟ", not "Buhan Bhatt") | Mentioned as later tradition only. |
+| Sarkutavali ten marks of dharma | KPS p. 134 (OCR reads ਸੰਚ, ਕ੍ਰਿਸ਼ਨਾ) | Not used. |
+| (added) ਜੀਵਨ ਮੁਕਤਿ ਸੋ ਆਖੀਐ ਮਰਿ ਜੀਵੈ ਮਰੀਆ | Ang 449, Guru Ram Das ✓ | |
+| (added) ਜਿਉ ਜਲ ਮਹਿ ਜਲੁ ਆਇ ਖਟਾਨਾ | Ang 278, Guru Arjan ✓ | |
+
+Academic and historical sources, confirmed through Crossref or OpenAlex. Claims are limited to what each abstract states:
+- Maslow 1943, doi 10.1037/h0054346 (historical)
+- Koltko-Rivera 2006, doi 10.1037/1089-2680.10.4.302
+- Uskokov 2026, doi 10.1093/oso/9780197861493.003.0002 (book: *Deciphering the Hidden Meaning*; Crossref print date 2027)
+- P. Singh 2024, doi 10.1093/oxfordhb/9780192894328.013.10 (eds. Amore & Barrera)
+- Mandair 2023, doi 10.1017/s0034412523000598
+- Grewal 2011, doi 10.1093/acprof:oso/9780198070740.003.0008 (Guru Tegh Bahadur)
+- Mal Singh 2010 (KPS) and Nabha 1930 (Mahan Kosh) as traditional sources.

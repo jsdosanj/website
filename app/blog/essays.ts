@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'the-eight-treasures',
+    title: 'The Eight Treasures',
+    date: 'December 12, 2026',
+    published: '2026-12-12',
+    dek: 'The four classical aims of life in Gurbani, and the four further treasures it names: knowledge, love, the Name and human birth.',
+    category: 'research',
+  },
+  {
     slug: 'the-discerning-mind',
     title: 'The Discerning Mind',
     date: 'December 12, 2026',
