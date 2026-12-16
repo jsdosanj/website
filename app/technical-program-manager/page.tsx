@@ -43,7 +43,7 @@ const facts: { label: string; value: React.ReactNode }[] = [
   },
   {
     label: 'Certifications',
-    value: 'Jamf Pro Certified Technician, Google Cloud Digital Leader, PMI CPMAI micro-credential. PMP in progress (exam scheduled for December 15, 2026).',
+    value: 'Project Management Professional (PMP), granted by the Project Management Institute in December 2026. Also Jamf Pro Certified Technician, Google Cloud Digital Leader and the PMI CPMAI micro-credential.',
   },
   { label: 'Languages', value: 'English and Punjabi (fluent), Hindi and Urdu (conversational)' },
 ];
@@ -116,7 +116,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'Does he hold the PMP certification?',
-    a: 'He has scheduled the PMP exam for December 15, 2026. He already holds the Jamf Pro Certified Technician and Google Cloud Digital Leader certifications and the PMI CPMAI micro-credential.',
+    a: 'Yes. He earned the Project Management Professional (PMP) credential from the Project Management Institute on December 15, 2026. He also holds the Jamf Pro Certified Technician and Google Cloud Digital Leader certifications and the PMI CPMAI micro-credential.',
   },
   {
     q: 'How can I contact Jasvant?',

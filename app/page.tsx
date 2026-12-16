@@ -76,6 +76,7 @@ export default function Home() {
         <div className="container-x relative">
           <div className="reveal flex flex-wrap items-center gap-x-3 gap-y-2">
             <span className="chip chip-delivered">Open to work: Technical Program / Project Manager roles</span>
+            <span className="chip chip-active">PMP® certified · Project Management Institute</span>
             <span className="type-footnote text-white/75">
               Hybrid or onsite in Seattle, WA and San Francisco, CA · remote anywhere in the USA
             </span>
@@ -91,7 +92,7 @@ export default function Home() {
                 <span className="kin-line"><span className="kin-inner text-gradient">ships &amp; measures.</span></span>
               </h1>
               <p className="reveal mt-6 max-w-xl type-body leading-relaxed text-white/80">
-                I’m <span className="text-white font-medium">Jasvant Singh Dosanjh</span>, a program
+                I’m <span className="text-white font-medium">Jasvant Singh Dosanjh, PMP</span>, a program
                 manager with 10 years in higher ed, healthcare, gaming and big tech. I own the roadmap,
                 the budget, the vendors and the software lifecycle. I built the process that moved eight
                 university departments onto central IT. I have also created 12+ products, released three as free open source, built a $750K

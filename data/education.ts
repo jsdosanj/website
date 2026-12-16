@@ -3,6 +3,12 @@
 // targeted, then security, cloud, and endpoint.
 export const education = [
   {
+    credential: 'Project Management Professional (PMP)®',
+    school: 'Project Management Institute (PMI)',
+    date: '2026 to Present',
+    detail: 'The global standard credential for project and program leaders. Granted December 15, 2026, valid through December 15, 2029.',
+  },
+  {
     credential: 'Bachelor’s in Interdisciplinary Studies, Concentration in Technology Management, Minor in Information Technology',
     school: 'Oakland University',
   },
@@ -27,7 +33,6 @@ export const education = [
 ];
 
 export const certifications = [
-  'Project Management Professional (PMP), Project Management Institute (PMI), 2026 to Present',
   'Cognitive Project Management in AI, CPMAI™ (PMI)',
   'Fundamentals of Agile Project Management (PMI)',
   'Fundamentals of Predictive Project Management (PMI)',
