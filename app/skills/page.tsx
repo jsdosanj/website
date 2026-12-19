@@ -3,6 +3,7 @@ import Icon from '@/components/Icon';
 import JsonLd from '@/components/JsonLd';
 import { skillGroups } from '@/data/skills';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
+import GlassCta from '@/components/GlassCta';
 
 const page: PageDescriptor = {
   path: '/skills',
@@ -135,9 +136,9 @@ export default function Skills() {
           <p className="mt-3 max-w-lg mx-auto text-ink-600">
             Let’s talk about the program you need landed, and where I’d start.
           </p>
-          <Link href="/contact" data-magnetic="0.35" className="mt-6 btn btn-primary">
+          <GlassCta href="/contact" variant="primary" className="mt-6">
             Get in touch <Icon name="arrow" size={18} />
-          </Link>
+          </GlassCta>
         </div>
       </section>
     </>

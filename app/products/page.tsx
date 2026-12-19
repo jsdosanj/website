@@ -8,6 +8,7 @@ import SectionHeading from '@/components/SectionHeading';
 import { products } from '@/data/products';
 import { site } from '@/data/site';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
+import GlassCta from '@/components/GlassCta';
 
 const page: PageDescriptor = {
   path: '/products',
@@ -85,14 +86,9 @@ export default function Products() {
               </p>
             </div>
           </div>
-          <a
-            href="https://dosanjhlabs.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="shrink-0 btn btn-primary"
-          >
+          <GlassCta href="https://dosanjhlabs.com" newTab>
             dosanjhlabs.com <Icon name="external" size={18} />
-          </a>
+          </GlassCta>
         </div>
       </section>
 
@@ -152,30 +148,15 @@ export default function Products() {
             and HuggingFace, or tell me what you wish existed.
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
-            <a
-              href="https://dosanjhlabs.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary"
-            >
+            <GlassCta href="https://dosanjhlabs.com" newTab>
               <Icon name="external" size={18} /> dosanjhlabs.com
-            </a>
-            <a
-              href={site.socials.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-secondary"
-            >
+            </GlassCta>
+            <GlassCta href={site.socials.github} variant="secondary" newTab>
               <Icon name="github" size={18} /> GitHub
-            </a>
-            <a
-              href={site.socials.huggingface}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-secondary"
-            >
+            </GlassCta>
+            <GlassCta href={site.socials.huggingface} variant="secondary" newTab>
               <Icon name="sparkles" size={18} /> HuggingFace
-            </a>
+            </GlassCta>
           </div>
         </div>
       </section>

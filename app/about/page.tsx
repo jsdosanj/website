@@ -15,6 +15,7 @@ import { headlineProjects, moreProjects } from '@/data/projectsLed';
 import { recommendations } from '@/data/recommendations';
 import { site } from '@/data/site';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
+import GlassCta from '@/components/GlassCta';
 
 const page: PageDescriptor = {
   path: '/about',
@@ -167,9 +168,9 @@ export default function About() {
           </div>
           <div className="reveal is-visible mt-8 flex flex-wrap justify-center gap-2.5">
             {site.resumes.map((r) => (
-              <a key={r.href} href={r.href} download data-magnetic="0.3" className="btn btn-secondary type-subhead">
+              <GlassCta key={r.href} href={r.href} variant="secondary" download>
                 <Icon name="download" size={16} /> {r.short} Résumé
-              </a>
+              </GlassCta>
             ))}
           </div>
         </div>
@@ -570,9 +571,9 @@ export default function About() {
       <section className="container-x mt-28">
         <div className="reveal text-center">
           <h2 className="type-title-1 text-navy-900">The next program could be yours.</h2>
-          <Link href="/contact" data-magnetic="0.35" className="mt-6 btn btn-primary">
+          <GlassCta href="/contact" variant="primary" className="mt-6">
             Let’s talk <Icon name="arrow" size={18} />
-          </Link>
+          </GlassCta>
           <p className="mt-4 type-subhead text-ink-600">
             Curious what the job looks like day to day?{' '}
             <Link href="/technical-program-manager" className="text-navy-700 font-medium underline underline-offset-4">

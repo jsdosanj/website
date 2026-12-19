@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import Icon from './Icon';
+import GlassCta from '@/components/GlassCta';
 
 type Item = {
   slug: string;
@@ -103,9 +104,9 @@ export default function BlogIndex({ items, topics }: { items: Item[]; topics: To
             day they go up.
           </p>
           <div className="mt-4 control-row">
-            <a href="/feed.xml" className="btn btn-secondary">
+            <GlassCta href="/feed.xml" variant="secondary">
               Subscribe via RSS
-            </a>
+            </GlassCta>
             <button type="button" onClick={() => choose('all')} className="btn btn-quiet">
               Show all posts
             </button>

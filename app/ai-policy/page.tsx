@@ -5,6 +5,7 @@ import JsonLd from '@/components/JsonLd';
 import Khanda from '@/components/Khanda';
 import SectionHeading from '@/components/SectionHeading';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
+import GlassCta from '@/components/GlassCta';
 
 const page: PageDescriptor = {
   path: '/ai-policy',
@@ -280,9 +281,9 @@ export default function AiPolicy() {
             Reach out and let’s talk terms. This policy changes when the site does; the date at the top
             is the last revision.
           </p>
-          <Link href="/contact" className="mt-6 btn btn-primary">
+          <GlassCta href="/contact" variant="primary" className="mt-6">
             Get in touch <Icon name="arrow" size={18} />
-          </Link>
+          </GlassCta>
         </div>
       </section>
     </>

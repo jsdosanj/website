@@ -1,10 +1,10 @@
-import Link from 'next/link';
 import Icon from '@/components/Icon';
 import JsonLd from '@/components/JsonLd';
 import SectionHeading from '@/components/SectionHeading';
 import { caseStudies } from '@/data/caseStudies';
 import { site } from '@/data/site';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
+import GlassCta from '@/components/GlassCta';
 
 /**
  * Case-study section. PM screening turns on how a program is narrated, so each
@@ -254,12 +254,12 @@ export default function Work() {
               </p>
             </SectionHeading>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Link href="/contact" data-magnetic="0.3" className="btn btn-primary">
+              <GlassCta href="/contact" variant="primary">
                 Let’s talk <Icon name="arrow" size={18} />
-              </Link>
-              <Link href="/about" className="btn btn-secondary">
+              </GlassCta>
+              <GlassCta href="/about" variant="secondary">
                 Full track record
-              </Link>
+              </GlassCta>
             </div>
           </div>
         </div>

@@ -1,5 +1,9 @@
 @import 'tailwindcss';
 
+/* `dark:` follows the site's theme switch (data-theme on <html>), not only the
+   OS setting, so the Liquid Glass components' dark styles match the toggle. */
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
 /* Fonts are supplied by next/font in app/layout.tsx, which self-hosts and
    preloads them and exposes each family through a CSS variable. Bricolage is
    requested with its opsz axis so the optical sizing below has an axis to
@@ -827,6 +831,20 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-ink-600);
   &:hover { color: var(--color-navy-900); background: color-mix(in srgb, var(--color-navy-900) 5%, transparent); }
 }
+
+/* Liquid Glass UI buttons (components/GlassCta.tsx). Tinted glass takes its
+   colour from the element's own background, so the palette lives here and the
+   kit's files stay untouched. */
+.glass-cta-primary { background-color: var(--color-navy-800); color: #ffffff; }
+:root[data-theme='dark'] .glass-cta-primary { background-color: var(--color-kesari-400); color: var(--color-navy-950); }
+.glass-cta-secondary {
+  background-color: var(--color-paper-50);
+  color: var(--color-ink-900);
+  border: 1px solid color-mix(in srgb, var(--color-line) 16%, transparent);
+}
+.glass-cta-accent { background-color: var(--color-kesari-400); color: var(--color-navy-950); }
+/* On the dark hero: a light veil of tint, so the wine behind still shows. */
+.glass-cta-veil { background-color: rgb(255 255 255 / 0.12); color: #ffffff; border: 1px solid rgb(255 255 255 / 0.28); }
 
 /* Press feedback for controls that bring their own visual style —
    the HIG requires a press state on every custom control. */
