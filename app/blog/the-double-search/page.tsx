@@ -111,9 +111,10 @@ export default function Post() {
               line, “the seeker grows, the debater perishes,” turns out to describe a measurable trait of mind.
             </p>
           </div>
-          <div className="text-center order-first" role="img" aria-label="The word khojī, seeker, in Gurmukhi, with its root khoj highlighted">
+          <div className="text-center order-first" role="img" aria-label="The word khojī, seeker, in Gurmukhi">
             <p className="gurmukhi !m-0 text-navy-900 text-[clamp(4.5rem,12vw,7.5rem)] leading-[1.15] font-medium" aria-hidden="true">
-              <span className="text-kesari-700">ਖੋਜ</span>ੀ
+              {/* One run: splitting ਜ from its vowel sign ੀ breaks shaping (a dotted circle shows). */}
+              ਖੋਜੀ
             </p>
             <p className="!m-0 type-footnote text-ink-600" aria-hidden="true">
               khojī, the seeker: one who follows the <i>khoj</i>, the trail

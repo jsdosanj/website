@@ -95,8 +95,12 @@
   /* next/font supplies the family names via these --*-src variables (see
      app/layout.tsx); it self-hosts and preloads the files, and requests
      Bricolage with its opsz axis so optical sizing has something to act on. */
-  --font-display: var(--font-sans-src), ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-sans-src), ui-sans-serif, system-ui, sans-serif;
+  /* Noto Serif Gurmukhi sits second in the sans and display stacks; after Inter,
+     it only picks up what Inter lacks, so Gurmukhi in running text uses the same
+     face as tagged quotations. Named directly, not via --font-gurmukhi-src,
+     to keep that variable's Times New Roman metric fallback out of the stack. */
+  --font-display: var(--font-sans-src), 'Noto Serif Gurmukhi', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-sans-src), 'Noto Serif Gurmukhi', ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-mono-src), ui-monospace, 'SF Mono', 'Fira Code', monospace;
   --font-gurmukhi: var(--font-gurmukhi-src), serif;
 
