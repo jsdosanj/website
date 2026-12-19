@@ -168,12 +168,12 @@ export default function Home() {
                 {/* Below the photo on phones so the face is never covered;
                     floating over it from `sm` up. */}
                 <div className="mt-3 flex flex-col gap-2 sm:absolute sm:inset-x-3 sm:bottom-3 sm:mt-0 sm:flex-row">
-                  <div className="flex-1 min-w-0 rounded-2xl bg-white/85 backdrop-blur-md border border-white/20 p-4 text-ink-900">
+                  <div className="flex-1 min-w-0 rounded-2xl bg-paper-50/85 backdrop-blur-md border border-white/20 p-4 text-ink-900">
                     <p className="type-label text-ink-600">Program Manager · UW</p>
                     <p className="mt-1 font-display type-title-3">8 departments onboarded</p>
                     <p className="type-caption text-ink-600">Feb 2025 – Mar 2026 · one repeatable program</p>
                   </div>
-                  <div className="flex-1 min-w-0 rounded-2xl bg-white/85 backdrop-blur-md border border-white/20 p-4 text-ink-900">
+                  <div className="flex-1 min-w-0 rounded-2xl bg-paper-50/85 backdrop-blur-md border border-white/20 p-4 text-ink-900">
                     <p className="type-label text-ink-600">Clinic help desk</p>
                     <p className="mt-1 font-display type-title-3">48h → 2h response</p>
                     <p className="type-caption text-ink-600">$30K/yr in spend removed</p>
@@ -187,7 +187,7 @@ export default function Home() {
 
       {/* ===================== STACK MARQUEE ===================== */}
       <section
-        className="mt-16 sm:mt-20 py-6 border-y border-navy-800/[0.11] bg-paper-300/40 space-y-3"
+        className="mt-16 sm:mt-20 py-6 border-y border-line/[0.11] bg-paper-300/40 space-y-3"
         aria-label="Program management skills, then security, infrastructure and AI skills"
       >
         <Marquee items={stackTop} dur={52} label="Program and project management skills" />
@@ -254,7 +254,7 @@ export default function Home() {
         <div className="mt-12 grid gap-6 lg:grid-cols-3">
           {helpAreas.map((a) => (
             <div key={a.role} className="reveal card card-hover border-glow p-6 flex flex-col">
-              <span className="grid place-items-center h-12 w-12 rounded-xl bg-paper-200 border border-navy-800/12 text-kesari-600">
+              <span className="grid place-items-center h-12 w-12 rounded-xl bg-paper-200 border border-line/12 text-kesari-600">
                 <Icon name={a.icon} size={22} />
               </span>
               <h3 className="mt-5 font-display type-body font-semibold text-navy-900">{a.role}</h3>
@@ -326,7 +326,7 @@ export default function Home() {
           {principles.map((p, i) => (
             <li
               key={p.title}
-              className="reveal grid grid-cols-[2.5rem_1fr] sm:grid-cols-[4rem_1fr] gap-x-4 sm:gap-x-8 py-7 first:pt-0 border-t first:border-t-0 border-navy-800/[0.10]"
+              className="reveal grid grid-cols-[2.5rem_1fr] sm:grid-cols-[4rem_1fr] gap-x-4 sm:gap-x-8 py-7 first:pt-0 border-t first:border-t-0 border-line/[0.10]"
             >
               {/* ink-400 rather than a navy tint: at 15% alpha these numerals
                   measured 1.16:1 against paper, which is a smudge rather than a

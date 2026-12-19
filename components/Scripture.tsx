@@ -62,14 +62,14 @@ export function KeyTerms({ terms }: { terms: [string, string, React.ReactNode][]
   return (
     <figure className="my-10 border-t-2 border-kesari-500">
       <figcaption className="mt-3 mb-4 type-subhead text-ink-600">Key terms</figcaption>
-      <dl className="grid sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] border-t border-navy-800/12 text-[0.92rem] leading-snug">
+      <dl className="grid sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] border-t border-line/12 text-[0.92rem] leading-snug">
         {terms.map(([g, t, en]) => (
           <Fragment key={t}>
-            <dt className="pt-3 sm:p-3 sm:border-b border-navy-800/12">
+            <dt className="pt-3 sm:p-3 sm:border-b border-line/12">
               <b className="gurmukhi font-medium text-navy-900" lang="pa">{g}</b>{' '}
               <i className="text-ink-700">{t}</i>
             </dt>
-            <dd className="!m-0 pb-3 sm:p-3 border-b border-navy-800/12 text-ink-800">{en}</dd>
+            <dd className="!m-0 pb-3 sm:p-3 border-b border-line/12 text-ink-800">{en}</dd>
           </Fragment>
         ))}
       </dl>

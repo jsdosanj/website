@@ -5,7 +5,7 @@
 // near-black and reports as a contrast failure. This converts every format to
 // linear-light RGB before computing luminance, and composites translucent
 // backgrounds over their ancestors, so the numbers are real.
-const { BASE, PATHS, VIEWPORTS, browser } = require('./lib.cjs');
+const { BASE, PATHS, VIEWPORTS, COLOR_SCHEME, browser } = require('./lib.cjs');
 
 const PAGE_FN = () => {
   // ---- colour parsing -> linear-light RGB + alpha ----
@@ -137,7 +137,7 @@ const PAGE_FN = () => {
   const gradText = new Map();
   for (const path of paths) {
     for (const w of VIEWPORTS) {
-      const p = await b.newPage({ viewport: { width: w, height: 1000 } });
+      const p = await b.newPage({ viewport: { width: w, height: 1000 }, colorScheme: COLOR_SCHEME });
       const errs = [];
       p.on('pageerror', (e) => errs.push(String(e).slice(0, 90)));
       await p.goto(BASE + path, { waitUntil: 'load' });

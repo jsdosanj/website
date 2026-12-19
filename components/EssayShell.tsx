@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Icon from './Icon';
-import { categoryById, essayBySlug } from '@/app/blog/essays';
+import { categoryById, essayBySlug } from '@/app/writing/essays';
 
 /**
  * Shared frame for a long-form essay: back link, header, the prose measure,
@@ -34,7 +34,7 @@ export default function EssayShell({
       />
 
       <div className="relative max-w-[72ch] mx-auto">
-        <Link href="/blog" className="link-control type-subhead font-medium text-ink-600 hover:text-navy-900 btn-press">
+        <Link href="/writing" className="link-control type-subhead font-medium text-ink-600 hover:text-navy-900 btn-press">
           <span className="rotate-180 inline-flex">
             <Icon name="arrow" size={15} />
           </span>{' '}
@@ -48,7 +48,7 @@ export default function EssayShell({
         <p className="mt-6 type-title-4 font-normal text-ink-700">{essay.dek}</p>
         <p className="mt-6 type-subhead text-ink-500">
           By{' '}
-          <Link href="/about" rel="author" className="text-navy-700 hover:underline underline-offset-4">
+          <Link href="/about" rel="author" className="text-navy-700 underline underline-offset-4">
             Jasvant Singh Dosanjh
           </Link>{' '}
           · <time dateTime={essay.published}>{essay.date}</time>

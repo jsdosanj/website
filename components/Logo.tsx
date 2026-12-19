@@ -19,7 +19,7 @@ export default function Logo({
         width={emblemSize}
         height={emblemSize}
         priority
-        className="shrink-0 rounded-full ring-2 ring-kesari-400/70 object-cover"
+        className="shrink-0 max-w-none rounded-full ring-2 ring-kesari-400/70 object-cover"
         style={{ width: emblemSize, height: emblemSize }}
       />
       {showText && (

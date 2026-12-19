@@ -61,7 +61,7 @@ export function ProductGroup({
           type="button"
           onClick={toggleAll}
           aria-label={`${allOpen ? 'Collapse' : 'Expand'} all in ${label}`}
-          className="inline-flex items-center gap-2 min-h-11 rounded-xl border border-navy-800/20 px-4 type-subhead font-medium text-ink-800 hover:bg-navy-900/5 transition-colors btn-press"
+          className="inline-flex items-center gap-2 min-h-11 rounded-full border border-line/20 px-4 type-subhead font-medium text-ink-800 hover:bg-navy-900/5 transition-colors btn-press"
         >
           <Icon name="arrow" size={15} className={`transition-transform duration-300 ${allOpen ? '-rotate-90' : 'rotate-90'}`} />
           {allOpen ? 'Collapse all' : 'Expand all'}
@@ -104,7 +104,7 @@ export function ProductDetails({
         aria-expanded={isOpen}
         aria-controls={regionId}
         aria-label={`${isOpen ? 'Hide' : 'Show'} details for ${name}`}
-        className="mt-3 -ml-3 inline-flex items-center gap-2 min-h-11 rounded-xl px-3 type-subhead font-medium text-navy-700 hover:bg-navy-900/5 transition-colors btn-press"
+        className="mt-3 -ml-3 inline-flex items-center gap-2 min-h-11 rounded-full px-3 type-subhead font-medium text-navy-700 hover:bg-navy-900/5 transition-colors btn-press"
       >
         <Icon name="arrow" size={15} className={`transition-transform duration-300 ${isOpen ? '-rotate-90' : 'rotate-90'}`} />
         {isOpen ? 'Hide details' : 'Show details'}

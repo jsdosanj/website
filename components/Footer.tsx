@@ -29,7 +29,7 @@ export default function Footer() {
             <Link
               href="/contact#resumes"
               data-magnetic="0.3"
-              className="mt-6 inline-flex items-center min-h-11 gap-2 rounded-2xl bg-kesari-400 text-navy-950 px-5 type-subhead font-medium hover:bg-kesari-300 transition-colors btn-press"
+              className="mt-6 inline-flex items-center min-h-11 gap-2 rounded-full bg-kesari-400 text-navy-950 px-5 type-subhead font-medium hover:bg-kesari-300 transition-colors btn-press"
             >
               <Icon name="download" size={16} /> Download résumé
             </Link>
@@ -51,11 +51,6 @@ export default function Footer() {
               <li>
                 <Link href="/technical-program-manager" className="link-control min-w-11 type-subhead text-white/75 hover:text-white">
                   What a TPM delivers
-                </Link>
-              </li>
-              <li>
-                <Link href="/ai" className="link-control min-w-11 type-subhead text-white/75 hover:text-white">
-                  How I use AI
                 </Link>
               </li>
             </ul>
@@ -89,6 +84,10 @@ export default function Footer() {
             <span className="text-white/50">·</span>
             <Link href="/ai-policy" className="link-control hover:text-white underline underline-offset-4">
               AI &amp; content policy
+            </Link>
+            <span className="text-white/50">·</span>
+            <Link href="/privacy" className="link-control hover:text-white underline underline-offset-4">
+              Privacy policy
             </Link>
           </p>
           <p className="gurmukhi type-subhead text-white/75">

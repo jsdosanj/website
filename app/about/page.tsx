@@ -85,7 +85,7 @@ function ShowcaseCard({ p }: { p: Product }) {
     >
       <div className="flex items-center gap-3 min-w-0">
         <span
-          className={`grid place-items-center h-11 w-11 rounded-xl bg-paper-200 border border-navy-800/12 shrink-0 ${accent}`}
+          className={`grid place-items-center h-11 w-11 rounded-xl bg-paper-200 border border-line/12 shrink-0 ${accent}`}
         >
           {p.gurmukhi ? (
             <span className="gurmukhi type-title-4 leading-none" lang="pa">{p.gurmukhi}</span>
@@ -180,7 +180,7 @@ export default function About() {
         <div className="reveal card border-glow p-8 sm:p-10">
           <div className="grid lg:grid-cols-[1fr_1.4fr] gap-8 items-center">
             <div
-              className="relative rounded-2xl overflow-hidden border border-navy-800/12 border-glow max-w-xs"
+              className="relative rounded-2xl overflow-hidden border border-line/12 border-glow max-w-xs"
               data-parallax="0.05"
             >
               <Portrait
@@ -243,7 +243,7 @@ export default function About() {
           </p>
         </SectionHeading>
 
-        <div className="mt-12 card overflow-hidden divide-y divide-navy-800/[0.08]">
+        <div className="mt-12 card overflow-hidden divide-y divide-line/[0.08]">
           {raid.map((r) => (
             <div
               key={r.key}
@@ -260,7 +260,7 @@ export default function About() {
                 <p className="mt-1 type-subhead font-semibold text-kesari-700">{r.rule}</p>
                 <p className="mt-2.5 type-subhead leading-relaxed text-ink-600">{r.text}</p>
               </div>
-              <figure className="rounded-xl bg-paper-200/70 border border-navy-800/[0.08] p-4 min-w-0">
+              <figure className="rounded-xl bg-paper-200/70 border border-line/[0.08] p-4 min-w-0">
                 <figcaption className="type-label font-semibold text-ink-400">In practice</figcaption>
                 <p className="mt-1.5 type-footnote leading-relaxed text-ink-700">{r.evidence}</p>
               </figure>
@@ -353,7 +353,7 @@ export default function About() {
                   <p className="mt-1.5 type-subhead font-medium text-navy-600">{feature.org}</p>
                   <p className="mt-4 max-w-2xl type-subhead leading-relaxed text-ink-600">{feature.text}</p>
                   {feature.facts && (
-                    <dl className="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-px rounded-xl overflow-hidden border border-navy-800/10 bg-navy-900/[0.06]">
+                    <dl className="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-px rounded-xl overflow-hidden border border-line/10 bg-navy-900/[0.06]">
                       {feature.facts.map((f) => (
                         <div key={f.label} className="bg-paper-50 px-4 py-3 min-w-0">
                           <dt className="type-label text-ink-400">{f.label}</dt>
@@ -370,12 +370,12 @@ export default function About() {
           <div className="grid gap-5 md:grid-cols-2">
             {seconds.map((p) => (
               <article key={p.title} className="reveal card card-hover flex flex-col overflow-hidden">
-                <header className="flex items-center justify-between gap-3 px-5 py-2.5 border-b border-navy-800/[0.08] bg-paper-200/50">
+                <header className="flex items-center justify-between gap-3 px-5 py-2.5 border-b border-line/[0.08] bg-paper-200/50">
                   <span className={`chip ${statusChip[p.status]}`}>{statusLabel[p.status]}</span>
                   <span className="type-mono-sm text-ink-500">{p.date}</span>
                 </header>
                 <div className="p-5 sm:p-6 flex flex-col flex-1">
-                  <span className="grid place-items-center h-11 w-11 rounded-xl bg-paper-200 border border-navy-800/12 text-kesari-700">
+                  <span className="grid place-items-center h-11 w-11 rounded-xl bg-paper-200 border border-line/12 text-kesari-700">
                     <ProgramMark name={p.mark} size={24} />
                   </span>
                   <h3 className="mt-4 font-display type-body font-semibold text-navy-900 leading-snug">{p.title}</h3>
@@ -399,10 +399,10 @@ export default function About() {
           {/* Compact tier: one hairline-divided panel rather than five more
               cards, so the eye reads them as a list of further evidence
               instead of five competing headlines. */}
-          <div className="reveal card overflow-hidden divide-y divide-navy-800/[0.08]">
+          <div className="reveal card overflow-hidden divide-y divide-line/[0.08]">
             {rest.map((p) => (
               <div key={p.title} className="flex gap-4 px-5 py-4 sm:px-6 hover:bg-paper-200/40 transition-colors">
-                <span className="grid place-items-center h-10 w-10 shrink-0 rounded-lg bg-paper-200 border border-navy-800/12 text-navy-600">
+                <span className="grid place-items-center h-10 w-10 shrink-0 rounded-lg bg-paper-200 border border-line/12 text-navy-600">
                   <ProgramMark name={p.mark} size={20} />
                 </span>
                 <div className="min-w-0 flex-1">
@@ -429,7 +429,7 @@ export default function About() {
 
         {/* More work (compact) */}
         <h3 className="reveal mt-12 eyebrow eyebrow-center">More work</h3>
-        <div className="reveal mt-5 max-w-4xl mx-auto grid sm:grid-cols-2 gap-x-8 gap-y-px rounded-2xl overflow-hidden border border-navy-800/[0.10]">
+        <div className="reveal mt-5 max-w-4xl mx-auto grid sm:grid-cols-2 gap-x-8 gap-y-px rounded-2xl overflow-hidden border border-line/[0.10]">
           {moreProjects.map((m) => (
             <div key={m.title} className="bg-paper-200/60 px-5 py-3.5">
               <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
@@ -449,7 +449,7 @@ export default function About() {
         <p className="reveal mt-3 text-center type-subhead text-ink-500 max-w-xl mx-auto">
           Two threads of the same work: preserving Sikh heritage, and open-sourcing tools for IT &amp;
           security teams. Browse both, or see the{' '}
-          <Link href="/products" className="text-navy-700 hover:underline underline-offset-4">
+          <Link href="/products" className="text-navy-700 underline underline-offset-4">
             products page
           </Link>
           .

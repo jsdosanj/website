@@ -142,7 +142,7 @@ export default function AiPolicy() {
 
           <div className="reveal card card-hover border-glow p-6 sm:p-8">
             <div className="flex items-center gap-3 min-w-0">
-              <span className="grid place-items-center h-11 w-11 shrink-0 rounded-xl bg-paper-200 border border-navy-800/12 text-kesari-600">
+              <span className="grid place-items-center h-11 w-11 shrink-0 rounded-xl bg-paper-200 border border-line/12 text-kesari-600">
                 <Icon name="shield" size={20} />
               </span>
               <h2 className="type-title-4 text-navy-900">Training &amp; datasets: reserved</h2>
@@ -154,7 +154,7 @@ export default function AiPolicy() {
             </p>
             <div className="mt-5 flex flex-wrap gap-1.5">
               {reserved.map((bot) => (
-                <span key={bot} className="type-mono-sm text-ink-600 border border-navy-800/12 rounded-md px-2 py-1">
+                <span key={bot} className="type-mono-sm text-ink-600 border border-line/12 rounded-md px-2 py-1">
                   {bot}
                 </span>
               ))}
@@ -232,7 +232,7 @@ export default function AiPolicy() {
           {declarations.map((d) => {
             const inner = (
               <>
-                <span className="grid place-items-center h-10 w-10 rounded-lg bg-paper-200 border border-navy-800/12 text-navy-600 shrink-0">
+                <span className="grid place-items-center h-10 w-10 rounded-lg bg-paper-200 border border-line/12 text-navy-600 shrink-0">
                   <Icon name={d.icon} size={18} />
                 </span>
                 <div className="min-w-0">

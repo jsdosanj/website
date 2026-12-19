@@ -15,9 +15,12 @@ const fs = require('node:fs');
 
 const BASE = process.env.AUDIT_BASE || 'http://localhost:4321';
 
+/** AUDIT_THEME=dark renders every page in dark mode (via prefers-color-scheme, which the site follows by default). */
+const COLOR_SCHEME = process.env.AUDIT_THEME === 'dark' ? 'dark' : 'light';
+
 const PATHS = [
-  '/', '/technical-program-manager', '/work', '/about', '/skills', '/products', '/blog', '/seva',
-  '/contact', '/resume', '/ai', '/ai-policy', '/blog/the-ai-race-just-fractured', '/blog/beyond-the-book', '/404',
+  '/', '/technical-program-manager', '/work', '/about', '/skills', '/products', '/writing', '/seva',
+  '/contact', '/resume', '/ai', '/ai-policy', '/writing/the-ai-race-just-fractured', '/writing/beyond-the-book', '/writing/healing-trauma-with-sikhi-and-psychology', '/privacy', '/404',
 ];
 
 /** Phone and desktop. The two widths where the layout decisions differ most. */
@@ -36,4 +39,4 @@ async function browser() {
   return chromium.launch(opts);
 }
 
-module.exports = { BASE, PATHS, VIEWPORTS, browser };
+module.exports = { BASE, PATHS, VIEWPORTS, COLOR_SCHEME, browser };

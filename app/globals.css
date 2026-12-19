@@ -63,6 +63,12 @@
   --color-navy-400: #b39be6;
   --color-navy-300: #d4c7ff;
 
+  /* — Hairlines and quiet structure. Same wine as navy-800 in light mode, but
+     its own token so dark mode can turn rules light while navy-800 stays the
+     dark fill of the footer and primary button. Used at low alpha
+     (border-line/12 etc.). — */
+  --color-line: #421d24;
+
   /* — Violet / lilac accent. kesari-700 is the text-safe weight (~8:1 on
      parchment); kesari-600 is for icons and rules (5.9:1). — */
   --color-kesari-300: #e6dcff;
@@ -144,8 +150,76 @@
   --shadow-1: 0 0 0 0 transparent;
   --shadow-2: 0 12px 32px -16px color-mix(in srgb, var(--color-navy-800) 28%, transparent);
   --shadow-3: 0 24px 56px -24px color-mix(in srgb, var(--color-navy-800) 34%, transparent);
-  --shadow-nav: 0 1px 0 0 color-mix(in srgb, white 8%, transparent) inset;
 }
+
+/* ============================================================
+   DARK MODE — OLED
+   The palette is CSS variables, so dark mode redefines them rather than
+   adding dark: variants to every component. The canvas is true black
+   (#000), which an OLED panel draws with its pixels off; cards sit one
+   step above it. Text tokens flip to warm off-whites and the violets
+   lighten until they clear WCAG AA on black.
+
+   What stays put: navy-950 and navy-800 are the fills of the parts that
+   are dark in both themes (nav glass, hero band, footer, primary button),
+   and kesari-300/400 are light button fills carrying navy-950 labels.
+
+   data-theme is set on <html> before first paint by the script in
+   app/layout.tsx: "dark" or "light", resolved from the visitor's choice,
+   or from prefers-color-scheme when they have chosen "auto".
+   ============================================================ */
+:root {
+  color-scheme: light;
+  /* Liquid Glass rim: the specular highlight along a control's top edge.
+     Bright on paper, much softer on true black where it would glare. */
+  --glass-rim: rgb(255 255 255 / 0.7);
+  --glass-fill: color-mix(in srgb, var(--color-paper-50) 62%, transparent);
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --glass-rim: rgb(255 255 255 / 0.14);
+
+  --color-paper-50: #0d0d0f;
+  --color-paper-100: #000000;
+  --color-paper-200: #131316;
+  --color-paper-300: #1a1a1e;
+  --color-paper-400: #2a2a30;
+  --color-paper-500: #3a3a41;
+
+  --color-line: #f4f2ee;
+
+  --color-navy-900: #f4f2ee;
+  --color-navy-700: #bda8f2;
+  --color-navy-600: #ac95ea;
+  --color-navy-500: #9d83e2;
+
+  --color-kesari-600: #b9a2f0;
+  --color-kesari-700: #cbbbf9;
+
+  --color-ink-900: #f4f2ee;
+  --color-ink-800: #e8e5e0;
+  --color-ink-700: #d8d4ce;
+  --color-ink-600: #c4bfb8;
+  --color-ink-500: #aca79f;
+  --color-ink-400: #9e9891;
+
+  --color-status-green: #5ee08f;
+  --color-status-green-bg: #06281a;
+  --color-status-amber: #f6c453;
+  --color-status-amber-bg: #2a1e05;
+  --color-status-blue: #9bbcff;
+  --color-status-blue-bg: #0b1a38;
+
+  /* Shadows tinted wine vanish on black; a faint light edge reads as lift instead. */
+  --shadow-2: 0 0 0 1px color-mix(in srgb, white 6%, transparent), 0 12px 32px -16px #000;
+  --shadow-3: 0 0 0 1px color-mix(in srgb, white 8%, transparent), 0 24px 56px -24px #000;
+}
+/* Primary button: wine on black is too close to the canvas to read as a control. */
+:root[data-theme='dark'] .btn-primary {
+  background: var(--color-kesari-400);
+  color: var(--color-navy-950);
+}
+:root[data-theme='dark'] .btn-primary:hover { background: var(--color-kesari-300); }
 
 /* ---------- Base ---------- */
 html {
@@ -556,17 +630,63 @@ h1, h2, h3, h4, h5, h6 {
    is the "allowing color to pass through from background to
    foreground" behaviour the HIG describes.
    ============================================================ */
+/* Liquid Glass, regular variant. More of the page shows through than
+   before, so the backdrop is dimmed as well as blurred: Apple's regular
+   glass "blurs and adjusts the luminosity of background content to
+   maintain legibility", which is what brightness() does here. The white
+   text on it keeps AA over the lightest paper.
+   Light: a soft specular glow along the top edge and a hairline rim,
+   both drawn inside the shape so they follow its curve. */
 @utility glass {
-  background: color-mix(in srgb, var(--color-navy-950) 90%, transparent);
-  backdrop-filter: blur(16px) saturate(160%);
-  -webkit-backdrop-filter: blur(16px) saturate(160%);
-  border: 1px solid color-mix(in srgb, white 10%, transparent);
-  box-shadow: var(--shadow-nav);
+  background:
+    radial-gradient(120% 140% at 50% -40%, color-mix(in srgb, white 14%, transparent), transparent 55%),
+    color-mix(in srgb, var(--color-navy-950) 82%, transparent);
+  backdrop-filter: blur(24px) saturate(200%) brightness(0.7);
+  -webkit-backdrop-filter: blur(24px) saturate(200%) brightness(0.7);
+  border: 1px solid color-mix(in srgb, white 12%, transparent);
+  box-shadow:
+    inset 0 1px 0 0 color-mix(in srgb, white 26%, transparent),
+    inset 0 -1px 0 0 color-mix(in srgb, white 6%, transparent),
+    0 12px 32px -16px rgb(0 0 0 / 0.32),
+    0 2px 6px -3px rgb(0 0 0 / 0.16);
 }
 /* Fallback: without backdrop-filter the material must go opaque, or
-   the nav becomes unreadable over scrolling content. */
+   the nav becomes unreadable over scrolling content. The same goes for
+   people who ask for less transparency or more contrast. */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .glass { background: var(--color-navy-950); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .glass { background: var(--color-navy-950); backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+@media (prefers-contrast: more) {
+  .glass {
+    background: var(--color-navy-950);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    border-color: color-mix(in srgb, white 45%, transparent);
+  }
+}
+
+/* Scroll edge effect: content that scrolls up under the floating nav is
+   blurred and faded out instead of colliding with it, so the controls
+   stay legible without the nav itself having to go opaque. */
+.scroll-edge {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6.5rem;
+  pointer-events: none;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--color-paper-100) 75%, transparent), transparent);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  mask-image: linear-gradient(to bottom, black 40%, transparent);
+  -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent);
+  opacity: 0;
+  transition: opacity var(--dur-base) ease;
+}
+.scroll-edge.is-active { opacity: 1; }
+@media (prefers-reduced-transparency: reduce) {
+  .scroll-edge { backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
 
 /* Content-layer surface. Opaque by design — see MATERIALS above.
@@ -578,7 +698,7 @@ h1, h2, h3, h4, h5, h6 {
      min-width:auto — which refuses to shrink below the card's own content.
      One wide child then drags the card past the viewport. */
   min-width: 0;
-  border-radius: 1rem;
+  border-radius: 1.25rem;
   background: var(--color-paper-50);
   border: 1px solid var(--color-paper-400);
   box-shadow: var(--shadow-1);
@@ -610,7 +730,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @utility hairline {
-  border-top: 1px solid color-mix(in srgb, var(--color-navy-800) 12%, transparent);
+  border-top: 1px solid color-mix(in srgb, var(--color-line) 12%, transparent);
 }
 
 /* Kept as a named utility so pages that used border-glow keep a sane look:
@@ -651,7 +771,8 @@ h1, h2, h3, h4, h5, h6 {
   gap: var(--space-2);
   min-height: var(--control-min);
   padding-inline: var(--space-5, 1.25rem);
-  border-radius: 1rem;
+  /* Capsules: Liquid Glass controls "adopt rounder forms". */
+  border-radius: 9999px;
   font-family: var(--font-sans);
   font-size: 1rem;
   font-weight: 500;
@@ -686,16 +807,21 @@ h1, h2, h3, h4, h5, h6 {
 @utility btn-primary {
   background: var(--color-navy-800);
   color: #ffffff;
-  box-shadow: var(--shadow-1);
-  &:hover { background: color-mix(in srgb, var(--color-navy-800) 86%, white); box-shadow: var(--shadow-2); }
-  &:active { box-shadow: var(--shadow-1); }
+  box-shadow: inset 0 1px 0 0 rgb(255 255 255 / 0.2), var(--shadow-1);
+  &:hover { background: color-mix(in srgb, var(--color-navy-800) 86%, white); box-shadow: inset 0 1px 0 0 rgb(255 255 255 / 0.2), var(--shadow-2); }
+  &:active { box-shadow: inset 0 1px 0 0 rgb(255 255 255 / 0.2), var(--shadow-1); }
 }
+/* The secondary action is a glass button: the page shows through, blurred,
+   so it never competes with the one filled primary next to it. */
 @utility btn-secondary {
-  background: var(--color-kesari-400);
+  background: var(--glass-fill);
+  backdrop-filter: blur(14px) saturate(170%);
+  -webkit-backdrop-filter: blur(14px) saturate(170%);
   color: var(--color-ink-900);
-  border: 1px solid var(--color-ink-900);
-  &:hover { background: var(--color-kesari-300); box-shadow: var(--shadow-2); }
-  &:active { box-shadow: var(--shadow-1); }
+  border: 1px solid color-mix(in srgb, var(--color-line) 16%, transparent);
+  box-shadow: inset 0 1px 0 0 var(--glass-rim), var(--shadow-1);
+  &:hover { border-color: color-mix(in srgb, var(--color-line) 30%, transparent); box-shadow: inset 0 1px 0 0 var(--glass-rim), var(--shadow-2); }
+  &:active { box-shadow: inset 0 1px 0 0 var(--glass-rim), var(--shadow-1); }
 }
 @utility btn-quiet {
   color: var(--color-ink-600);
@@ -744,15 +870,14 @@ h1, h2, h3, h4, h5, h6 {
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  /* 0.18em of tracking on an uppercase mono label is a lot of width, and an
-     eyebrow is often the widest thing in a narrow column at 200% text. It
-     wraps rather than pushing the column open — min-width because the label
-     is usually a flex or grid item, max-width because it is often not. */
-  letter-spacing: 0.18em;
+  /* Sentence case, not all caps: Liquid Glass section headers "no longer
+     render entirely in capital letters". It wraps rather than pushing a
+     narrow column open — min-width because the label is usually a flex or
+     grid item, max-width because it is often not. */
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
   min-width: 0;
   max-width: 100%;
   flex-wrap: wrap;
@@ -780,8 +905,8 @@ h1, h2, h3, h4, h5, h6 {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  padding: 0.22rem 0.55rem;
-  border-radius: 0.35rem;
+  padding: 0.22rem 0.6rem;
+  border-radius: 9999px;
   max-width: 100%;
 }
 .chip::before {
@@ -883,9 +1008,9 @@ h1, h2, h3, h4, h5, h6 {
   display: grid;
 }
 .roadmap-gridline {
-  border-left: 1px dashed color-mix(in srgb, var(--color-navy-800) 14%, transparent);
+  border-left: 1px dashed color-mix(in srgb, var(--color-line) 14%, transparent);
 }
-.roadmap-gridline:first-child { border-left-color: color-mix(in srgb, var(--color-navy-800) 22%, transparent); }
+.roadmap-gridline:first-child { border-left-color: color-mix(in srgb, var(--color-line) 22%, transparent); }
 .roadmap-lane {
   position: relative;
   height: var(--lane-h);
@@ -987,7 +1112,7 @@ h1, h2, h3, h4, h5, h6 {
   position: absolute;
   inset: 0;
   border-radius: inherit;
-  border: 1px dashed color-mix(in srgb, var(--color-navy-800) 16%, transparent);
+  border: 1px dashed color-mix(in srgb, var(--color-line) 16%, transparent);
   pointer-events: none;
 }
 
@@ -1010,11 +1135,11 @@ h1, h2, h3, h4, h5, h6 {
   overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
   scrollbar-width: thin;
-  scrollbar-color: color-mix(in srgb, var(--color-navy-800) 24%, transparent) transparent;
+  scrollbar-color: color-mix(in srgb, var(--color-line) 24%, transparent) transparent;
 }
 .rm-scroll::-webkit-scrollbar { height: 0.5rem; }
 .rm-scroll::-webkit-scrollbar-thumb {
-  background: color-mix(in srgb, var(--color-navy-800) 24%, transparent);
+  background: color-mix(in srgb, var(--color-line) 24%, transparent);
   border-radius: 999px;
 }
 /* The scroller is focusable so it can be panned with the arrow keys; give it
@@ -1035,7 +1160,7 @@ h1, h2, h3, h4, h5, h6 {
   width: var(--control-min);
   height: var(--control-min);
   border-radius: 0.625rem;
-  border: 1px solid color-mix(in srgb, var(--color-navy-800) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-line) 14%, transparent);
   background: var(--color-paper-50);
   color: var(--color-navy-700);
   box-shadow: var(--shadow-1);
@@ -1044,7 +1169,7 @@ h1, h2, h3, h4, h5, h6 {
 .rm-nav:hover:not(:disabled) {
   background: var(--color-paper-200);
   color: var(--color-kesari-700);
-  border-color: color-mix(in srgb, var(--color-navy-800) 24%, transparent);
+  border-color: color-mix(in srgb, var(--color-line) 24%, transparent);
 }
 .rm-nav:disabled {
   color: var(--color-ink-400);
@@ -1078,7 +1203,7 @@ h1, h2, h3, h4, h5, h6 {
 .rm-axis {
   position: relative;
   height: 2rem;
-  border-bottom: 1px solid color-mix(in srgb, var(--color-navy-800) 10%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-line) 10%, transparent);
   background: color-mix(in srgb, var(--color-paper-200) 60%, transparent);
 }
 .rm-tick {
@@ -1104,7 +1229,7 @@ h1, h2, h3, h4, h5, h6 {
   position: absolute;
   top: 0;
   bottom: 0;
-  border-left: 1px dashed color-mix(in srgb, var(--color-navy-800) 12%, transparent);
+  border-left: 1px dashed color-mix(in srgb, var(--color-line) 12%, transparent);
 }
 /* Today's edge: the fixed marker that replaced the sweeping playhead. */
 .rm-now {
@@ -1292,7 +1417,7 @@ h1, h2, h3, h4, h5, h6 {
   height: var(--control-min);
   border-radius: 9999px;
   background: var(--color-paper-50);
-  border: 1px solid color-mix(in srgb, var(--color-navy-800) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-line) 16%, transparent);
   color: var(--color-ink-500);
   font-size: 0.58rem;
   opacity: 0;
@@ -1373,14 +1498,22 @@ h1, h2, h3, h4, h5, h6 {
 /* Tabs */
 .tab-btn {
   position: relative;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
   font-weight: 500;
-  padding: 0.55rem 1rem;
-  border-radius: 0.6rem;
-  color: var(--color-ink-500);
+  padding: 0.55rem 1.05rem;
+  border-radius: 9999px;
+  color: var(--color-ink-600);
   min-height: var(--control-min);
-  transition: color 0.25s, background-color 0.25s, transform var(--dur-base) var(--ease-spring);
+  background: var(--glass-fill);
+  backdrop-filter: blur(12px) saturate(160%);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+  border: 1px solid color-mix(in srgb, var(--color-line) 12%, transparent);
+  box-shadow: inset 0 1px 0 0 var(--glass-rim);
+  transition: color 0.25s, background-color 0.25s, border-color 0.25s, transform var(--dur-base) var(--ease-spring);
 }
 /* "Always include a press state for a custom button" — HIG, Buttons. A tab is
    a custom button, and without this it was the one control on the site that
@@ -1390,11 +1523,26 @@ h1, h2, h3, h4, h5, h6 {
   transition-duration: var(--dur-press);
   transition-timing-function: ease-out;
 }
-.tab-btn:hover { color: var(--color-navy-800); }
+.tab-btn:hover { color: var(--color-line); }
 .tab-btn[aria-selected='true'],
 .tab-btn[aria-pressed='true'] {
   color: var(--color-navy-900);
-  background: color-mix(in srgb, var(--color-kesari-400) 26%, transparent);
+  background: color-mix(in srgb, var(--color-kesari-400) 30%, var(--color-paper-50));
+  border-color: color-mix(in srgb, var(--color-kesari-500) 45%, transparent);
+}
+/* On true black the 30% lilac lands mid-tone, too light for the grey count
+   inside the chip; a thinner tint keeps both labels above 4.5:1. */
+:root[data-theme='dark'] .tab-btn[aria-selected='true'],
+:root[data-theme='dark'] .tab-btn[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--color-kesari-400) 18%, var(--color-paper-50));
+}
+/* Less transparency or more contrast asked for: controls go solid. */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .tab-btn, .btn-secondary { backdrop-filter: none; -webkit-backdrop-filter: none; background-color: var(--color-paper-50); }
+  .tab-btn[aria-selected='true'], .tab-btn[aria-pressed='true'] { background: color-mix(in srgb, var(--color-kesari-400) 30%, var(--color-paper-50)); }
+}
+@media (prefers-contrast: more) {
+  .tab-btn, .btn-secondary { border-color: var(--color-line); }
 }
 .tab-panel[hidden] { display: none; }
 
@@ -1496,12 +1644,15 @@ h1, h2, h3, h4, h5, h6 {
   align-items: stretch;
   gap: var(--space-2);
   padding: var(--space-2);
-  border-radius: 1rem;
+  border-radius: 1.875rem; /* concentric: 44px capsule + 8px inset */
   background: color-mix(in srgb, var(--color-paper-50) 88%, transparent);
   backdrop-filter: blur(24px) saturate(180%);
   -webkit-backdrop-filter: blur(24px) saturate(180%);
-  border: 1px solid color-mix(in srgb, var(--color-navy-800) 12%, transparent);
-  box-shadow: var(--shadow-3);
+  border: 1px solid color-mix(in srgb, var(--color-line) 12%, transparent);
+  box-shadow: inset 0 1px 0 0 color-mix(in srgb, white 35%, transparent), var(--shadow-3);
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  .action-bar__inner { background: var(--color-paper-50); backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .action-bar__inner { background: var(--color-paper-50); }
@@ -1648,7 +1799,7 @@ h1, h2, h3, h4, h5, h6 {
   counter-increment: n;
   position: relative;
   padding: 0.5rem 0 0.5rem 2.2rem;
-  border-bottom: 1px solid color-mix(in srgb, var(--color-navy-800) 12%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-line) 12%, transparent);
   font-size: 0.95rem;
   line-height: 1.5;
 }

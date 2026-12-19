@@ -9,17 +9,20 @@
  * source, needed JavaScript to submit at all, and gave the page no way to
  * validate or rate-limit anything.
  *
- * Now the form posts to this Server Action and the relay happens server-side:
- * the address never reaches the browser, submission works with JavaScript
- * disabled, and validation runs somewhere it can't be edited.
+ * Now the form posts to this Server Action and the message is sent
+ * server-side through Resend: no address reaches the browser, submission works
+ * with JavaScript disabled, and validation runs somewhere it can't be edited.
  *
- * The destination is read from CONTACT_ENDPOINT so it can be rotated without a
- * code change; the literal below is the existing FormSubmit address, kept so
- * the form keeps working if the variable is unset. It is server-only either
- * way — nothing in this file is bundled for the client.
+ * Both the destination and the key are Worker secrets, never in the repo:
+ *   CONTACT_TO      the inbox the messages go to
+ *   RESEND_API_KEY  a Resend key with sending access to dosanjhlabs.com
+ * Set them with `npx wrangler secret put <NAME>` or in the Cloudflare
+ * dashboard (Workers → website → Settings → Variables and Secrets).
+ * Nothing in this file is bundled for the client.
  */
 
-const FALLBACK_TO = Buffer.from('ZG90cy13aGlza3MuNnJAaWNsb3VkLmNvbQ==', 'base64').toString('utf8');
+/** A verified Resend sending domain. The visitor's address goes in Reply-To. */
+const FROM = 'jasvant.me contact form <contact@dosanjhlabs.com>';
 
 export type ContactState = { ok: boolean; error?: string };
 
@@ -51,21 +54,35 @@ export async function sendMessage(_prev: ContactState, data: FormData): Promise<
     return { ok: false, error: 'That email address doesn’t look right.' };
   }
 
-  const endpoint = process.env.CONTACT_ENDPOINT ?? `https://formsubmit.co/ajax/${FALLBACK_TO}`;
+  const to = process.env.CONTACT_TO;
+  const key = process.env.RESEND_API_KEY;
+  if (!to || !key) {
+    console.error('contact form: CONTACT_TO or RESEND_API_KEY is not set');
+    return {
+      ok: false,
+      error: 'The message couldn’t be sent just now. Please try again, or reach me on LinkedIn.',
+    };
+  }
+
 
   try {
-    const res = await fetch(endpoint, {
+    const res = await fetch('https://api.resend.com/emails', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${key}` },
       cache: 'no-store',
       body: JSON.stringify({
-        _subject: 'New message from jasvant.me',
-        _template: 'table',
-        _captcha: 'false',
-        name,
-        email,
-        company: company || 'none given',
-        message,
+        from: FROM,
+        to: [to],
+        reply_to: email,
+        // A name can't carry a line break into the subject.
+        subject: `New message from ${name.replace(/[\r\n]+/g, ' ')} via jasvant.me`,
+        text: [
+          `Name: ${name}`,
+          `Email: ${email}`,
+          `Company: ${company || 'none given'}`,
+          '',
+          message,
+        ].join('\n'),
       }),
     });
     if (!res.ok) throw new Error(`relay responded ${res.status}`);

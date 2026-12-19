@@ -19,15 +19,15 @@ export default function MetricsDashboard() {
         const id = `kpi-${g.title.toLowerCase().replace(/\s+/g, '-')}`;
         return (
           <section key={g.title} className="card overflow-hidden" aria-labelledby={id}>
-            <header className="flex items-center gap-2.5 px-5 py-3 border-b border-navy-800/10 bg-paper-200/60">
-              <span className="grid place-items-center h-7 w-7 rounded-lg bg-paper-50 border border-navy-800/12 text-kesari-600">
+            <header className="flex items-center gap-2.5 px-5 py-3 border-b border-line/10 bg-paper-200/60">
+              <span className="grid place-items-center h-7 w-7 rounded-lg bg-paper-50 border border-line/12 text-kesari-600">
                 <Icon name={g.icon} size={15} />
               </span>
-              <h3 id={id} className="type-label font-semibold text-navy-800">
+              <h3 id={id} className="type-label font-semibold text-line">
                 {g.title}
               </h3>
             </header>
-            <dl className="divide-y divide-navy-800/[0.07]">
+            <dl className="divide-y divide-line/[0.07]">
               {g.metrics.map((m) => (
                 <div key={m.label} className="flex items-baseline gap-4 px-5 py-3.5">
                   <dd className="type-metric shrink-0 tabular-nums">
