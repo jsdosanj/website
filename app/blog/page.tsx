@@ -94,7 +94,7 @@ export default function Blog() {
             href={`/blog/${latest.slug}`}
             className="reveal group block card card-hover border-glow overflow-hidden btn-press"
           >
-            <div className="grid md:grid-cols-[minmax(0,1fr)_16rem]">
+            <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_16rem]">
               <div className="p-6 sm:p-10">
                 <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                   <span className="eyebrow">Latest · {categoryById(latest.category).label}</span>
