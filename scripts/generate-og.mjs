@@ -49,6 +49,10 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-healing-trauma-with-sikhi-and-psychology': {
+    eyebrow: 'research proposal',
+    title: 'Healing Trauma with Sikhi and Psychology',
+  },
   'blog-beyond-the-book': {
     eyebrow: 'research paper',
     title: 'Beyond the Book: knowledge, sahaj and the self in the Sikh katha tradition',
