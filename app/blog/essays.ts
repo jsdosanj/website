@@ -62,6 +62,14 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'healing-trauma-with-sikhi-and-psychology',
+    title: 'Healing Trauma with Sikhi and Psychology',
+    date: 'December 5, 2026',
+    published: '2026-12-05',
+    dek: 'A research proposal: how pairing Acceptance and Commitment Therapy with Simran, supporting Seva as freely chosen service, and partnering with gurdwaras could help Sikhs heal from trauma and grief.',
+    category: 'research',
+  },
+  {
     slug: 'beyond-the-book',
     title: 'Beyond the Book',
     date: 'December 2, 2026',
