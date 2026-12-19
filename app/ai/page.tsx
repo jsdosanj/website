@@ -4,6 +4,7 @@ import JsonLd from '@/components/JsonLd';
 import SectionHeading from '@/components/SectionHeading';
 import { site } from '@/data/site';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
+import GlassCta from '@/components/GlassCta';
 
 /**
  * How I use AI. A pillar page for the AI half of the positioning, the way
@@ -158,12 +159,12 @@ export default function AiPage() {
             them. Here is how, and what it means for the teams I work with.
           </p>
           <div className="reveal is-visible mt-8 control-row">
-            <Link href="/contact" className="btn btn-primary">
+            <GlassCta href="/contact" variant="primary">
               Let’s talk <Icon name="arrow" size={18} />
-            </Link>
-            <Link href="/ai-policy" className="btn btn-secondary">
+            </GlassCta>
+            <GlassCta href="/ai-policy" variant="secondary">
               My AI policy
-            </Link>
+            </GlassCta>
           </div>
           </div>
         </div>
@@ -244,12 +245,12 @@ export default function AiPage() {
           <h2 className="type-title-1 text-navy-900">Need a program manager who speaks AI?</h2>
           <p className="mt-4 max-w-xl mx-auto text-ink-600">{site.workPreference}</p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link href="/contact" className="btn btn-primary">
+            <GlassCta href="/contact" variant="primary">
               Get in touch <Icon name="arrow" size={18} />
-            </Link>
-            <Link href="/technical-program-manager" className="btn btn-secondary">
+            </GlassCta>
+            <GlassCta href="/technical-program-manager" variant="secondary">
               What I deliver
-            </Link>
+            </GlassCta>
           </div>
         </div>
       </section>

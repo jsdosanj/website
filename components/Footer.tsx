@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Icon from './Icon';
 import Logo from './Logo';
 import { nav, site } from '@/data/site';
+import GlassCta from '@/components/GlassCta';
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -26,13 +27,9 @@ export default function Footer() {
           <div>
             <Logo emblemSize={44} textClass="type-body" />
             <p className="mt-4 max-w-sm type-subhead leading-relaxed text-white/75">{site.tagline}</p>
-            <Link
-              href="/contact#resumes"
-              data-magnetic="0.3"
-              className="mt-6 inline-flex items-center min-h-11 gap-2 rounded-full bg-kesari-400 text-navy-950 px-5 type-subhead font-medium hover:bg-kesari-300 transition-colors btn-press"
-            >
+            <GlassCta href="/contact#resumes" variant="accent" className="mt-6">
               <Icon name="download" size={16} /> Download résumé
-            </Link>
+            </GlassCta>
             <Link href="/resume" className="link-control ml-3 type-caption text-white/60 hover:text-white">
               or view it online →
             </Link>

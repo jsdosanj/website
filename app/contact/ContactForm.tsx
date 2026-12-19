@@ -4,6 +4,7 @@ import { useActionState } from 'react';
 import Link from 'next/link';
 import Icon from '@/components/Icon';
 import { sendMessage, type ContactState } from './actions';
+import { GlassButton } from '@/components/liquid-glass/glass-button';
 
 /**
  * The form posts to a Server Action, so it submits and validates with
@@ -112,15 +113,10 @@ export default function ContactForm() {
         </p>
       )}
 
-      <button
-        type="submit"
-        disabled={pending}
-        data-magnetic="0.25"
-        className="group inline-flex items-center justify-center gap-2 min-h-11 rounded-full bg-kesari-500 px-6 py-3 font-display type-subhead font-semibold text-navy-950 transition-all hover:bg-kesari-400 hover:shadow-[0_12px_40px_-12px_var(--color-kesari-500)] btn-press disabled:opacity-60 disabled:cursor-progress"
-      >
+      <GlassButton type="submit" disabled={pending} size="lg" material="tinted" className="glass-cta-accent !h-auto min-h-12 py-2 !whitespace-normal max-w-full text-center">
         {pending ? 'Sending…' : 'Send message'}
-        <Icon name="arrow" size={16} className="transition-transform group-hover:translate-x-0.5" />
-      </button>
+        <Icon name="arrow" size={16} />
+      </GlassButton>
     </form>
   );
 }

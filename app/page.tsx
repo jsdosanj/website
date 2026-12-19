@@ -13,6 +13,7 @@ import { products } from '@/data/products';
 import { recommendations } from '@/data/recommendations';
 import { site } from '@/data/site';
 import { helpAreas } from '@/data/value';
+import GlassCta from '@/components/GlassCta';
 
 export const metadata = pageMetadata({
   path: '/',
@@ -111,21 +112,12 @@ export default function Home() {
               </div>
 
               <div className="reveal mt-8 flex flex-wrap gap-3">
-                <Link
-                  href="/contact"
-                  data-magnetic="0.4"
-                  className="group btn bg-kesari-400 text-navy-950 hover:bg-kesari-300"
-                >
-                  Let’s talk
-                  <Icon name="arrow" size={18} className="group-hover:translate-x-0.5 transition-transform" />
-                </Link>
-                <Link
-                  href="/work"
-                  data-magnetic="0.3"
-                  className="btn border border-white/30 text-white hover:bg-white/10"
-                >
+                <GlassCta href="/contact" variant="accent">
+                  Let’s talk <Icon name="arrow" size={18} />
+                </GlassCta>
+                <GlassCta href="/work" variant="veil">
                   See the case studies
-                </Link>
+                </GlassCta>
               </div>
 
               <div className="reveal mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 type-subhead">
@@ -366,9 +358,9 @@ export default function Home() {
                 <span className="text-ink-800">Sikhi.io</span>. The code and the seva come from the same
                 place: leadership rooted in service, resilience, and putting people first.
               </p>
-              <Link href="/seva" className="mt-6 btn btn-secondary">
+              <GlassCta href="/seva" variant="secondary" className="mt-6">
                 Read about the seva <Icon name="arrow" size={18} />
-              </Link>
+              </GlassCta>
             </div>
             <Khanda size={140} className="hidden lg:block text-kesari-600/70 animate-float" />
           </div>
@@ -386,12 +378,12 @@ export default function Home() {
               the engineering work underneath it.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Link href="/contact" data-magnetic="0.35" className="btn btn-primary">
+              <GlassCta href="/contact" variant="primary">
                 Let’s talk <Icon name="arrow" size={18} />
-              </Link>
-              <Link href="/contact#resumes" data-magnetic="0.3" className="btn btn-secondary">
+              </GlassCta>
+              <GlassCta href="/contact#resumes" variant="secondary">
                 <Icon name="file" size={18} /> Download résumé
-              </Link>
+              </GlassCta>
             </div>
           </div>
         </div>

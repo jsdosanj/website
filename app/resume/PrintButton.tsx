@@ -1,6 +1,7 @@
 'use client';
 
 import Icon from '@/components/Icon';
+import { GlassButton } from '@/components/liquid-glass/glass-button';
 
 /**
  * Print is a browser capability, not a link, so this is the one control on the
@@ -10,13 +11,8 @@ import Icon from '@/components/Icon';
  */
 export default function PrintButton() {
   return (
-    <button
-      type="button"
-      onClick={() => window.print()}
-      data-magnetic="0.25"
-      className="btn btn-primary type-subhead"
-    >
+    <GlassButton size="lg" material="tinted" className="glass-cta-primary !h-auto min-h-12 py-2 !whitespace-normal max-w-full text-center" onClick={() => window.print()}>
       <Icon name="file" size={16} /> Print / Save as PDF
-    </button>
+    </GlassButton>
   );
 }

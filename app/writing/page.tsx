@@ -8,6 +8,7 @@ import { posts as linkedinPosts } from '@/data/posts';
 import { site } from '@/data/site';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
 import { categories, categoryById, essayBySlug, essays, FEATURED_SLUG } from './essays';
+import GlassCta from '@/components/GlassCta';
 
 const page: PageDescriptor = {
   path: '/writing',
@@ -77,9 +78,9 @@ export default function Blog() {
             clearly as not peer reviewed, and every post shows its sources.
           </p>
           <div className="reveal mt-6 control-row">
-            <a href="/feed.xml" className="btn btn-secondary">
+            <GlassCta href="/feed.xml" variant="secondary">
               Subscribe via RSS
-            </a>
+            </GlassCta>
             <Link href="/ai-policy#how-i-use-ai" className="btn btn-quiet">
               How I use AI in my writing <Icon name="arrow" size={16} />
             </Link>
@@ -244,9 +245,9 @@ export default function Blog() {
         </div>
 
         <div className="reveal mt-10 text-center">
-          <a href={postsUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+          <GlassCta href={postsUrl} newTab>
             <Icon name="linkedin" size={18} /> See all my posts on LinkedIn <Icon name="arrow" size={18} />
-          </a>
+          </GlassCta>
         </div>
       </section>
     </>

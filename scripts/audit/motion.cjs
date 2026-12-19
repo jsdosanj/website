@@ -72,7 +72,10 @@ function inspectControls() {
     const cs = getComputedStyle(el);
     if (cs.display === 'none' || !el.offsetWidth || inProse(el)) continue;
     total++;
-    const hasPress = activeRules.some((r) => {
+    // Liquid Glass UI buttons (components/liquid-glass) press in WebGL, not CSS:
+    // per glass-layer.tsx, "press grows it (the host scales with it)". The kit
+    // marks each host with data-glass-host, so that marker is its press state.
+    const hasPress = el.hasAttribute('data-glass-host') || activeRules.some((r) => {
       try {
         return el.matches(r.selectorText.replace(/:active/g, ''));
       } catch {

@@ -3,6 +3,7 @@ import Icon from '@/components/Icon';
 import Khanda from '@/components/Khanda';
 import { nav } from '@/data/site';
 import { pageMetadata } from '@/lib/site-metadata';
+import GlassCta from '@/components/GlassCta';
 
 /**
  * The Astro 404 printed the requested path. A not-found page in the App Router
@@ -44,12 +45,12 @@ export default function NotFound() {
       </nav>
 
       <div className="mt-8 flex flex-wrap justify-center gap-3">
-        <Link href="/" className="btn btn-primary">
+        <GlassCta href="/" variant="primary">
           <Icon name="arrow" size={18} className="rotate-180" /> Back home
-        </Link>
-        <Link href="/work" className="btn btn-secondary">
+        </GlassCta>
+        <GlassCta href="/work" variant="secondary">
           View case studies
-        </Link>
+        </GlassCta>
       </div>
     </section>
   );

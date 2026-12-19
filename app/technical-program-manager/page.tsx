@@ -4,6 +4,7 @@ import JsonLd from '@/components/JsonLd';
 import SectionHeading from '@/components/SectionHeading';
 import { site } from '@/data/site';
 import { pageGraph, pageMetadata, type PageDescriptor } from '@/lib/site-metadata';
+import GlassCta from '@/components/GlassCta';
 
 /**
  * A pillar page for the head term. The home page is a portfolio; this page
@@ -153,12 +154,12 @@ export default function TechnicalProgramManager() {
             big tech. Below is what that looks like in practice, with numbers.
           </p>
           <div className="reveal is-visible mt-8 flex flex-wrap gap-3">
-            <Link href="/contact" className="btn btn-primary">
+            <GlassCta href="/contact" variant="primary">
               Let’s talk <Icon name="arrow" size={18} />
-            </Link>
-            <Link href="/work" className="btn btn-secondary">
+            </GlassCta>
+            <GlassCta href="/work" variant="secondary">
               Read the case studies
-            </Link>
+            </GlassCta>
           </div>
         </div>
       </section>
@@ -219,12 +220,12 @@ export default function TechnicalProgramManager() {
             I’m open to hybrid or onsite roles in Seattle and San Francisco, and remote roles across the USA.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link href="/contact" className="btn btn-primary">
+            <GlassCta href="/contact" variant="primary">
               Get in touch <Icon name="arrow" size={18} />
-            </Link>
-            <Link href="/contact#resumes" className="btn btn-secondary">
+            </GlassCta>
+            <GlassCta href="/contact#resumes" variant="secondary">
               <Icon name="file" size={18} /> Download résumé
-            </Link>
+            </GlassCta>
           </div>
         </div>
       </section>
