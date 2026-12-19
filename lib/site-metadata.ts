@@ -134,6 +134,12 @@ export function personGraph() {
           { '@type': 'CollegeOrUniversity', name: 'Oakland Community College' },
         ],
         hasCredential: [
+          {
+            '@type': 'EducationalOccupationalCredential',
+            name: 'Project Management Professional (PMP)',
+            credentialCategory: 'certification',
+            recognizedBy: { '@type': 'Organization', name: 'Project Management Institute' },
+          },
           { '@type': 'EducationalOccupationalCredential', name: 'Jamf Pro Certified Technician' },
           { '@type': 'EducationalOccupationalCredential', name: 'Google Cloud Digital Leader' },
         ],

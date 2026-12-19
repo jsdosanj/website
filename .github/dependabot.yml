@@ -5,6 +5,11 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # next 16.5.x emits a manifest the OpenNext Cloudflare adapter cannot load,
+      # which returns HTTP 500 on every page. Remove once the adapter supports it.
+      - dependency-name: next
+        versions: ["16.5.x"]
   - package-ecosystem: github-actions
     directory: /
     schedule:

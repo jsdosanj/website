@@ -87,6 +87,10 @@ const ogPages = {
     eyebrow: 'research paper',
     title: 'The Double Search: khoj, discovery and the seeker in the Sikh katha tradition',
   },
+  'blog-healing-trauma-with-sikhi-and-psychology': {
+    eyebrow: 'research proposal',
+    title: 'Healing Trauma with Sikhi and Psychology',
+  },
   'blog-beyond-the-book': {
     eyebrow: 'research paper',
     title: 'Beyond the Book: knowledge, sahaj and the self in the Sikh katha tradition',

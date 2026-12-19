@@ -98,10 +98,10 @@ export default function Blog() {
             href={`/blog/${latest.slug}`}
             className="reveal group block card card-hover border-glow overflow-hidden btn-press"
           >
-            <div className="grid md:grid-cols-[minmax(0,1fr)_16rem]">
+            <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_16rem]">
               <div className="p-6 sm:p-10">
                 <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                  <span className="eyebrow">Latest · {categoryById(latest.category).label}</span>
+                  <span className="eyebrow">Latest · {latest.kind ?? categoryById(latest.category).label}</span>
                   <span className="type-mono-sm text-ink-500">
                     <time dateTime={latest.published}>{latest.date}</time>
                   </span>
@@ -137,7 +137,7 @@ export default function Blog() {
                 <li key={p.slug}>
                   <Link href={`/blog/${p.slug}`} className="group block card card-hover border-glow p-6 btn-press">
                     <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                      <span className="type-label text-kesari-700">Research</span>
+                      <span className="type-label text-kesari-700">{p.kind ?? 'Research'}</span>
                       <span className="type-mono-sm text-ink-500">
                         <time dateTime={p.published}>{p.date}</time>
                       </span>
@@ -158,7 +158,7 @@ export default function Blog() {
             <h2 id="posts" className="reveal mt-20 type-title-1 text-navy-900 scroll-mt-28">Posts</h2>
             <div className="mt-6">
               <BlogIndex
-                items={posts.map((e) => ({ ...e, categoryLabel: categoryById(e.category).label }))}
+                items={posts.map((e) => ({ ...e, categoryLabel: e.kind ?? categoryById(e.category).label }))}
                 topics={postCategories.map((c) => ({ id: c.id, label: c.label, count: counts[c.id] ?? 0 }))}
               />
             </div>
