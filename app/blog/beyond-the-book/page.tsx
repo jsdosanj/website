@@ -1,6 +1,7 @@
 import { Fragment } from 'react';
 import EssayShell from '@/components/EssayShell';
 import JsonLd from '@/components/JsonLd';
+import { K, Q } from '@/components/Scripture';
 import { pageGraph, pageMetadata, postingGraph, type PageDescriptor } from '@/lib/site-metadata';
 import { categoryById, essayBySlug } from '../essays';
 
@@ -22,36 +23,6 @@ const page: PageDescriptor = {
 
 const base = pageMetadata(page);
 export const metadata = { ...base, openGraph: { ...base.openGraph, type: 'article' as const, publishedTime: essay.published, modifiedTime: essay.published, authors: ['Jasvant Singh Dosanjh'], section: 'Research', tags: page.keywords } };
-
-/** Lines joined with <br>, as the source sets multi-line verses. */
-const lines = (ls: string[]) => ls.map((l, i) => (
-  <Fragment key={i}>
-    {i > 0 && <br />}
-    {l}
-  </Fragment>
-));
-
-/** A scripture quotation: Gurmukhi, transliteration, English, citation. */
-function Q({ gu, tl, en, cite }: { gu: string[]; tl: string[]; en: React.ReactNode; cite: React.ReactNode }) {
-  return (
-    <figure className="gq">
-      <p className="gq-gu gurmukhi" lang="pa">{lines(gu)}</p>
-      <p className="gq-tl" lang="pa-Latn">{lines(tl)}</p>
-      <p className="gq-en">{en}</p>
-      <figcaption>{cite}</figcaption>
-    </figure>
-  );
-}
-
-/** A transliterated term followed by its Gurmukhi. */
-function K({ children, g }: { children: React.ReactNode; g: string }) {
-  return (
-    <span className="term">
-      {children}{' '}
-      <b className="gurmukhi" lang="pa">{g}</b>
-    </span>
-  );
-}
 
 const typologyHeads = [
   { t: 'Toward self-display', s: 'learning used against others' },

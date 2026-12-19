@@ -60,6 +60,11 @@ export default function EssayShell({
                 <strong className="text-navy-900">Research proposal, not peer reviewed.</strong> It proposes a
                 model and a study that have not yet been tested. Check the sources below before citing it.
               </>
+            ) : essay.kind === 'Independent research' ? (
+              <>
+                <strong className="text-navy-900">Independent research, not peer-reviewed.</strong> Treat the
+                findings as provisional and check the sources below before citing them.
+              </>
             ) : (
               <>
                 <strong className="text-navy-900">Working paper, not peer reviewed.</strong> This is independent

@@ -28,6 +28,10 @@ export default function Blog() {
   const postsUrl = `${site.socials.linkedin}/recent-activity/all/`;
   const [latest] = essays;
   const counts = Object.fromEntries(categories.map((c) => [c.id, essays.filter((e) => e.category === c.id).length]));
+  // Research papers get their own section; everything else is a post, filterable by topic.
+  const research = essays.filter((e) => e.category === 'research');
+  const posts = essays.filter((e) => e.category !== 'research');
+  const postCategories = categories.filter((c) => c.id !== 'research');
 
   // The Blog node every post's `isPartOf` points at, with its posts listed so
   // a crawler that lands here sees the whole body of work under one author.
@@ -122,15 +126,40 @@ export default function Blog() {
         </section>
       )}
 
-      {/* ===================== ALL POSTS ===================== */}
-      <section id="posts" className="container-x mt-20 scroll-mt-28">
+      {/* ===================== RESEARCH & POSTS ===================== */}
+      <section id="research" className="container-x mt-20 scroll-mt-28">
         <div className="grid lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem] gap-10 xl:gap-16 items-start">
           <div className="max-w-3xl">
-            <h2 className="reveal type-title-1 text-navy-900">All writing</h2>
+            <h2 className="reveal type-title-1 text-navy-900">Research</h2>
+            <p className="mt-3 type-subhead text-ink-600 leading-relaxed">{categoryById('research').description}</p>
+            <ul className="mt-6 space-y-5" role="list">
+              {research.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/blog/${p.slug}`} className="group block card card-hover border-glow p-6 btn-press">
+                    <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                      <span className="type-label text-kesari-700">{p.kind ?? 'Research'}</span>
+                      <span className="type-mono-sm text-ink-500">
+                        <time dateTime={p.published}>{p.date}</time>
+                      </span>
+                      <span className="chip chip-recovered">Not peer reviewed</span>
+                    </span>
+                    <h3 className="mt-2 type-title-3 text-navy-900 group-hover:text-kesari-700 transition-colors">
+                      {p.title}
+                    </h3>
+                    <p className="mt-3 type-subhead text-ink-600">{p.dek}</p>
+                    <span className="mt-4 link-control type-subhead font-semibold text-navy-700">
+                      Read the paper <Icon name="arrow" size={16} />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+
+            <h2 id="posts" className="reveal mt-20 type-title-1 text-navy-900 scroll-mt-28">Posts</h2>
             <div className="mt-6">
               <BlogIndex
-                items={essays.map((e) => ({ ...e, categoryLabel: e.kind ?? categoryById(e.category).label }))}
-                topics={categories.map((c) => ({ id: c.id, label: c.label, count: counts[c.id] ?? 0 }))}
+                items={posts.map((e) => ({ ...e, categoryLabel: e.kind ?? categoryById(e.category).label }))}
+                topics={postCategories.map((c) => ({ id: c.id, label: c.label, count: counts[c.id] ?? 0 }))}
               />
             </div>
           </div>
@@ -181,7 +210,7 @@ export default function Blog() {
         <ul className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-3" role="list">
           {categories.map((c) => (
             <li key={c.id} className="reveal">
-              <a href={`/blog?topic=${c.id}#posts`} className="group card card-hover p-6 h-full flex flex-col btn-press">
+              <a href={c.id === 'research' ? '/blog#research' : `/blog?topic=${c.id}#posts`} className="group card card-hover p-6 h-full flex flex-col btn-press">
                 <span className="flex items-center justify-between gap-3">
                   <span className="type-title-4 text-navy-900 group-hover:text-kesari-700 transition-colors">
                     {c.label}

@@ -49,6 +49,44 @@ const ogPages = {
   resume: { eyebrow: 'résumé', title: 'Résumé' },
   blog: { eyebrow: 'writing', title: 'Research, essays & notes on tech, faith and ideas' },
   ai: { eyebrow: 'how i use ai', title: 'A program manager who builds with AI.' },
+  'blog-the-pen-and-the-grace': { eyebrow: 'research paper', title: 'The Pen and the Grace' },
+  'blog-the-taste-of-the-name': { eyebrow: 'research paper', title: 'The Taste of the Name' },
+  'blog-the-nectar-within': { eyebrow: 'research paper', title: 'The Nectar Within' },
+  'blog-breath-by-breath': { eyebrow: 'research paper', title: 'Breath by Breath' },
+  'blog-the-eight-treasures': { eyebrow: 'research paper', title: 'The Eight Treasures' },
+  'blog-the-discerning-mind': { eyebrow: 'research paper', title: 'The Discerning Mind' },
+  'blog-the-hidden-jewel': {
+    eyebrow: 'research paper',
+    title: 'The Hidden Jewel: tasting, telling and the jewel that cannot be hidden',
+  },
+  'blog-the-form-of-the-formless': {
+    eyebrow: 'research paper',
+    title: 'The Form of the Formless: nirgun, sargun and the worship of the Guru Granth Sahib',
+  },
+  'blog-a-lamp-lit-from-a-lamp': {
+    eyebrow: 'research paper',
+    title: 'A Lamp Lit from a Lamp: Satguru, the ten Gurus and the guruship of the Word',
+  },
+  'blog-priceless-hands': {
+    eyebrow: 'research paper',
+    title: 'Priceless Hands: sevā, humility and the nine kinds of service in Gurbani',
+  },
+  'blog-ghee-and-sugar': {
+    eyebrow: 'research paper',
+    title: 'Ghee and Sugar: bhagti, knowledge and the nine forms of devotion in Gurbani',
+  },
+  'blog-the-ocean-in-the-pot': {
+    eyebrow: 'research paper',
+    title: 'The Ocean in the Pot: grihast, renunciation and the householder in Gurbani',
+  },
+  'blog-before-the-first-step': {
+    eyebrow: 'research paper',
+    title: 'Before the First Step: kirpā, effort and the channels of grace in Gurbani',
+  },
+  'blog-the-double-search': {
+    eyebrow: 'research paper',
+    title: 'The Double Search: khoj, discovery and the seeker in the Sikh katha tradition',
+  },
   'blog-healing-trauma-with-sikhi-and-psychology': {
     eyebrow: 'research proposal',
     title: 'Healing Trauma with Sikhi and Psychology',
