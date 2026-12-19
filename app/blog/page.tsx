@@ -97,7 +97,7 @@ export default function Blog() {
             <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_16rem]">
               <div className="p-6 sm:p-10">
                 <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                  <span className="eyebrow">Latest · {categoryById(latest.category).label}</span>
+                  <span className="eyebrow">Latest · {latest.kind ?? categoryById(latest.category).label}</span>
                   <span className="type-mono-sm text-ink-500">
                     <time dateTime={latest.published}>{latest.date}</time>
                   </span>
@@ -129,7 +129,7 @@ export default function Blog() {
             <h2 className="reveal type-title-1 text-navy-900">All writing</h2>
             <div className="mt-6">
               <BlogIndex
-                items={essays.map((e) => ({ ...e, categoryLabel: categoryById(e.category).label }))}
+                items={essays.map((e) => ({ ...e, categoryLabel: e.kind ?? categoryById(e.category).label }))}
                 topics={categories.map((c) => ({ id: c.id, label: c.label, count: counts[c.id] ?? 0 }))}
               />
             </div>

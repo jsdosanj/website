@@ -58,6 +58,8 @@ export type Essay = {
   published: string;
   dek: string;
   category: CategoryId;
+  /** What kind of paper it is, shown in place of the category label (e.g. 'Research proposal'). */
+  kind?: string;
 };
 
 export const essays: Essay[] = [
@@ -68,6 +70,7 @@ export const essays: Essay[] = [
     published: '2026-12-05',
     dek: 'A research proposal: how pairing Acceptance and Commitment Therapy with Simran, supporting Seva as freely chosen service, and partnering with gurdwaras could help Sikhs heal from trauma and grief.',
     category: 'research',
+    kind: 'Research proposal',
   },
   {
     slug: 'beyond-the-book',

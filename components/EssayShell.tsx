@@ -43,7 +43,7 @@ export default function EssayShell({
       </div>
 
       <header className="relative max-w-[72ch] mx-auto mt-8 reveal is-visible">
-        <p className="eyebrow">{category.label}</p>
+        <p className="eyebrow">{essay.kind ?? category.label}</p>
         <h1 className="mt-4 type-display-2 text-navy-900">{essay.title}</h1>
         <p className="mt-6 type-title-4 font-normal text-ink-700">{essay.dek}</p>
         <p className="mt-6 type-subhead text-ink-500">
@@ -55,8 +55,17 @@ export default function EssayShell({
         </p>
         {essay.category === 'research' && (
           <p className="mt-5 rounded-xl border border-status-amber/30 bg-status-amber-bg px-4 py-3 type-subhead text-ink-700">
-            <strong className="text-navy-900">Working paper, not peer reviewed.</strong> This is independent
-            research. Treat the findings as provisional and check the sources below before citing them.
+            {essay.kind === 'Research proposal' ? (
+              <>
+                <strong className="text-navy-900">Research proposal, not peer reviewed.</strong> It proposes a
+                model and a study that have not yet been tested. Check the sources below before citing it.
+              </>
+            ) : (
+              <>
+                <strong className="text-navy-900">Working paper, not peer reviewed.</strong> This is independent
+                research. Treat the findings as provisional and check the sources below before citing them.
+              </>
+            )}
           </p>
         )}
         <div className="mt-8 hairline" />
