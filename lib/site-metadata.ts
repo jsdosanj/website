@@ -36,7 +36,7 @@ const PAGE_TYPE: Record<string, string> = {
   '/contact': 'ContactPage',
   '/work': 'CollectionPage',
   '/products': 'CollectionPage',
-  '/blog': 'CollectionPage',
+  '/writing': 'CollectionPage',
   '/ai': 'AboutPage',
 };
 
@@ -69,7 +69,7 @@ export function pageMetadata(opts: PageDescriptor): Metadata {
     category: 'technology',
     formatDetection: { telephone: false, email: false, address: false },
     // The feed is advertised on every page so readers and aggregators find it
-    // wherever they land, not just on /blog.
+    // wherever they land, not just on /writing.
     alternates: { canonical, types: { 'application/rss+xml': FEED_URL } },
     robots: noindex
       ? { index: false, follow: true }
@@ -126,7 +126,10 @@ export function personGraph() {
         },
         description: site.description,
         jobTitle: 'Technical Program Manager',
-        worksFor: { '@id': 'https://dosanjhlabs.com/#organization' },
+        worksFor: [
+          { '@id': 'https://dosanjhlabs.com/#organization' },
+          { '@type': 'Organization', name: 'Sikhi.io', url: 'https://sikhi.io' },
+        ],
         homeLocation: { '@type': 'Place', name: 'Seattle, WA' },
         address: { '@type': 'PostalAddress', addressLocality: 'Seattle', addressRegion: 'WA', addressCountry: 'US' },
         alumniOf: [
@@ -138,6 +141,11 @@ export function personGraph() {
             '@type': 'EducationalOccupationalCredential',
             name: 'Project Management Professional (PMP)',
             credentialCategory: 'certification',
+            recognizedBy: { '@type': 'Organization', name: 'Project Management Institute' },
+          },
+          {
+            '@type': 'EducationalOccupationalCredential',
+            name: 'Cognitive Project Management in AI (CPMAI) micro-credential',
             recognizedBy: { '@type': 'Organization', name: 'Project Management Institute' },
           },
           { '@type': 'EducationalOccupationalCredential', name: 'Jamf Pro Certified Technician' },
@@ -267,7 +275,7 @@ export function postingGraph(opts: {
     isAccessibleForFree: true,
     author: { '@id': `${site.url}/#person` },
     publisher: { '@id': `${site.url}/#person` },
-    isPartOf: { '@id': `${site.url}/blog#blog` },
+    isPartOf: { '@id': `${site.url}/writing#writing` },
     mainEntityOfPage: { '@id': `${url}#webpage` },
   };
 }

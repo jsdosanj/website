@@ -52,6 +52,10 @@ const nextConfig: NextConfig = {
     return [
       // robots.txt used to name this file; the sitemap has always been /sitemap.xml.
       { source: '/sitemap-index.xml', destination: '/sitemap.xml', permanent: true },
+      // The writing section moved from /blog to /writing in December 2026, so the
+      // address matches the nav label. Query strings (?topic=) carry over.
+      { source: '/blog', destination: '/writing', permanent: true },
+      { source: '/blog/:slug*', destination: '/writing/:slug*', permanent: true },
       ...retiredResumes.map((name) => ({
         source: `/resumes/${encodeURIComponent(name)}.pdf`,
         destination: currentResume,

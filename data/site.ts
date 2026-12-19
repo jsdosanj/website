@@ -2,19 +2,18 @@ export const site = {
   brand: 'Jasvant Dosanjh',
   founder: 'Jasvant Singh Dosanjh',
   tagline: 'Programs that ship: scoped, staffed and measured.',
-  shortTagline: 'Technical Program Manager in Seattle',
+  shortTagline: 'PMP Technical Program Manager, Open to Work',
   description:
-    'Jasvant Singh Dosanjh is a Technical Program Manager with 10+ years of experience in higher education, healthcare, gaming and big tech. He built the repeatable process that moved eight University of Washington departments onto central IT. He has built 12+ security and compliance products (three released as free open source), run $250K and $750K budgets, led a team of 9, and finished a six-month security migration with zero downtime. He uses Agile and Waterfall, owns the software lifecycle from requirements to deployment, and manages risk under HIPAA, FERPA and NIST rules. He builds with Claude Code, GitHub Copilot and OpenRouter. He is a certified Project Management Professional (PMP), granted by the Project Management Institute in December 2026.',
+    'Jasvant Singh Dosanjh is a PMP-certified Technical Program Manager in Seattle, open now to Technical Program Manager and Technical Project Manager roles, with 10+ years of experience in higher education, healthcare, gaming and big tech. As Principal Program Manager at Sikhi.io he is scaling a site with over 3 million visits a month, and he launched the Sikh Library, the largest open-source multilingual dataset in the Sikh community, now used by 13+ independent projects. He built the repeatable process that moved eight University of Washington departments onto central IT. He has built 12+ security and compliance products (three released as free open source), run $250K and $750K budgets, led a team of 9, and finished a six-month security migration with zero downtime. He uses Agile and Waterfall, owns the software lifecycle from requirements to deployment, and manages risk under HIPAA, FERPA and NIST rules. He builds with Claude Code, GitHub Copilot and OpenRouter. He is a certified Project Management Professional (PMP), granted by the Project Management Institute in December 2026.',
   location: 'Seattle, WA · San Francisco, CA · Remote (USA)',
   /** Full sentence for places that have room for it. */
   workPreference: 'Looking for Technical Program Manager and Technical Project Manager roles, hybrid or onsite in Seattle, WA and San Francisco, CA, or remote anywhere in the USA.',
-  email: 'jasvantdosanjh@outlook.com',
-  phone: '+1 (425) 309-5295',
+  // No email or phone on the site: the contact form is the only way in.
   url: 'https://jasvant.me',
   /** Square face crop used for the logo, icons, structured data and social cards. */
   faceImage: '/images/logo-face.webp',
   /** ISO date of the last meaningful content change; feeds the sitemap's lastmod. Update it when content changes. */
-  lastUpdated: '2026-12-02',
+  lastUpdated: '2026-12-19',
   // Hire-me positioning
   openToWork: true,
   targetRole: 'Technical Program / Project Manager',
@@ -43,7 +42,8 @@ export const nav = [
   { label: 'About', href: '/about' },
   { label: 'Skills', href: '/skills' },
   { label: 'Products', href: '/products' },
-  { label: 'Writing', href: '/blog' },
+  { label: 'Writing', href: '/writing' },
+  { label: 'How I use AI', href: '/ai' },
   { label: 'Seva', href: '/seva' },
   { label: 'Contact', href: '/contact' },
 ];

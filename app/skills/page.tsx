@@ -106,7 +106,7 @@ export default function Skills() {
           {rest.map((g) => (
             <div key={g.title} className="reveal card card-hover p-6">
               <div className="flex items-center gap-3 min-w-0">
-                <span className="grid place-items-center h-11 w-11 shrink-0 rounded-xl bg-paper-200 border border-navy-800/12 text-navy-600">
+                <span className="grid place-items-center h-11 w-11 shrink-0 rounded-xl bg-paper-200 border border-line/12 text-navy-600">
                   <Icon name={g.icon} size={20} />
                 </span>
                 <h3 className="font-display type-body font-semibold text-navy-900">{g.title}</h3>
@@ -116,7 +116,7 @@ export default function Skills() {
                 {g.skills.map((s) => (
                   <span
                     key={s}
-                    className="type-mono-sm text-ink-700 border border-navy-800/12 rounded-md px-2.5 py-1 hover:border-navy-500/40 hover:text-navy-700 transition-colors"
+                    className="type-mono-sm text-ink-700 border border-line/12 rounded-md px-2.5 py-1 hover:border-navy-500/40 hover:text-navy-700 transition-colors"
                   >
                     {s}
                   </span>

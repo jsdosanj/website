@@ -25,12 +25,12 @@ export default async function ProductCard({ product }: { product: Product }) {
       ? 'text-kesari-700 border-kesari-500/30 bg-kesari-500/10'
       : product.status === 'beta' || product.status === 'wip'
         ? 'text-navy-600 border-navy-500/30 bg-navy-500/10'
-        : 'text-ink-600 border-navy-800/12 bg-navy-900/[0.03]';
+        : 'text-ink-600 border-line/12 bg-navy-900/[0.03]';
 
   return (
     <article className="card card-hover border-glow reveal p-6 sm:p-6 flex flex-col h-full">
       {/* Generated cover art */}
-      <div className="relative -mx-6 -mt-6 sm:-mx-7 sm:-mt-7 mb-5 rounded-t-[0.9rem] overflow-hidden border-b border-navy-800/[0.10]">
+      <div className="relative -mx-6 -mt-6 sm:-mx-7 sm:-mt-7 mb-5 rounded-t-[0.9rem] overflow-hidden border-b border-line/[0.10]">
         <ProductVisual product={product} />
         {product.openSource && (
           // The same RAG chip the case studies use, so status reads one way
@@ -49,7 +49,7 @@ export default async function ProductCard({ product }: { product: Product }) {
       <div className="flex flex-wrap items-start justify-between gap-4 min-w-0">
         <div className="flex items-center gap-3 min-w-0">
           <span
-            className={`grid place-items-center h-11 w-11 rounded-xl bg-paper-200 border border-navy-800/12 shrink-0 ${accentText}`}
+            className={`grid place-items-center h-11 w-11 rounded-xl bg-paper-200 border border-line/12 shrink-0 ${accentText}`}
           >
             {product.gurmukhi ? (
               <span className="gurmukhi type-title-4 leading-none" lang="pa">
@@ -104,7 +104,7 @@ export default async function ProductCard({ product }: { product: Product }) {
 
       <div className="mt-6 flex flex-wrap gap-1.5">
         {product.tech.map((t) => (
-          <span key={t} className="type-mono-sm text-ink-600 border border-navy-800/12 rounded-md px-2 py-1">
+          <span key={t} className="type-mono-sm text-ink-600 border border-line/12 rounded-md px-2 py-1">
             {t}
           </span>
         ))}

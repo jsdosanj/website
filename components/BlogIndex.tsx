@@ -17,7 +17,7 @@ type Item = {
 type Topic = { id: string; label: string; count: number };
 
 /**
- * The filterable post list on /blog.
+ * The filterable post list on /writing.
  *
  * The server renders every post, so with JavaScript off (and for crawlers) the
  * full list is in the HTML. The filter is a row of toggle buttons rather than
@@ -54,7 +54,7 @@ export default function BlogIndex({ items, topics }: { items: Item[]; topics: To
 
   return (
     <div>
-      <div role="group" aria-label="Filter posts by topic" className="flex flex-wrap gap-1.5">
+      <div role="group" aria-label="Filter writing by topic" className="flex flex-wrap gap-1.5">
         {[{ id: 'all', label: 'All', count: items.length }, ...topics].map((t) => (
           <button
             key={t.id}
@@ -76,7 +76,7 @@ export default function BlogIndex({ items, topics }: { items: Item[]; topics: To
         <ul className="mt-6 space-y-5" role="list">
           {shown.map((p) => (
             <li key={p.slug}>
-              <Link href={`/blog/${p.slug}`} className="group block card card-hover border-glow p-6 btn-press">
+              <Link href={`/writing/${p.slug}`} className="group block card card-hover border-glow p-6 btn-press">
                 <span className="flex flex-wrap items-center gap-x-3 gap-y-1">
                   <span className="type-label text-kesari-700">{p.categoryLabel}</span>
                   <span className="type-mono-sm text-ink-500">
@@ -89,7 +89,7 @@ export default function BlogIndex({ items, topics }: { items: Item[]; topics: To
                 </h3>
                 <p className="mt-3 type-subhead text-ink-600">{p.dek}</p>
                 <span className="mt-4 link-control type-subhead font-semibold text-navy-700">
-                  Read the post <Icon name="arrow" size={16} />
+                  Read the {p.category === 'research' ? 'paper' : 'post'} <Icon name="arrow" size={16} />
                 </span>
               </Link>
             </li>

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { essayBySlug, essays } from './blog/essays';
+import { essayBySlug, essays } from './writing/essays';
 import { site } from '@/data/site';
 
 /**
@@ -19,14 +19,15 @@ const PRIORITY: Record<string, number> = {
   '/ai': 0.9,
   '/products': 0.9,
   '/contact': 0.9,
-  '/blog': 0.8,
+  '/writing': 0.8,
   '/ai-policy': 0.3,
+  '/privacy': 0.3,
 };
 
 const routes = [
   '/', '/technical-program-manager', '/ai', '/work', '/about', '/skills', '/products', '/seva',
-  '/resume', '/contact', '/blog', '/ai-policy',
-  ...essays.map((e) => `/blog/${e.slug}`),
+  '/resume', '/contact', '/writing', '/ai-policy', '/privacy',
+  ...essays.map((e) => `/writing/${e.slug}`),
 ];
 
 /** Pages that carry the author's face, so image search can associate it with the name. */
@@ -34,12 +35,12 @@ const WITH_FACE = new Set(['/', '/about']);
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return routes.map((route) => {
-    const slug = route.startsWith('/blog/') ? route.slice('/blog/'.length) : undefined;
+    const slug = route.startsWith('/writing/') ? route.slice('/writing/'.length) : undefined;
     const essay = slug ? essayBySlug(slug) : undefined;
     return {
       url: new URL(route, site.url).href,
       lastModified: new Date(essay?.published ?? site.lastUpdated),
-      changeFrequency: essay ? 'yearly' : route === '/' || route === '/blog' ? 'weekly' : 'monthly',
+      changeFrequency: essay ? 'yearly' : route === '/' || route === '/writing' ? 'weekly' : 'monthly',
       priority: essay ? 0.7 : PRIORITY[route] ?? 0.6,
       ...(WITH_FACE.has(route) ? { images: [new URL(site.faceImage, site.url).href] } : {}),
     };

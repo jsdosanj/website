@@ -53,7 +53,10 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#f2f0eb',
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: '#f2f0eb' },
+    { media: '(prefers-color-scheme: dark)', color: '#000000' },
+  ],
   width: 'device-width',
   initialScale: 1,
 };
@@ -63,7 +66,18 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       className={`${sans.variable} ${mono.variable} ${gurmukhi.variable}`}
+      // data-theme is set by the script below before React hydrates.
+      suppressHydrationWarning
     >
+      <head>
+        {/* Resolve the colour theme before first paint, so a dark-mode visitor
+            never sees a flash of parchment. Mirrors components/ThemeToggle. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){var d=document.documentElement;try{var c=localStorage.getItem('theme');d.dataset.theme=c==='dark'||(c!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}catch(e){d.dataset.theme='light'}})()`,
+          }}
+        />
+      </head>
       <body>
         <JsonLd data={personGraph()} />
         {/* rel="me": these profiles link back to this site, so search engines and

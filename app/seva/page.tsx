@@ -55,7 +55,7 @@ export default function Seva() {
           {sevaValues.map((v) => (
             <div key={v.title} className="reveal card card-hover border-glow p-6 text-center">
               <p className="gurmukhi type-title-2 text-kesari-600" lang="pa">{v.gurmukhi}</p>
-              <h3 className="mt-3 font-display type-body font-semibold text-navy-900">{v.title}</h3>
+              <h2 className="mt-3 font-display type-body font-semibold text-navy-900">{v.title}</h2>
               <p className="mt-2 type-subhead leading-relaxed text-ink-600">{v.text}</p>
             </div>
           ))}
@@ -116,7 +116,7 @@ export default function Seva() {
                   <p className="mt-3 type-subhead leading-relaxed text-ink-600">{e.description}</p>
                   <div className="mt-4 flex flex-wrap items-center gap-2">
                     {e.tags.map((t) => (
-                      <span key={t} className="type-mono-sm text-ink-600 border border-navy-800/12 rounded-md px-2 py-1">
+                      <span key={t} className="type-mono-sm text-ink-600 border border-line/12 rounded-md px-2 py-1">
                         {t}
                       </span>
                     ))}

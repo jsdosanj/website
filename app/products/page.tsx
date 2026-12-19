@@ -71,7 +71,7 @@ export default function Products() {
         {/* Dosanjh Labs banner */}
         <div className="reveal is-visible mt-10 card border-glow p-6 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-5 justify-between">
           <div className="flex items-start gap-4">
-            <span className="grid place-items-center h-12 w-12 shrink-0 rounded-xl bg-paper-200 border border-navy-800/12 text-kesari-600">
+            <span className="grid place-items-center h-12 w-12 shrink-0 rounded-xl bg-paper-200 border border-line/12 text-kesari-600">
               <Icon name="sparkles" size={22} />
             </span>
             <div className="min-w-0">
@@ -130,7 +130,7 @@ export default function Products() {
         <SectionHeading eyebrow="On the workbench" title="In progress & in the lab">
           <p className="reveal mt-4 max-w-xl text-ink-600">
             Builds I’m still shaping. None of them are available for purchase or use yet. Want to collaborate?{' '}
-            <Link href="/contact" className="text-navy-700 hover:underline underline-offset-4">
+            <Link href="/contact" className="text-navy-700 underline underline-offset-4">
               Reach out
             </Link>
             .

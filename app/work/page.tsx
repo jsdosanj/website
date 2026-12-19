@@ -86,7 +86,7 @@ export default function Work() {
       {caseStudies.map((c, i) => (
         <section key={c.slug} id={c.slug} className="container-x mt-24 sm:mt-28 scroll-mt-28">
           <article className="card overflow-hidden">
-            <header className="px-6 py-6 sm:px-8 sm:py-8 border-b border-navy-800/10 bg-paper-200/50">
+            <header className="px-6 py-6 sm:px-8 sm:py-8 border-b border-line/10 bg-paper-200/50">
               <div className="flex flex-wrap items-center gap-3">
                 <span className="type-mono-sm font-semibold text-ink-400">
                   CASE {String(i + 1).padStart(2, '0')}
@@ -99,7 +99,7 @@ export default function Work() {
               <p className="mt-1 type-mono-sm text-ink-500">{c.role}</p>
               <p className="mt-5 max-w-3xl type-subhead leading-relaxed text-ink-700">{c.summary}</p>
 
-              <dl className="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-px rounded-xl overflow-hidden border border-navy-800/10 bg-navy-900/[0.06]">
+              <dl className="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-px rounded-xl overflow-hidden border border-line/10 bg-navy-900/[0.06]">
                 {c.metrics.map((m) => (
                   <div key={m.label} className="bg-paper-50 px-4 py-3.5">
                     <dd className="type-metric">{m.value}</dd>
@@ -118,7 +118,7 @@ export default function Work() {
               <div>
                 <h3 className="eyebrow">Scope</h3>
                 <div className={`mt-4 grid gap-5 ${c.scope.outOfScope.length > 0 ? 'md:grid-cols-2' : ''}`}>
-                  <div className="rounded-xl border border-navy-800/10 bg-paper-200/50 p-5">
+                  <div className="rounded-xl border border-line/10 bg-paper-200/50 p-5">
                     <p className="type-label font-semibold text-status-green">In scope</p>
                     <ul className="mt-3 space-y-2" role="list">
                       {c.scope.inScope.map((x) => (
@@ -130,7 +130,7 @@ export default function Work() {
                     </ul>
                   </div>
                   {c.scope.outOfScope.length > 0 && (
-                  <div className="rounded-xl border border-navy-800/10 bg-paper-200/50 p-5">
+                  <div className="rounded-xl border border-line/10 bg-paper-200/50 p-5">
                     <p className="type-label font-semibold text-ink-400">Explicitly out of scope</p>
                     <ul className="mt-3 space-y-2" role="list">
                       {c.scope.outOfScope.map((x) => (
@@ -160,7 +160,7 @@ export default function Work() {
                     </thead>
                     <tbody>
                       {c.stakeholders.map((sh) => (
-                        <tr key={sh.group} className="border-t border-navy-800/[0.08]">
+                        <tr key={sh.group} className="border-t border-line/[0.08]">
                           <th
                             scope="row"
                             className="py-3 pr-6 align-top type-footnote font-semibold text-navy-900 md:whitespace-nowrap"
@@ -179,7 +179,7 @@ export default function Work() {
                 <h3 className="eyebrow">How it was sequenced</h3>
                 <ol className="mt-4 space-y-3" role="list">
                   {c.plan.map((ph) => (
-                    <li key={ph.phase} className="rounded-xl border border-navy-800/10 bg-paper-200/40 p-4 sm:p-5">
+                    <li key={ph.phase} className="rounded-xl border border-line/10 bg-paper-200/40 p-4 sm:p-5">
                       <p className="font-display type-subhead font-semibold text-navy-900">{ph.phase}</p>
                       <p className="mt-1.5 type-footnote leading-relaxed text-ink-700">{ph.detail}</p>
                     </li>
@@ -200,7 +200,7 @@ export default function Work() {
                     </thead>
                     <tbody>
                       {c.risks.map((r) => (
-                        <tr key={r.risk} className="border-t border-navy-800/[0.08]">
+                        <tr key={r.risk} className="border-t border-line/[0.08]">
                           <th
                             scope="row"
                             className="py-3 pr-6 align-top type-footnote font-normal leading-relaxed text-navy-900"

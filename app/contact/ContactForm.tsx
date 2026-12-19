@@ -1,6 +1,7 @@
 'use client';
 
 import { useActionState } from 'react';
+import Link from 'next/link';
 import Icon from '@/components/Icon';
 import { sendMessage, type ContactState } from './actions';
 
@@ -13,7 +14,7 @@ import { sendMessage, type ContactState } from './actions';
  */
 
 const FIELD =
-  'w-full rounded-lg bg-paper-200 border border-navy-800/12 px-4 py-3 type-subhead text-navy-900 placeholder:text-ink-500 transition-colors focus:border-kesari-500/50 focus:outline-none focus:ring-1 focus:ring-kesari-500/40';
+  'w-full rounded-lg bg-paper-200 border border-line/12 px-4 py-3 type-subhead text-navy-900 placeholder:text-ink-500 transition-colors focus:border-kesari-500/50 focus:outline-none focus:ring-1 focus:ring-kesari-500/40';
 const LABEL = 'font-display type-caption font-medium uppercase tracking-wider text-ink-700';
 
 export default function ContactForm() {
@@ -97,6 +98,14 @@ export default function ContactForm() {
         />
       </div>
 
+      <p className="type-caption text-ink-600">
+        I use your details only to reply. See the{' '}
+        <Link href="/privacy" className="text-navy-700 underline underline-offset-4">
+          privacy policy
+        </Link>
+        .
+      </p>
+
       {state.error && (
         <p className="type-subhead text-status-amber" role="alert">
           {state.error}
@@ -107,7 +116,7 @@ export default function ContactForm() {
         type="submit"
         disabled={pending}
         data-magnetic="0.25"
-        className="group inline-flex items-center justify-center gap-2 min-h-11 rounded-lg bg-kesari-500 px-6 py-3 font-display type-subhead font-semibold text-navy-950 transition-all hover:bg-kesari-400 hover:shadow-[0_12px_40px_-12px_var(--color-kesari-500)] btn-press disabled:opacity-60 disabled:cursor-progress"
+        className="group inline-flex items-center justify-center gap-2 min-h-11 rounded-full bg-kesari-500 px-6 py-3 font-display type-subhead font-semibold text-navy-950 transition-all hover:bg-kesari-400 hover:shadow-[0_12px_40px_-12px_var(--color-kesari-500)] btn-press disabled:opacity-60 disabled:cursor-progress"
       >
         {pending ? 'Sending…' : 'Send message'}
         <Icon name="arrow" size={16} className="transition-transform group-hover:translate-x-0.5" />

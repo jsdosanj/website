@@ -60,7 +60,7 @@ const practices: { icon: string; title: string; text: string; proof?: { label: s
     icon: 'target',
     title: 'Independent alignment and mental-health research',
     text: 'I run my own research on AI alignment and on how everyday AI use affects people’s mental health: how people come to rely on these tools, where that helps, and where it quietly harms. The first working papers are drafted and will be published on this site soon, clearly labeled as not peer reviewed.',
-    proof: { label: 'Research on the blog', href: '/blog?topic=research#posts' },
+    proof: { label: 'Research in my writing', href: '/writing?topic=research' },
   },
 ];
 
@@ -114,7 +114,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'What AI research does he do?',
-    a: 'Independent, self-directed research on AI alignment and on the mental-health effects of using AI. His first working papers are drafted and will be published on jasvant.me/blog, labeled clearly as not peer reviewed.',
+    a: 'Independent, self-directed research on AI alignment and on the mental-health effects of using AI. His first working papers are drafted and will be published on jasvant.me/writing, labeled clearly as not peer reviewed.',
   },
   {
     q: 'How does he make sure AI output is accurate?',
@@ -174,7 +174,7 @@ export default function AiPage() {
         <ul className="mt-10 grid gap-5 md:grid-cols-2" role="list">
           {practices.map((p) => (
             <li key={p.title} className="reveal card p-6 sm:p-7 flex flex-col">
-              <span className="grid place-items-center h-11 w-11 rounded-xl bg-paper-200 border border-navy-800/12 text-kesari-600">
+              <span className="grid place-items-center h-11 w-11 rounded-xl bg-paper-200 border border-line/12 text-kesari-600">
                 <Icon name={p.icon} size={20} />
               </span>
               <h3 className="mt-4 type-title-4 text-navy-900">{p.title}</h3>

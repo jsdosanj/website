@@ -65,7 +65,7 @@ export default function Contact() {
                 rel="noopener noreferrer"
                 className="reveal card card-hover border-glow p-6 flex items-center gap-4 group btn-press"
               >
-                <span className="grid place-items-center h-12 w-12 shrink-0 rounded-xl bg-paper-200 border border-navy-800/12 text-kesari-600 group-hover:scale-105 transition-transform">
+                <span className="grid place-items-center h-12 w-12 shrink-0 rounded-xl bg-paper-200 border border-line/12 text-kesari-600 group-hover:scale-105 transition-transform">
                   <Icon name={c.icon} size={22} />
                 </span>
                 <div className="min-w-0">
@@ -92,7 +92,7 @@ export default function Contact() {
             >
               {site.resumes.map((r) => (
                 <a key={r.href} href={r.href} download className="card card-hover p-4 flex items-center gap-3 group btn-press">
-                  <span className="grid place-items-center h-10 w-10 rounded-lg bg-paper-200 border border-navy-800/12 text-kesari-600 shrink-0">
+                  <span className="grid place-items-center h-10 w-10 rounded-lg bg-paper-200 border border-line/12 text-kesari-600 shrink-0">
                     <Icon name="file" size={18} />
                   </span>
                   <span className="font-display type-subhead font-semibold text-navy-900 group-hover:text-kesari-700 transition-colors min-w-0">

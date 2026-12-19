@@ -39,7 +39,7 @@ export default async function LabStatus() {
 
   return (
     <div className="card max-w-2xl mx-auto overflow-hidden">
-      <div className="flex items-center justify-between gap-3 px-5 py-3.5 border-b border-navy-800/10 bg-paper-200/60">
+      <div className="flex items-center justify-between gap-3 px-5 py-3.5 border-b border-line/10 bg-paper-200/60">
         <p className="font-display type-subhead font-semibold text-navy-900">Live from the lab</p>
         <span className="chip chip-active">fetched live</span>
       </div>
@@ -61,7 +61,7 @@ export default async function LabStatus() {
             </thead>
             <tbody>
               {live.map((r) => (
-                <tr key={r.name} className="border-t border-navy-800/[0.08]">
+                <tr key={r.name} className="border-t border-line/[0.08]">
                   <td className="px-5 py-3">
                     <span className="type-mono font-medium text-navy-900">{r.name}</span>
                     <span className="block type-caption-2 text-ink-500">{r.kind}</span>
@@ -81,7 +81,7 @@ export default async function LabStatus() {
       )}
 
       {typeof datasetDownloads === 'number' && (
-        <p className="px-5 py-3.5 border-t border-navy-800/[0.08] type-subhead text-ink-600">
+        <p className="px-5 py-3.5 border-t border-line/[0.08] type-subhead text-ink-600">
           <span className="mono font-semibold text-navy-900 tabular-nums">
             {datasetDownloads.toLocaleString('en-US')}
           </span>{' '}
@@ -89,7 +89,7 @@ export default async function LabStatus() {
         </p>
       )}
 
-      <p className="px-5 py-3 border-t border-navy-800/[0.08] type-caption-2 text-ink-500">
+      <p className="px-5 py-3 border-t border-line/[0.08] type-caption-2 text-ink-500">
         Fetched from GitHub, PyPI, and HuggingFace on the server and refreshed every few hours,
         not hand-maintained.
       </p>
