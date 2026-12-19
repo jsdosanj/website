@@ -8,7 +8,7 @@ build (`next build && next start`).
 portfolio on Cloudflare Workers. It has no accounts, logins, database,
 payments, subscriptions, GraphQL, JWTs, WebSockets, XML parsing or user
 uploads. The only input it accepts is the contact form, a Server Action that
-relays to FormSubmit.
+sends mail through Resend.
 
 Status key: **Pass** = checked and fine. **N/A** = the feature the check is
 about does not exist here. **Fixed** = changed in this branch. **Action** =
@@ -58,16 +58,13 @@ nosniff`, Referrer-Policy, Permissions-Policy, Cross-Origin-Opener-Policy; no
 
 ### Security actions for the owner
 
-1. **Set the `CONTACT_ENDPOINT` secret, then remove the fallback address.**
-   `app/contact/actions.ts` falls back to a base64-encoded personal email
-   address when `CONTACT_ENDPOINT` is unset. The repo is public, so that
-   address is readable by anyone (base64 is encoding, not encryption) and it
-   is in git history. Run `npx wrangler secret put CONTACT_ENDPOINT` with
-   FormSubmit's random-string alias URL (FormSubmit offers one after the first
-   confirmed submission), confirm the form still delivers, then delete
-   `FALLBACK_TO`. Not changed in this branch because I can't see whether the
-   secret is set in Cloudflare, and removing the fallback without it would
-   break the form.
+1. **Set the two contact-form secrets in Cloudflare.** The form now sends
+   through Resend from the verified dosanjhlabs.com domain, and the old
+   base64-encoded fallback address has been removed from the code. It reads
+   `CONTACT_TO` (the inbox) and `RESEND_API_KEY` (a sending-only key for
+   dosanjhlabs.com) from Worker secrets; until both are set, the form shows
+   an error instead of sending. The old address is still in git history, so
+   treat it as public.
 2. **Rate-limit the form.** It has a honeypot and server-side length and
    format checks, but no rate limit. Add a Cloudflare WAF rate-limiting rule
    on `POST /contact` (for example 5 per minute per IP), or Cloudflare

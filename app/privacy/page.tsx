@@ -26,7 +26,7 @@ const sections: { title: string; body: string[] }[] = [
     title: 'The contact form',
     body: [
       'If you send a message, the form collects your name, your email address, your company if you give one, and your message. I use them only to read and reply to your message. I do not add you to a mailing list, sell or share your details, or use them for marketing.',
-      'The form is sent from this site’s server to FormSubmit (formsubmit.co), a form relay service that forwards it to my inbox as an email. FormSubmit handles it under its own privacy terms. Your message then sits in my email account like any other email.',
+      'The form is sent from this site’s server through Resend (resend.com), an email delivery service, which delivers it to my inbox as an email. Resend handles it under its own privacy terms. Your message then sits in my email account like any other email.',
     ],
   },
   {
