@@ -83,7 +83,6 @@ export default function BlogIndex({ items, topics }: { items: Item[]; topics: To
                   <span className="type-mono-sm text-ink-500">
                     <time dateTime={p.published}>{p.date}</time>
                   </span>
-                  {p.category === 'research' && <span className="chip chip-recovered">Not peer reviewed</span>}
                 </span>
                 <h3 className="mt-2 type-title-3 text-navy-900 group-hover:text-kesari-700 transition-colors">
                   {p.title}

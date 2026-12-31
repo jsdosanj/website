@@ -27,7 +27,7 @@ Jasvant Singh Dosanjh is a Technical Program Manager with 10+ years of experienc
 - Skills and agents: builds custom Claude Code skills and multi-agent workflows, including one that turns a plain-English feature request into a planned, tested and reviewed pull request and routes each step to the cheapest model that can do it well.
 - OCR and translation pipelines: designed the OCR, OCR repair (GurmukhiFix) and multi-model translation pipelines that translated 4,000+ Punjabi texts into English for the Sikh Library.
 - Products: owns AI products end to end, including RAG search over a 1.07-billion-word corpus.
-- Research: independent, self-directed research, published at https://jasvant.me/writing and labeled as not peer reviewed, including the research proposal Healing Trauma with Sikhi and Psychology.
+- Research: independent, self-directed research, published at https://jasvant.me/writing, including the research proposal Healing Trauma with Sikhi and Psychology.
 - Principles: a person is accountable for every output; facts and code are verified; sensitive data stays out of unapproved tools; AI use is disclosed. Full details: https://jasvant.me/ai and https://jasvant.me/ai-policy
 
 ## Experience
