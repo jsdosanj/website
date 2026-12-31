@@ -15,7 +15,7 @@ const page: PageDescriptor = {
   ogSlug: 'blog',
   title: 'Writing: Research, Tech, Religion & Philosophy',
   description:
-    'Writing by Jasvant Singh Dosanjh: independent research on Sikh thought, AI alignment and AI’s mental-health effects (not peer reviewed), plus essays on tech, security, Sikhi, philosophy and life.',
+    'Writing by Jasvant Singh Dosanjh: independent research on Sikh thought, AI alignment and AI’s mental-health effects, plus essays on tech, security, Sikhi, philosophy and life.',
   keywords: [
     'Jasvant Dosanjh blog', 'Jasvant Singh Dosanjh writing', 'AI alignment research',
     'AI and mental health', 'Sikh studies', 'Gurbani', 'katha', 'local AI', 'AI security essays', 'Sikhi essays', 'Sikh philosophy',
@@ -74,8 +74,8 @@ export default function Blog() {
           </h1>
           <p className="reveal mt-5 max-w-2xl text-ink-600 leading-relaxed">
             Independent papers on Sikh thought and scripture, AI alignment and how AI affects mental
-            health, essays on technology and security, and writing on Sikhi, philosophy and life. Research is labeled
-            clearly as not peer reviewed, and every post shows its sources.
+            health, essays on technology and security, and writing on Sikhi, philosophy and life. Every post shows its
+            sources.
           </p>
           <div className="reveal mt-6 control-row">
             <GlassCta href="/feed.xml" variant="secondary">
@@ -125,8 +125,7 @@ export default function Blog() {
       )}
 
       {/* ===================== ALL WRITING ===================== */}
-      {/* Papers and posts in one list: research is a topic like any other, and
-          each research card still carries its "Not peer reviewed" chip. */}
+      {/* Papers and posts in one list: research is a topic like any other. */}
       <section id="all" className="container-x mt-20 scroll-mt-28">
         <div className="grid lg:grid-cols-[minmax(0,1fr)_20rem] xl:grid-cols-[minmax(0,1fr)_22rem] gap-10 xl:gap-16 items-start">
           <div className="max-w-3xl">
@@ -170,7 +169,7 @@ export default function Blog() {
             <div className="card p-5">
               <p className="type-label text-kesari-700">Research standards</p>
               <p className="mt-2 type-footnote text-ink-600 leading-relaxed">
-                Research posts are independent working papers. They are not peer reviewed, they state
+                Research posts are independent working papers. They state
                 their methods and limits, and they link every source. Corrections are dated and noted
                 in the post.
               </p>

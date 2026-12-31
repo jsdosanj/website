@@ -60,7 +60,7 @@ const practices: { icon: string; title: string; text: string; proof?: { label: s
   {
     icon: 'target',
     title: 'Independent alignment and mental-health research',
-    text: 'I run my own research on AI alignment and on how everyday AI use affects people’s mental health: how people come to rely on these tools, where that helps, and where it quietly harms. The first working papers are drafted and will be published on this site soon, clearly labeled as not peer reviewed.',
+    text: 'I run my own research on AI alignment and on how everyday AI use affects people’s mental health: how people come to rely on these tools, where that helps, and where it quietly harms. The first working papers are drafted and will be published on this site soon.',
     proof: { label: 'Research in my writing', href: '/writing?topic=research' },
   },
 ];
@@ -115,7 +115,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: 'What AI research does he do?',
-    a: 'Independent, self-directed research on AI alignment and on the mental-health effects of using AI. His first working papers are drafted and will be published on jasvant.me/writing, labeled clearly as not peer reviewed.',
+    a: 'Independent, self-directed research on AI alignment and on the mental-health effects of using AI. His first working papers are drafted and will be published on jasvant.me/writing.',
   },
   {
     q: 'How does he make sure AI output is accurate?',

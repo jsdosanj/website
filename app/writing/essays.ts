@@ -3,9 +3,7 @@
 // written once.
 
 /**
- * The five shelves the blog is organised into. Research is held to a different
- * standard of disclosure than the rest: everything filed there is a working
- * paper that has not been peer reviewed, and the post itself says so.
+ * The five shelves the blog is organised into.
  */
 export type CategoryId = 'research' | 'tech' | 'religion' | 'philosophy' | 'general';
 
@@ -21,7 +19,7 @@ export const categories: Category[] = [
     id: 'research',
     label: 'Research',
     description:
-      'Independent papers on Sikh thought and scripture, AI alignment, and the mental-health effects of AI use. Not peer reviewed; methods and sources are shown so you can check them.',
+      'Independent papers on Sikh thought and scripture, AI alignment, and the mental-health effects of AI use. Methods and sources are shown so you can check them.',
   },
   {
     id: 'tech',

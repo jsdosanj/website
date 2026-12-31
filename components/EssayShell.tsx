@@ -53,26 +53,6 @@ export default function EssayShell({
           </Link>{' '}
           · <time dateTime={essay.published}>{essay.date}</time>
         </p>
-        {essay.category === 'research' && (
-          <p className="mt-5 rounded-xl border border-status-amber/30 bg-status-amber-bg px-4 py-3 type-subhead text-ink-700">
-            {essay.kind === 'Research proposal' ? (
-              <>
-                <strong className="text-navy-900">Research proposal, not peer reviewed.</strong> It proposes a
-                model and a study that have not yet been tested. Check the sources below before citing it.
-              </>
-            ) : essay.kind === 'Independent research' ? (
-              <>
-                <strong className="text-navy-900">Independent research, not peer-reviewed.</strong> Treat the
-                findings as provisional and check the sources below before citing them.
-              </>
-            ) : (
-              <>
-                <strong className="text-navy-900">Working paper, not peer reviewed.</strong> This is independent
-                research. Treat the findings as provisional and check the sources below before citing them.
-              </>
-            )}
-          </p>
-        )}
         <div className="mt-8 hairline" />
       </header>
 

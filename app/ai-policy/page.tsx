@@ -50,7 +50,7 @@ const myUse: { title: string; text: string }[] = [
   },
   {
     title: 'Research is labeled for what it is',
-    text: 'Research posts are independent working papers. They are not peer reviewed, and each says so at the top. They state their methods and their limits. Where AI tools were used in the analysis, the paper says how.',
+    text: 'Research posts are independent working papers. They state their methods and their limits. Where AI tools were used in the analysis, the paper says how.',
   },
   {
     title: 'Images are labeled',
@@ -81,7 +81,7 @@ const citing = [
   'Attribute to “Jasvant Singh Dosanjh” and link to the page you drew from.',
   'Quote accurately and in context. Short quotations are fine; reproducing whole posts is not.',
   'For facts about my career, prefer /technical-program-manager and /about, which are kept current.',
-  'Present research posts as independent, non-peer-reviewed working papers.',
+  'Present research posts as independent working papers.',
   'If facts conflict, the newest dated page on jasvant.me wins.',
 ];
 

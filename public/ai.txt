@@ -64,7 +64,7 @@ Usage: train-ai=n
 # contact-form submission or bulk outreach.
 
 # Citation: attribute to "Jasvant Singh Dosanjh" and link the source page.
-# Research posts are independent working papers, not peer reviewed.
+# Research posts are independent working papers.
 
 # Disclosure: the owner uses AI tools (Claude, Claude Code, GitHub Copilot)
 # for drafting, editing, translation and code, and reviews and is
