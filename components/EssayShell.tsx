@@ -53,6 +53,17 @@ export default function EssayShell({
           </Link>{' '}
           · <time dateTime={essay.published}>{essay.date}</time>
         </p>
+        {essay.doi && (
+          <div className="mt-6 card p-5">
+            <p className="type-label text-kesari-700">Cite this paper</p>
+            <p className="mt-2 type-subhead text-ink-700">
+              Dosanjh, J. S. ({essay.published.slice(0, 4)}). <i>{essay.title}</i> [Working paper]. Zenodo.{' '}
+              <a href={`https://doi.org/${essay.doi}`} className="text-navy-700 underline underline-offset-4 break-all">
+                https://doi.org/{essay.doi}
+              </a>
+            </p>
+          </div>
+        )}
         <div className="mt-8 hairline" />
       </header>
 
@@ -79,6 +90,7 @@ export default function EssayShell({
           </ul>
         </div>
         )}
+        {essay.category !== 'research' && (
         <p className="mt-6 type-footnote text-ink-500">
           Written by me. I may use AI tools for research, drafting help and proofreading; I check every
           claim and I am accountable for all of it.{' '}
@@ -87,6 +99,7 @@ export default function EssayShell({
           </Link>
           .
         </p>
+        )}
       </div>
     </article>
   );

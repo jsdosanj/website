@@ -19,6 +19,7 @@ export const metadata = pageMetadata(page);
 const channels = [
   { icon: 'linkedin', label: 'LinkedIn', value: 'in/jasvantsd', href: site.socials.linkedin, note: 'Best way to reach me' },
   { icon: 'github', label: 'GitHub', value: 'jsdosanj', href: site.socials.github, note: 'Code & projects' },
+  { icon: 'book', label: 'Zenodo', value: 'Research papers', href: site.socials.zenodo, note: 'Citable papers with DOIs' },
 ];
 
 export default function Contact() {

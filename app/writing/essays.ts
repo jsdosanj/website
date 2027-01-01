@@ -58,6 +58,8 @@ export type Essay = {
   category: CategoryId;
   /** What kind of paper it is, shown in place of the category label (e.g. 'Research proposal'). */
   kind?: string;
+  /** Zenodo concept DOI for a research paper (resolves to its latest version). */
+  doi?: string;
 };
 
 export const essays: Essay[] = [
@@ -68,6 +70,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Karam in Gurbani: one spelling for deed and for grace, the field and the seed, who writes the ledger, golden chains, the rewritten forehead, and the realm of grace.',
     category: 'research',
+    doi: '10.5281/zenodo.25873234',
   },
   {
     slug: 'the-taste-of-the-name',
@@ -76,6 +79,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Ras, kirtan and naam simran: the tenth rasa, Bhai Gurdas’s tasteless stone, rāg and refrain, Bhai Randhir Singh, and what research on music can and cannot explain.',
     category: 'research',
+    doi: '10.5281/zenodo.25873236',
   },
   {
     slug: 'the-nectar-within',
@@ -84,6 +88,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Amrit in Gurbani and in khande dī pāhul: the myth the Gurus set aside, the Word they put in its place, the dyer’s mordant, and how ceremony and grace fit together.',
     category: 'research',
+    doi: '10.5281/zenodo.25873240',
   },
   {
     slug: 'breath-by-breath',
@@ -92,6 +97,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Naam simran in Gurbani, Bhai Gurdas and Bhai Randhir Singh, and what research on breathing and mantra can and cannot show.',
     category: 'research',
+    doi: '10.5281/zenodo.25873242',
   },
   {
     slug: 'the-eight-treasures',
@@ -100,6 +106,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'The four classical aims of life in Gurbani, and the four further treasures it names: knowledge, love, the Name and human birth.',
     category: 'research',
+    doi: '10.5281/zenodo.25873246',
   },
   {
     slug: 'the-discerning-mind',
@@ -108,6 +115,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Bibek in Gurbani, the rahitnamas and the langar: how discernment of the mind became a rule of the kitchen, and why it must never become pride.',
     category: 'research',
+    doi: '10.5281/zenodo.25873250',
   },
   {
     slug: 'the-hidden-jewel',
@@ -116,6 +124,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'A close reading of Guru Ram Das’s Sorath hymn (Angs 607–608): eating the uneatable, the arrows of love, a gift you must keep asking for, and why the taste cannot be told but the jewel cannot be hidden.',
     category: 'research',
+    doi: '10.5281/zenodo.25873254',
   },
   {
     slug: 'the-form-of-the-formless',
@@ -124,6 +133,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Nirgun and sargun in Gurbani: why the Gurus refuse to choose between God without qualities and God with them, Bhai Gurdas’s garland and its fragrance, and whether bowing to the Guru Granth Sahib is idolatry.',
     category: 'research',
+    doi: '10.5281/zenodo.25873258',
   },
   {
     slug: 'a-lamp-lit-from-a-lamp',
@@ -132,6 +142,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Satguru and guruship in Gurbani: what the Bhatts, Satta and Balvand, and Bhai Gurdas say about one light in ten bodies, why the Gurus waited for the seat, and how it passed to the Word.',
     category: 'research',
+    doi: '10.5281/zenodo.25873260',
   },
   {
     slug: 'priceless-hands',
@@ -140,6 +151,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Sevā in Giani Mal Singh’s Katha Praman Sagar: why service needs a humble mind and also makes one, the nine kinds of service and their proof-texts, and what research on volunteering can and cannot say.',
     category: 'research',
+    doi: '10.5281/zenodo.25873268',
   },
   {
     slug: 'ghee-and-sugar',
@@ -148,6 +160,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Bhagti in Giani Mal Singh’s Katha Praman Sagar: why devotion is asked of everyone, Guru Hargobind’s parable of knowledge as ghee and devotion as sugar, and how nine inherited forms of devotion become one.',
     category: 'research',
+    doi: '10.5281/zenodo.25873271',
   },
   {
     slug: 'the-ocean-in-the-pot',
@@ -156,6 +169,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Grihast in Giani Mal Singh’s Katha Praman Sagar: how Gurbani answers the four stages of life, why it keeps renunciation but moves it inside the home, and what the Lāvāṅ ask of a marriage.',
     category: 'research',
+    doi: '10.5281/zenodo.25873275',
   },
   {
     slug: 'before-the-first-step',
@@ -164,6 +178,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Kirpā and effort in Giani Mal Singh’s Katha Praman Sagar: four channels of grace, two grades of it, and Gurbani’s answer to the old puzzle of grace and effort, a prayer to be made to try.',
     category: 'research',
+    doi: '10.5281/zenodo.25873281',
   },
   {
     slug: 'the-double-search',
@@ -172,6 +187,7 @@ export const essays: Essay[] = [
     published: '2026-12-19',
     dek: 'Khoj, discovery and the seeker in Giani Mal Singh’s Katha Praman Sagar: why the Sikh searches twice, for a living and for life’s aim, and why the seeker grows while the debater perishes.',
     category: 'research',
+    doi: '10.5281/zenodo.25873285',
   },
   {
     slug: 'healing-trauma-with-sikhi-and-psychology',
@@ -189,6 +205,7 @@ export const essays: Essay[] = [
     published: '2026-12-02',
     dek: 'Viddiā, sahaj, and the measure of knowledge in Giani Mal Singh’s Katha Praman Sagar: a close reading of how the Sikh katha tradition judges learning by what it does to the knower.',
     category: 'research',
+    doi: '10.5281/zenodo.25873287',
   },
   {
     slug: 'the-ai-race-just-fractured',

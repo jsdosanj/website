@@ -67,6 +67,11 @@ export default function Footer() {
                 </a>
               </li>
               <li>
+                <a href={site.socials.zenodo} target="_blank" rel="noopener noreferrer" className="link-control type-subhead text-white/75 hover:text-white">
+                  <Icon name="book" size={16} /> Zenodo
+                </a>
+              </li>
+              <li>
                 <Link href="/contact" className="link-control type-subhead text-white/75 hover:text-white">
                   <Icon name="arrow" size={16} /> Contact form
                 </Link>

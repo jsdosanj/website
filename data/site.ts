@@ -27,6 +27,8 @@ export const site = {
     linkedin: 'https://linkedin.com/in/jasvantsd',
     github: 'https://github.com/jsdosanj',
     huggingface: 'https://huggingface.co/jsdosanj',
+    // Zenodo has no public author profile page; this search lists every record he authored.
+    zenodo: 'https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Dosanjh%2C%20Jasvant%20Singh%22',
   },
   // One current, ATS-optimized résumé for the Technical Program Manager track,
   // the roles being targeted. Superseded IT Manager / Senior Systems Engineer
