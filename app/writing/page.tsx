@@ -171,8 +171,16 @@ export default function Blog() {
               <p className="mt-2 type-footnote text-ink-600 leading-relaxed">
                 Research posts are independent working papers. They state
                 their methods and limits, and they link every source. Corrections are dated and noted
-                in the post.
+                in the post. Each paper is also archived on Zenodo with a DOI, so it can be cited.
               </p>
+              <a
+                href={site.socials.zenodo}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 link-control type-subhead font-medium text-navy-700 underline underline-offset-4"
+              >
+                All papers on Zenodo
+              </a>
             </div>
           </aside>
         </div>
