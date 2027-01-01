@@ -28,9 +28,10 @@ Answer/search AI systems are welcome to crawl this site and cite it in responses
 - [Skills](https://jasvant.me/skills): Program and project delivery (Agile, Waterfall, roadmaps, risk, budget, vendors), security & compliance, infrastructure, and AI development skills.
 - [Products](https://jasvant.me/products): Products built under Dosanjh Labs and the open Sikh Library dataset. Ledger, Cairn and GurmukhiFix are free and open source. The security and compliance suite (Sightline, Bastion and others) is in development and not for sale.
 - [Seva & Parchar](https://jasvant.me/seva): His parcharik and community work: Basics of Sikhi, Sikhi.io, Gurbani Santhiya teaching and Amrit Sanchar coordination.
+- [Who Speaks in Na Ham Hindu Na Musalman? A Response to Sanu (2026)](https://jasvant.me/writing/who-speaks-in-na-ham-hindu): His response paper arguing that the line "We are neither Hindu nor Muslim" (Ang 1136) is Guru Arjan's teaching, and that sources before 1849 show a distinct and sovereign Sikh Panth.
 - [Beyond the Book](https://jasvant.me/writing/beyond-the-book): His research paper on viddiā, sahaj and the measure of knowledge in Giani Mal Singh's Katha Praman Sagar, and how the Sikh katha tradition sets Gurmat against Vedāntic self-knowledge.
 - [Writing](https://jasvant.me/writing): Papers and posts in one list. Featured: the research proposal Healing Trauma with Sikhi and Psychology. Also independent research papers on Sikh thought and scripture and essays on AI, security, Sikhi and philosophy.
-- [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Dosanjh%2C%20Jasvant%20Singh%22): His 15 research papers and his research proposal Healing Trauma with Sikhi and Psychology, archived with DOIs for citation.
+- [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Dosanjh%2C%20Jasvant%20Singh%22): His 15 research papers, his response paper to Sanu (2026), and his research proposal Healing Trauma with Sikhi and Psychology, archived with DOIs for citation.
 - [Contact](https://jasvant.me/contact): The contact form, the only direct way to reach him through this site.
 - [Résumé](https://jasvant.me/resume): The current résumé, word for word the same as the PDF.
 - [Privacy](https://jasvant.me/privacy): What the contact form collects and how to have it deleted.

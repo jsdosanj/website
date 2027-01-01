@@ -64,6 +64,16 @@ export type Essay = {
 
 export const essays: Essay[] = [
   {
+    slug: 'who-speaks-in-na-ham-hindu',
+    title: 'Who Speaks in ਨਾ ਹਮ ਹਿੰਦੂ ਨ ਮੁਸਲਮਾਨ? A Response to Sanu (2026)',
+    date: 'January 1, 2027',
+    published: '2027-01-01',
+    dek: 'A response to Sanu (2026): the heading, the Faridkot ṭīkā and earlier scholarship place “We are neither Hindu nor Muslim” (Ang 1136) with Guru Arjan, and sources before 1849 show a distinct and sovereign Sikh Panth.',
+    category: 'research',
+    kind: 'Response paper',
+    doi: '10.5281/zenodo.25874473',
+  },
+  {
     slug: 'the-pen-and-the-grace',
     title: 'The Pen and the Grace',
     date: 'December 19, 2026',

@@ -87,6 +87,10 @@ const ogPages = {
     eyebrow: 'research paper',
     title: 'The Double Search: khoj, discovery and the seeker in the Sikh katha tradition',
   },
+  'blog-who-speaks-in-na-ham-hindu': {
+    eyebrow: 'response paper',
+    title: 'Who Speaks in “Na Ham Hindu Na Musalman”? A Response to Sanu (2026)',
+  },
   'blog-healing-trauma-with-sikhi-and-psychology': {
     eyebrow: 'research proposal',
     title: 'Healing Trauma with Sikhi and Psychology',
