@@ -197,6 +197,7 @@ export const essays: Essay[] = [
     dek: 'A research proposal: how pairing Acceptance and Commitment Therapy with Simran, supporting Seva as freely chosen service, and partnering with gurdwaras could help Sikhs heal from trauma and grief.',
     category: 'research',
     kind: 'Research proposal',
+    doi: '10.5281/zenodo.25873945',
   },
   {
     slug: 'beyond-the-book',

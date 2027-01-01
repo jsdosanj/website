@@ -57,7 +57,7 @@ export default function EssayShell({
           <div className="mt-6 card p-5">
             <p className="type-label text-kesari-700">Cite this paper</p>
             <p className="mt-2 type-subhead text-ink-700">
-              Dosanjh, J. S. ({essay.published.slice(0, 4)}). <i>{essay.title}</i> [Working paper]. Zenodo.{' '}
+              Dosanjh, J. S. ({essay.published.slice(0, 4)}). <i>{essay.title}</i> [{essay.kind === 'Research proposal' ? 'Research proposal' : 'Working paper'}]. Zenodo.{' '}
               <a href={`https://doi.org/${essay.doi}`} className="text-navy-700 underline underline-offset-4 break-all">
                 https://doi.org/{essay.doi}
               </a>
